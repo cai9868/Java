@@ -13,4 +13,5 @@ public class Brid extends Animal{
     public void eat() {
         System.out.println(this.name +" 正在吃虫子...");
     }
+
 }
