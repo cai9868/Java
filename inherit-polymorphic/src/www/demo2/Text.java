@@ -1,10 +1,8 @@
 package www.demo2;
 
 
-class Shape{
-    public void draw(){
-        System.out.println("画一个图形");
-    }
+abstract  class Shape{
+    public abstract void draw();
 }
 class Rect extends Shape{
     @Override
@@ -19,7 +17,7 @@ class Triangle extends Shape{
         System.out.println("三角形");
     }
 }
-class Cycle extends Shape{
+class    Cycle extends Shape{
     @Override
     public void draw() {
         System.out.println("圆形");
