@@ -3,6 +3,7 @@ package www.demo2;
 
 abstract  class Shape{
     public abstract void draw();
+
 }
 class Rect extends Shape{
     @Override
