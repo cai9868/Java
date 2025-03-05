@@ -35,6 +35,7 @@ public class Text1 {
 
         AgeCompartor ageCompartor = new AgeCompartor();
         System.out.println(ageCompartor.compare(student2, student1));
+
         NameCompartor nameCompartor =new NameCompartor();
         System.out.println(nameCompartor.compare(student2, student1));
 
