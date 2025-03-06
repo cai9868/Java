@@ -6,6 +6,7 @@ public class Text {
         String str2 = null;
 
         System.out.println(str2.isEmpty());
+
     }
 
 
