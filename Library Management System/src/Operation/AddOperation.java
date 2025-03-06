@@ -29,7 +29,7 @@ public class AddOperation implements IOPeration{
         for (int i= 0; i<currentSize; i++)
         {
             Book book1 = bookList.getBook(i);
-            if(book.getName().equals(name))
+            if(book1.getName().equals(name))
             {
                 System.out.println("有这本书不能插入！");
                 return;
