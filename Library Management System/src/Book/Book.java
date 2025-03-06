@@ -14,6 +14,10 @@ public class Book {
         this.type = type;
     }
 
+    public void setBorrowed(boolean borrowed) {
+        isBorrowed = borrowed;
+    }
+
     public String getName() {
         return name;
     }
@@ -41,7 +45,7 @@ public class Book {
                 ", author='" + author + '\'' +
                 ", price=" + price +
                 ", type='" + type + '\'' +
-                ", isBorrowed=" + isBorrowed +
+                ((isBorrowed==true) ? "已经被借阅":"未被借阅 ") +
                 '}';
     }
 }
