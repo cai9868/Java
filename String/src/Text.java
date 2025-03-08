@@ -1,5 +1,44 @@
+import java.util.Locale;
+
 public class Text {
-    public static void main(String[] args)
+    public static boolean isNumorchar(char ch)
+    {
+        if (ch>='0' && ch<='9'|| ch>='a'&&ch<='z')
+        {
+            return true;
+        }
+        return false;
+    }
+    public static boolean isPalindrome(String s)
+    {
+        s= s.toLowerCase();
+        int i = 0;
+        int j = s.length()-1;
+        while(i<j)
+        {
+            while(i<j&&!isNumorchar(s.charAt(i)))
+            {
+                i++;
+            }
+            while(i<j&&!isNumorchar(s.charAt(j)))
+            {
+                j--;
+            }
+            if(s.charAt(i)==s.charAt(j))
+            {
+                i++;
+                j--;
+            }
+            else {
+                return false;
+            }
+        }
+        return  true;
+    }
+    public static void main(String[] args) {
+
+    }
+    public static void main1(String[] args)
     {
 //        String str1 = "";
 //        System.out.println(str1.length());
