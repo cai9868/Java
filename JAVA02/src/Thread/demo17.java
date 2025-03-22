@@ -3,12 +3,14 @@ package Thread;
 class SingletonLazy{
     private static SingletonLazy instance = null;
     public static SingletonLazy getInstance(){
-        synchronized (SingletonLazy.class){
-            if(instance == null)
-            {
-                instance = new SingletonLazy();
-            }
+        if(instance == null){
+            synchronized (SingletonLazy.class){
+                if(instance == null)
+                {
+                    instance = new SingletonLazy();
+                }
 
+            }
         }
         return instance;
 
