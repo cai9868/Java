@@ -2,9 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="1b84e6a7-4a7f-4e2e-8f18-26312dc0ab65" name="变更" comment="2025.3.19 多线程更新">
-      <change afterPath="$PROJECT_DIR$/../JAVA02/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../JAVA02/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../JAVA02/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Code Practice/src/demo1.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
