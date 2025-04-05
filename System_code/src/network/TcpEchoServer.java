@@ -7,6 +7,9 @@ import java.io.PrintWriter;
 import java.net.ServerSocket;
 import java.net.Socket;
 import java.util.Scanner;
+import java.util.concurrent.Executor;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 
 public class TcpEchoServer {
     private ServerSocket serverSocket = null;
@@ -16,24 +19,47 @@ public class TcpEchoServer {
     }
     public void start() throws IOException {
         System.out.println("服务器启动！！！");
+        //创建线程池
+        ExecutorService service = Executors.newCachedThreadPool();
         while(true){
             //通过accept方法，把内核中已经建立好的链接拿到应用程序中
             Socket ClientSocket = serverSocket.accept();
-            processConnection(ClientSocket);
+            //如果频繁启动客户端，也会崩溃
+//            Thread t = new Thread(()->{
+//                try {
+//                    processConnection(ClientSocket);
+//                } catch (IOException e) {
+//                    throw new RuntimeException(e);
+//                }
+//            });
+//            t.start();
+            //更好的方法使用线程池
+            service.submit(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        processConnection(ClientSocket);
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
+                }
+            });
+
         }
     }
 
     //通过这个方法来处理当前的连接
     private void processConnection(Socket clientSocket) throws IOException {
         //进入方法，先打印一个日志，表示当前有客户端连接上了
-        System.out.printf("[%s:%d] 客户端上线！！！",clientSocket.getInetAddress(),clientSocket.getPort());
+        System.out.printf("[%s:%d] 客户端上线！！！\n",clientSocket.getInetAddress(),clientSocket.getPort());
         try(InputStream inputStream = clientSocket.getInputStream();
                 OutputStream outputStream = clientSocket.getOutputStream()){
             while(true)
             {
                 Scanner scanner = new Scanner(inputStream);
                 if(!scanner.hasNext()){
-                    System.out.printf("[%s:%d] 客户端下线！！！",clientSocket.getInetAddress(),clientSocket.getPort());
+                    System.out.printf("[%s:%d] 客户端下线！！！\n",clientSocket.getInetAddress(),clientSocket.getPort());
+                    break;
                 }
                 //1.读取请求并解析
                 String request = scanner.next();
@@ -49,9 +75,8 @@ public class TcpEchoServer {
                 printWriter.flush();
 
                 //打印一下请求交互的内容
-                System.out.printf("[%s:%d] req=%s resp%s",clientSocket.getInetAddress(),clientSocket.getPort(),
+                System.out.printf("[%s:%d] req=%s resp=%s\n",clientSocket.getInetAddress(),clientSocket.getPort(),
                         request,response);
-
             }
         } catch (IOException e) {
             throw new RuntimeException(e);
@@ -62,5 +87,10 @@ public class TcpEchoServer {
 
     private String process(String request) {
         return request;
+    }
+
+    public static void main(String[] args) throws IOException {
+        TcpEchoServer server = new TcpEchoServer(9090);
+        server.start();
     }
 }
