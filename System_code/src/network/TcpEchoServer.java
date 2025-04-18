@@ -54,9 +54,10 @@ public class TcpEchoServer {
         System.out.printf("[%s:%d] 客户端上线！！！\n",clientSocket.getInetAddress(),clientSocket.getPort());
         try(InputStream inputStream = clientSocket.getInputStream();
                 OutputStream outputStream = clientSocket.getOutputStream()){
+            Scanner scanner = new Scanner(inputStream);
             while(true)
             {
-                Scanner scanner = new Scanner(inputStream);
+
                 if(!scanner.hasNext()){
                     System.out.printf("[%s:%d] 客户端下线！！！\n",clientSocket.getInetAddress(),clientSocket.getPort());
                     break;
