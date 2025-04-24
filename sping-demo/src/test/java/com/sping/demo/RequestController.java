@@ -1,8 +1,7 @@
 package com.sping.demo;
 
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RequestParam;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
+import org.springframework.web.multipart.MultipartFile;
 
 import java.util.Arrays;
 import java.util.List;
@@ -41,5 +40,20 @@ public class RequestController {
     @RequestMapping("/r8")
     public String r8(@RequestParam List<Integer> list){
         return "接收参数"+list;
+    }
+    //传递json
+    @RequestMapping("/r9")
+    public String r9(@RequestBody UserInfo userInfo){
+        return userInfo.toString();
+    }
+    //从url中获取参数
+    @RequestMapping("/r10/article/{ID}")
+    public String r10(@PathVariable Integer ID){
+        return "获取文章ID"+ ID;
+    }
+    //从url中获取多个参数
+    @RequestMapping("/r11/article/{name}/{ID}")
+    public String r11(@PathVariable  String name ,@PathVariable Integer ID){
+        return "获取名字 "+ name +"  "+"获取文章ID "+ ID;
     }
 }
