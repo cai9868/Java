@@ -1,8 +1,13 @@
 package com.sping.demo;
 
+import jakarta.servlet.http.Cookie;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpSession;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
 
+import java.io.File;
+import java.io.IOException;
 import java.util.Arrays;
 import java.util.List;
 
@@ -55,5 +60,74 @@ public class RequestController {
     @RequestMapping("/r11/article/{name}/{ID}")
     public String r11(@PathVariable  String name ,@PathVariable Integer ID){
         return "获取名字 "+ name +"  "+"获取文章ID "+ ID;
+    }
+    //上传文件
+    @RequestMapping("/r12")
+    public String r12(MultipartFile file) throws IOException {
+        System.out.println(file.getOriginalFilename());
+        //文件上传
+        file.transferTo(new File("D:\\temp\\"+file.getOriginalFilename()));
+        return "文件上传成功";
+    }
+    @RequestMapping("/r13")
+    public String r13(HttpServletRequest request){
+        Cookie[] cookies = request.getCookies();
+        if(cookies!=null){
+            for (Cookie cookie:cookies){
+                System.out.println(cookie.getName()+":"+cookie.getValue());
+            }
+        }
+        return "返回cookie成功";
+    }
+    @RequestMapping("/r14")
+    public String r14(@CookieValue String java){
+        return "从cookie获取java的值"+java;
+    }
+    //存储session
+    @RequestMapping("/r15")
+    public String setSession(HttpServletRequest request){
+        HttpSession session = request.getSession(true);
+        //默认存储在内存中
+        session.setAttribute("username","zhangsan");
+        session.setAttribute("age","18");
+        return "设置session成功";
+    }
+    //获取session
+    @RequestMapping("/r16")
+    public String getSession(HttpServletRequest request){
+        HttpSession session = request.getSession(false);
+        //默认存储在内存中
+       if(session == null)
+       {
+           return "用户未登录";
+       }else {
+           String userename =(String) session.getAttribute("username");
+           String age =(String) session.getAttribute("age");
+           return "用户信息："+"username "+userename+"age "+age;
+       }
+
+    }
+    //获取session
+    @RequestMapping("/r17")
+    public String getSession2(HttpSession session){
+        String username =(String) session.getAttribute("username");
+        String age =(String) session.getAttribute("age");
+        return "用户信息："+"username "+username+"age "+age;
+    }
+    //获取session
+    @RequestMapping("/r18")
+    public String getSession3(@SessionAttribute("username") String username,
+                              @SessionAttribute("age") String age){
+        return "用户信息："+"username "+username+"age "+age;
+    }
+    //获取信息
+    @RequestMapping("/r19")
+    public String getHeader(HttpServletRequest request){
+        String userAgent = request.getHeader("User-Agent");
+        return "从header中获取userAgent:"+ userAgent;
+    }
+    @RequestMapping("/r20")
+    public String getHeader2(@RequestHeader("User-Agent")  String userAgent){
+        return "从header中获取userAgent:"+ userAgent;
     }
 }
