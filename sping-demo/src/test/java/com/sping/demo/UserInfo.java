@@ -5,7 +5,7 @@ public class UserInfo {
     private int gender;
     private int age;
 
-    public UserInfo() {
+    public UserInfo(String name, int gender, int age) {
         this.name = name;
         this.gender = gender;
         this.age = age;
