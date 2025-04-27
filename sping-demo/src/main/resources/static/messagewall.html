@@ -64,6 +64,20 @@
 
     <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
     <script>
+     $.ajax({
+            type:"get",
+            url:"/Message/getList",
+            success:function(messages){
+                if(messages !=null&& messages.length>0){
+                    let finalHtml = "";
+                    for(let m of messages){
+                        finalHtml += "<div>"+m.from +"对" + m.to + "说:" + m.message+"</div>";
+                    }
+                    $(".container").append(finalHtml);
+                }
+            }
+
+        });
  
        function submit(){
             //1. 获取留言的内容
