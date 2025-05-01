@@ -19,9 +19,11 @@ import java.util.Date;
 public class CaptchaController {
     @Autowired
     private CaptchaProperties captchaProperties;
-    private final static Long time = 60*1000L;
+    private final static Long time = 30*60*1000L;
     @RequestMapping("/getCaptcha")
     public void getCaptcha(HttpServletResponse response,HttpSession session) throws IOException {
+        response.setContentType("image/jpeg");
+        response.setHeader("Progma","No-cahce");
         //定义图形验证码的长和宽
         ShearCaptcha captcha = CaptchaUtil.createShearCaptcha(captchaProperties.getWidth(), captchaProperties.getHeight());
         String code = captcha.getCode();
@@ -35,9 +37,10 @@ public class CaptchaController {
        if(!StringUtils.hasLength(captcha)){
            return false;
        }
+       //验证验证码
        String code =(String) session.getAttribute(captchaProperties.getSession().getKey());
        Date date =(Date)session.getAttribute(captchaProperties.getSession().getDate());
-       if(captcha.equalsIgnoreCase(code)&&(System.currentTimeMillis()-date.getTime())<time){
+       if(captcha.equalsIgnoreCase(code)&&date!=null&&(System.currentTimeMillis()-date.getTime())<time){
            return  true;
        }
        return false;
