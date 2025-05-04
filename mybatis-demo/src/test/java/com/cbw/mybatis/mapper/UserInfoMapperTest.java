@@ -42,4 +42,17 @@ class UserInfoMapperTest {
         Integer result = userInfoMapper.insertUser(userInfo);
         System.out.println("影响行数:"+ result+"id"+ userInfo.getId());
     }
+
+    @Test
+    void deleteUser() {
+        userInfoMapper.DeleteUser(10);
+    }
+
+    @Test
+    void updateUser() {
+        UserInfo userInfo = new UserInfo();
+        userInfo.setId(9);
+        userInfo.setDeleteFlag(1);
+        userInfoMapper.updateUser(userInfo);
+    }
 }

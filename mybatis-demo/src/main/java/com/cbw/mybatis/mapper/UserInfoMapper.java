@@ -21,4 +21,10 @@ public interface UserInfoMapper {
     @Options(useGeneratedKeys = true,keyProperty = "id")
     @Insert("INSERT INTO user_info (username,`password`,age) VALUES(#{username},#{password},#{age})")
     Integer insertUser(UserInfo userInfo);
+
+    @Delete("DELETE FROM user_info WHERE id = #{id}")
+    Integer DeleteUser(Integer id);
+
+    @Update("UPDATE user_info SET delete_flag = #{deleteFlag} WHERE id = #{id}")
+    Integer updateUser(UserInfo userInfo);
 }

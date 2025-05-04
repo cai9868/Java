@@ -10,3 +10,4 @@ mybatis:
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
     map-underscore-to-camel-case: true  #自动驼峰转换
+  mapper-locations: classpath:mapper/*Mapper.xml
