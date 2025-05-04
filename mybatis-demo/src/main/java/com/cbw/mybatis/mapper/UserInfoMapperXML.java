@@ -7,5 +7,13 @@ import java.util.List;
 
 @Mapper
 public interface UserInfoMapperXML {
+    //查
     List<UserInfo> selectAll();
+//    增
+    Integer insertUser(UserInfo userInfo);
+//    删
+    Integer deleteUser(Integer id);
+//    改
+    Integer updateUser(UserInfo userInfo);
+
 }

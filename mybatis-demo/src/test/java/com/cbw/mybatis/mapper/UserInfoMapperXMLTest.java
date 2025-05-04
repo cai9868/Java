@@ -1,5 +1,6 @@
 package com.cbw.mybatis.mapper;
 
+import com.cbw.mybatis.model.UserInfo;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -14,7 +15,28 @@ class UserInfoMapperXMLTest {
     @Test
     void selectAll() {
         System.out.println(userInfoMapperXML.selectAll());
+    }
 
+    @Test
+    void insertUser() {
+        UserInfo userInfo = new UserInfo();
+        userInfo.setUsername("username11");
+        userInfo.setPassword("password11");
+        userInfo.setAge(11);
+        userInfoMapperXML.insertUser(userInfo);
+        System.out.println(userInfo.getId());
+    }
 
+    @Test
+    void deleteUser() {
+        userInfoMapperXML.deleteUser(9);
+    }
+
+    @Test
+    void updateUser() {
+        UserInfo userInfo = new UserInfo();
+        userInfo.setDeleteFlag(1);
+        userInfo.setId(1);
+        userInfoMapperXML.updateUser(userInfo);
     }
 }
