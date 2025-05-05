@@ -39,4 +39,15 @@ class UserInfoMapperXMLTest {
         userInfo.setId(1);
         userInfoMapperXML.updateUser(userInfo);
     }
+
+    @Test
+    void insertUser2() {
+        UserInfo userInfo = new UserInfo();
+        userInfo.setUsername("username6");
+        userInfo.setPassword("password6");
+        userInfo.setAge(6);
+        userInfo.setGender(1);
+        userInfo.setPhone("66666");
+        userInfoMapperXML.insertUser2(userInfo);
+    }
 }

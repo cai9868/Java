@@ -5,7 +5,45 @@
     <insert id="insertUser" useGeneratedKeys="true" keyProperty="id">
         INSERT INTO user_info (username,`password`,age) VALUES(#{username},#{password},#{age})
     </insert>
-    <update id="updateUser">
+    <insert id="insertUser2">
+        INSERT INTO user_info
+        <trim prefixOverrides="," suffixOverrides="," prefix="(" suffix=")">
+            <if test="username!=null">
+                username,
+            </if>
+            <if test="password!=null">
+                `password`,
+            </if>
+            <if test="age!=null">
+                age,
+            </if>
+            <if test="gender!=null">
+                gender,
+            </if>
+            <if test="phone!=null">
+                phone,
+            </if>
+        </trim>
+        VALUES
+        <trim prefixOverrides="," suffixOverrides="," prefix="(" suffix=")">
+            <if test="username!=null">
+                #{username},
+            </if>
+            <if test="password!=null">
+                #{password},
+            </if>
+            <if test="age!=null">
+                #{age},
+            </if>
+            <if test="gender!=null">
+                #{gender},
+            </if>
+            <if test="phone!=null">
+                #{phone},
+            </if>
+        </trim>
+    </insert>
+     <update id="updateUser">
         UPDATE user_info SET delete_flag = #{deleteFlag} WHERE id = #{id}
     </update>
      <delete id="deleteUser">

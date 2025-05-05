@@ -11,6 +11,8 @@ public interface UserInfoMapperXML {
     List<UserInfo> selectAll();
 //    增
     Integer insertUser(UserInfo userInfo);
+    Integer insertUser2(UserInfo userInfo);
+
 //    删
     Integer deleteUser(Integer id);
 //    改
