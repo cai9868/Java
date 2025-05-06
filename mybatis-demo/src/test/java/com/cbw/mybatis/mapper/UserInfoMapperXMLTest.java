@@ -50,4 +50,20 @@ class UserInfoMapperXMLTest {
         userInfo.setPhone("66666");
         userInfoMapperXML.insertUser2(userInfo);
     }
+
+    @Test
+    void selectByCondition() {
+        UserInfo userInfo = new UserInfo();
+        userInfo.setUsername("username5");
+        //userInfo.setPassword("password5");
+        System.out.println(userInfoMapperXML.selectByCondition(userInfo));
+    }
+
+    @Test
+    void updateUserByCondition() {
+        UserInfo userInfo = new UserInfo();
+        userInfo.setId(9);
+        userInfo.setPassword("123456");
+        System.out.println(userInfoMapperXML.updateUserByCondition(userInfo));
+    }
 }

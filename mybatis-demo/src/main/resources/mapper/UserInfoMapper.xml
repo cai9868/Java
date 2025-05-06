@@ -46,11 +46,36 @@
      <update id="updateUser">
         UPDATE user_info SET delete_flag = #{deleteFlag} WHERE id = #{id}
     </update>
-     <delete id="deleteUser">
+    <update id="updateUserByCondition">
+<!--        UPDATE user_info -->
+<!--        SET-->
+<!--        `password` = #{password} WHERE id = #{id}-->
+        UPDATE user_info
+        <set>
+            <if test="password!=null">
+                password= #{password},
+            </if>
+        </set>
+        WHERE id = #{id}
+
+    </update>
+    <delete id="deleteUser">
         DELETE FROM user_info WHERE id = #{id}
     </delete>
 
      <select id="selectAll" resultType="com.cbw.mybatis.model.UserInfo">
         select * from user_info
+    </select>
+    <select id="selectByCondition" resultType="com.cbw.mybatis.model.UserInfo">
+        SELECT * FROM user_info
+        <where>
+            <if test="username!=null">
+                and username = #{username}
+            </if>
+            <if test="password!=null">
+                and `password`= #{password}
+            </if>
+        </where>
+
     </select>
 </mapper>

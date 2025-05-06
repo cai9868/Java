@@ -7,8 +7,10 @@ import java.util.List;
 
 @Mapper
 public interface UserInfoMapperXML {
+    //第二个实现都是动态sql
     //查
     List<UserInfo> selectAll();
+    List<UserInfo> selectByCondition(UserInfo userInfo);
 //    增
     Integer insertUser(UserInfo userInfo);
     Integer insertUser2(UserInfo userInfo);
@@ -17,5 +19,6 @@ public interface UserInfoMapperXML {
     Integer deleteUser(Integer id);
 //    改
     Integer updateUser(UserInfo userInfo);
+    Integer updateUserByCondition(UserInfo userInfo);
 
 }
