@@ -17,6 +17,7 @@ public interface UserInfoMapperXML {
 
 //    删
     Integer deleteUser(Integer id);
+    Integer deleteUserByCondition(List<Integer> ids);
 //    改
     Integer updateUser(UserInfo userInfo);
     Integer updateUserByCondition(UserInfo userInfo);

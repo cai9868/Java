@@ -5,6 +5,9 @@
     <insert id="insertUser" useGeneratedKeys="true" keyProperty="id">
         INSERT INTO user_info (username,`password`,age) VALUES(#{username},#{password},#{age})
     </insert>
+    <sql id="sql">
+        SELECT * FROM user_info
+    </sql>
     <insert id="insertUser2">
         INSERT INTO user_info
         <trim prefixOverrides="," suffixOverrides="," prefix="(" suffix=")">
@@ -62,12 +65,18 @@
     <delete id="deleteUser">
         DELETE FROM user_info WHERE id = #{id}
     </delete>
+    <delete id="deleteUserByCondition">
+        DELETE FROM user_info WHERE id IN
+        <foreach collection="ids" open="(" close=")" separator="," item="id">
+            #{id}
+        </foreach>
+    </delete>
 
-     <select id="selectAll" resultType="com.cbw.mybatis.model.UserInfo">
+    <select id="selectAll" resultType="com.cbw.mybatis.model.UserInfo">
         select * from user_info
     </select>
     <select id="selectByCondition" resultType="com.cbw.mybatis.model.UserInfo">
-        SELECT * FROM user_info
+        <include refid="sql"></include>
         <where>
             <if test="username!=null">
                 and username = #{username}

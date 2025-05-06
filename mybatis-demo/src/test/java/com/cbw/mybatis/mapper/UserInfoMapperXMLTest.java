@@ -5,6 +5,8 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
+import java.util.List;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 @SpringBootTest
@@ -54,7 +56,7 @@ class UserInfoMapperXMLTest {
     @Test
     void selectByCondition() {
         UserInfo userInfo = new UserInfo();
-        userInfo.setUsername("username5");
+        userInfo.setUsername("username1");
         //userInfo.setPassword("password5");
         System.out.println(userInfoMapperXML.selectByCondition(userInfo));
     }
@@ -65,5 +67,11 @@ class UserInfoMapperXMLTest {
         userInfo.setId(9);
         userInfo.setPassword("123456");
         System.out.println(userInfoMapperXML.updateUserByCondition(userInfo));
+    }
+
+    @Test
+    void deleteUserByCondition() {
+        List<Integer> ids = List.of(7,8,9);
+        userInfoMapperXML.deleteUserByCondition(ids);
     }
 }
