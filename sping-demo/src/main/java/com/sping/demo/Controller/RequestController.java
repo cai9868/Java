@@ -1,5 +1,6 @@
-package com.sping.demo;
+package com.sping.demo.Controller;
 
+import com.sping.demo.model.UserInfo;
 import jakarta.servlet.http.Cookie;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;

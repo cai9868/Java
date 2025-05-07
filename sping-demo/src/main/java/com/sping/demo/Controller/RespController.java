@@ -1,6 +1,6 @@
-package com.sping.demo;
+package com.sping.demo.Controller;
 
-import jakarta.servlet.http.HttpServletRequest;
+import com.sping.demo.model.UserInfo;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.RequestMapping;

@@ -1,4 +1,4 @@
-package com.sping.demo;
+package com.sping.demo.model;
 
 public class UserInfo {
     private  String name;

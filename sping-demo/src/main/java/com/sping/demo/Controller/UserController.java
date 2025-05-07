@@ -1,4 +1,4 @@
-package com.sping.demo;
+package com.sping.demo.Controller;
 
 import jakarta.servlet.http.HttpSession;
 import org.springframework.stereotype.Controller;
