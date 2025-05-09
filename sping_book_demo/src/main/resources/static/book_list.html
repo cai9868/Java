@@ -115,7 +115,7 @@
             function getBookList() {
                 $.ajax({
                     type: "get",
-                    url:"/book/getListByPage?currentPage"+location.search,
+                    url:"/book/getListByPage"+location.search,
                     success: function(result){
                         var books = result.records;
                         var finalHtml = ""; 

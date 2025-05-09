@@ -54,4 +54,11 @@ public class BookService {
 
     }
 
+    public BookInfo queryBookById(Integer bookId) {
+            return bookMapper.queryBookById(bookId);
+    }
+
+    public void updateBook(BookInfo bookInfo) {
+            bookMapper.updateBook(bookInfo);
+    }
 }

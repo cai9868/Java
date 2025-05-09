@@ -18,4 +18,10 @@ public interface BookMapper {
 
     @Select("select count(1) from book_info where `status` != 0")
     Integer count();
+
+    @Select("select * from book_info where `status` != 0 and id = #{bookId}")
+    BookInfo queryBookById(Integer bookId);
+
+
+    Integer updateBook(BookInfo bookInfo);
 }

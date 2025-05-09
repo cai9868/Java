@@ -4,6 +4,7 @@ import com.cbw.book.model.BookInfo;
 import com.cbw.book.model.PageRequest;
 import com.cbw.book.model.ResponseResult;
 import com.cbw.book.service.BookService;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.util.StringUtils;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -14,6 +15,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
+@Slf4j
 @RestController
 @RequestMapping("/book")
 public class BookController {
@@ -49,6 +51,22 @@ public class BookController {
         ResponseResult<BookInfo> listByPage = bookService.getListByPage(pageRequest);
         return  listByPage;
 
+    }
+    @RequestMapping("/queryBookById")
+    public BookInfo queryBookById(Integer bookId){
+        log.info("查询的信息,bookId"+bookId);
+        return bookService.queryBookById(bookId);
+    }
+    @RequestMapping("/updateBook")
+    public String updateBook(BookInfo bookInfo){
+        log.info("修改图书,bookInfo: {}",bookInfo);
+        try{
+            bookService.updateBook(bookInfo);
+            return "";
+        }catch (Exception a){
+            log.error("修改图书出错,a: ",a);
+            return "修改图书异常";
+        }
     }
 
 

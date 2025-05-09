@@ -59,7 +59,16 @@
     </div>
     <script type="text/javascript" src="js/jquery.min.js"></script>
     <script>
-        
+        getBookInfo();
+        function getBookInfo(){
+            $.ajax({
+                type: "get",
+                url: ""
+
+            });
+                
+            
+        }
         function update() {
             alert("更新成功");
             location.href = "book_list.html"
