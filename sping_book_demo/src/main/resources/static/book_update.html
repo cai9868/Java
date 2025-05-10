@@ -63,15 +63,35 @@
         function getBookInfo(){
             $.ajax({
                 type: "get",
-                url: ""
+                url: "/book/queryBookById"+location.search,
+                success:function(bookInfo){
+                    $("#bookId").val(bookInfo.id);
+                    $("#bookName").val(bookInfo.bookName);
+                    $("#bookAuthor").val(bookInfo.author);
+                    $("#bookStock").val(bookInfo.count);
+                    $("#bookPrice").val(bookInfo.price);
+                    $("#form-control").val(bookInfo.publish);
+                    $("#bookStatus").val(bookInfo.status);
+                }
 
             });
                 
             
         }
         function update() {
-            alert("更新成功");
-            location.href = "book_list.html"
+           $.ajax({
+            type:"post",
+            url: "/book/updateBook ",
+            data: $("#updateBook").serialize(),
+            success: function(result){
+                if(result==""){
+                    location.href = "book_list.html?currentPage=1"
+                }else{
+                    alert(result);
+                }
+            }
+
+           });
         }
     </script>
 </body>

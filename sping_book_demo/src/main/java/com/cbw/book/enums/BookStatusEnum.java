@@ -3,7 +3,7 @@ package com.cbw.book.enums;
 public enum BookStatusEnum {
     DELETED(0,"删除"),
     NORMAL(1,"正常"),
-    FORBIDDEN(2,"不允许借问");
+    FORBIDDEN(2,"不允许借阅");
     
     private Integer code;
     private String desc;

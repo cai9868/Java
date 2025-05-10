@@ -61,4 +61,8 @@ public class BookService {
     public void updateBook(BookInfo bookInfo) {
             bookMapper.updateBook(bookInfo);
     }
+
+    public Integer bathDelete(List<Integer> ids){
+           return  bookMapper.bathDelete(ids);
+    }
 }

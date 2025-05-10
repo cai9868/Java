@@ -1,9 +1,10 @@
 package com.cbw.book.controller;
 
-import com.cbw.book.model.BookInfo;
-import com.cbw.book.model.PageRequest;
-import com.cbw.book.model.ResponseResult;
+import com.cbw.book.enums.ResultCodeEnum;
+import com.cbw.book.model.*;
 import com.cbw.book.service.BookService;
+import constant.Constants;
+import jakarta.servlet.http.HttpSession;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.util.StringUtils;
@@ -45,11 +46,19 @@ public class BookController {
 
     }
     @RequestMapping("/getListByPage")
-    public ResponseResult<BookInfo> getListByPage(PageRequest pageRequest){
+    public Result<ResponseResult<BookInfo>> getListByPage(PageRequest pageRequest, HttpSession session){
+        if(session.getAttribute(Constants.SESSION_USER_KEY)==null){
+            return Result.unlogin();
+        }
+        UserInfo userInfo = (UserInfo)session.getAttribute(Constants.SESSION_USER_KEY);
+        if(userInfo == null ||userInfo.getId()<=0){
+            //用户未登录
+            return Result.unlogin();
+        }
         //1.参数校验
         //2.返回参数
         ResponseResult<BookInfo> listByPage = bookService.getListByPage(pageRequest);
-        return  listByPage;
+        return Result.success(listByPage);
 
     }
     @RequestMapping("/queryBookById")

@@ -24,4 +24,6 @@ public interface BookMapper {
 
 
     Integer updateBook(BookInfo bookInfo);
+
+    Integer bathDelete(List<Integer> ids);
 }
