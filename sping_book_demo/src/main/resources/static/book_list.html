@@ -162,6 +162,15 @@
                                 } 
                             }
                         });
+                    },
+                    error:function(error){
+                        if(error.status==401){
+                            alert("用户未登录");
+                            location.href = "login.html"
+
+                        }
+                        console.log(error);
+
                     }
                 })
                 

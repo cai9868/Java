@@ -10,7 +10,7 @@ import java.util.Random;
 public class BookDao {
 
     public List<BookInfo> Data(){
-        List<BookInfo> bookInfos = new ArrayList<>();
+        List<BookInfo> bookInfos = new ArrayList();
         for(int i = 0;i<15;i++){
             BookInfo bookInfo = new BookInfo();
             bookInfo.setId(i);

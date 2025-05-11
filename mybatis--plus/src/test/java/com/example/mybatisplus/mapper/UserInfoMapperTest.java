@@ -73,7 +73,7 @@ class UserInfoMapperTest {
         userInfoMapper.delete(queryWrapper);
     }
 
-   
+
 
 
 }

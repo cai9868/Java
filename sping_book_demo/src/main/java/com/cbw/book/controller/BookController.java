@@ -1,9 +1,8 @@
 package com.cbw.book.controller;
 
-import com.cbw.book.enums.ResultCodeEnum;
 import com.cbw.book.model.*;
 import com.cbw.book.service.BookService;
-import constant.Constants;
+import com.cbw.book.constant.Constants;
 import jakarta.servlet.http.HttpSession;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -11,10 +10,7 @@ import org.springframework.util.StringUtils;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import java.math.BigDecimal;
-import java.util.ArrayList;
 import java.util.List;
-import java.util.Random;
 
 @Slf4j
 @RestController
@@ -47,14 +43,14 @@ public class BookController {
     }
     @RequestMapping("/getListByPage")
     public Result<ResponseResult<BookInfo>> getListByPage(PageRequest pageRequest, HttpSession session){
-        if(session.getAttribute(Constants.SESSION_USER_KEY)==null){
-            return Result.unlogin();
-        }
-        UserInfo userInfo = (UserInfo)session.getAttribute(Constants.SESSION_USER_KEY);
-        if(userInfo == null ||userInfo.getId()<=0){
-            //用户未登录
-            return Result.unlogin();
-        }
+//        if(session.getAttribute(Constants.SESSION_USER_KEY)==null){
+//            return Result.unlogin();
+//        }
+//        UserInfo userInfo = (UserInfo)session.getAttribute(Constants.SESSION_USER_KEY);
+//        if(userInfo == null ||userInfo.getId()<=0){
+//            //用户未登录
+//            return Result.unlogin();
+//        }
         //1.参数校验
         //2.返回参数
         ResponseResult<BookInfo> listByPage = bookService.getListByPage(pageRequest);
