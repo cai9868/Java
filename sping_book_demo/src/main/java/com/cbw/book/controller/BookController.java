@@ -1,5 +1,6 @@
 package com.cbw.book.controller;
 
+import com.cbw.book.enums.BookStatusEnum;
 import com.cbw.book.model.*;
 import com.cbw.book.service.BookService;
 import com.cbw.book.constant.Constants;
@@ -8,6 +9,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.util.StringUtils;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
@@ -18,12 +20,12 @@ import java.util.List;
 public class BookController {
     @Autowired
     private BookService bookService;
-    @RequestMapping("/getList")
-    public List<BookInfo> getList(){
-        BookService bookService = new BookService();
-        return  bookService.getList();
-    }
-    @RequestMapping("/addBook")
+//    @RequestMapping("/getList")
+//    public List<BookInfo> getList(){
+//        BookService bookService = new BookService();
+//        return  bookService.getList();
+//    }
+    @RequestMapping(value = "/addBook",produces = "application/json")
     public String addBook(BookInfo bookInfo){
         if(!StringUtils.hasLength(bookInfo.getBookName())
                 ||!StringUtils.hasLength(bookInfo.getAuthor())
@@ -62,17 +64,44 @@ public class BookController {
         log.info("查询的信息,bookId"+bookId);
         return bookService.queryBookById(bookId);
     }
-    @RequestMapping("/updateBook")
-    public String updateBook(BookInfo bookInfo){
+    @RequestMapping( "/updateBook")
+    public Result updateBook(BookInfo bookInfo){
         log.info("修改图书,bookInfo: {}",bookInfo);
         try{
             bookService.updateBook(bookInfo);
-            return "";
+            return Result.success("");
         }catch (Exception a){
             log.error("修改图书出错,a: ",a);
-            return "修改图书异常";
+            return Result.fail("修改图书异常");
         }
     }
+    @RequestMapping(value = "/deleteBook",produces = "application/json")
+    public String deleteBook(Integer bookId){
+        log.info("删除图书,bookId: {}",bookId);
+        try{
+            BookInfo bookInfo = new BookInfo();
+            bookInfo.setId(bookId);
+            bookInfo.setStatus(BookStatusEnum.DELETED.getCode());
+            bookService.updateBook(bookInfo);
+            return "";
+        }catch (Exception a){
+            log.error("删除图书出错,a: ",a);
+            return "删除图书异常";
+        }
+    }
+    @RequestMapping("/bathDelete")
+    public Boolean batchDelete(@RequestParam List<Integer> ids){
+        log.info("删除图书,bookIds: {}",ids);
+        try{
+            bookService.bathDelete(ids);
+            return true;
+        } catch (Exception e) {
+           log.error("批量删除图书失败,e: ",e);
+           return false;
+        }
+
+    }
+
 
 
 }

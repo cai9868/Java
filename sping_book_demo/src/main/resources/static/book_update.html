@@ -64,14 +64,28 @@
             $.ajax({
                 type: "get",
                 url: "/book/queryBookById"+location.search,
-                success:function(bookInfo){
+                success:function(result){
+                    if(result.code == "SUCCESS"&& result.data!=null){
+                        var bookInfo=result.data;
+                    if(bookInfo!=null){
                     $("#bookId").val(bookInfo.id);
                     $("#bookName").val(bookInfo.bookName);
                     $("#bookAuthor").val(bookInfo.author);
                     $("#bookStock").val(bookInfo.count);
                     $("#bookPrice").val(bookInfo.price);
-                    $("#form-control").val(bookInfo.publish);
+                    $("#bookPublisher").val(bookInfo.publish);
                     $("#bookStatus").val(bookInfo.status);
+
+                    }
+                    }
+                                    
+                },
+                error:function(error){
+                    if(error.status==401){
+                            alert("用户未登录");
+                            location.href = "login.html"
+
+                    }
                 }
 
             });
@@ -84,10 +98,10 @@
             url: "/book/updateBook ",
             data: $("#updateBook").serialize(),
             success: function(result){
-                if(result==""){
+                if(result.code=="SUCCESS"&& result.data==""){
                     location.href = "book_list.html?currentPage=1"
                 }else{
-                    alert(result);
+                    alert(result.errMsg);
                 }
             }
 
