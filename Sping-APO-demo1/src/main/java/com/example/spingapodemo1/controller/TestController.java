@@ -1,5 +1,6 @@
 package com.example.spingapodemo1.controller;
 
+import com.example.spingapodemo1.aspect.MyAspect;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -14,6 +15,7 @@ public class TestController {
 
         return 1;
     }
+    @MyAspect
     @RequestMapping("/t2")
     public boolean t2(){
         log.info("t2");
