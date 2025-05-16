@@ -1,0 +1,187 @@
+2025-05-16T20:51:22.386+08:00  INFO 37636 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 37636 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-16T20:51:22.387+08:00  INFO 37636 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-16T20:51:22.828+08:00  WARN 37636 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.spingblogdemo]' package. Please check your configuration.
+2025-05-16T20:51:23.051+08:00  INFO 37636 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-16T20:51:23.062+08:00  INFO 37636 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-16T20:51:23.063+08:00  INFO 37636 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-16T20:51:23.102+08:00  INFO 37636 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-16T20:51:23.102+08:00  INFO 37636 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 678 ms
+2025-05-16T20:51:23.324+08:00  WARN 37636 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'com.baomidou.mybatisplus.autoconfigure.MybatisPlusAutoConfiguration': Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'mybatis-plus-com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties': Could not bind properties to 'MybatisPlusProperties' : prefix=mybatis-plus, ignoreInvalidFields=false, ignoreUnknownFields=true
+2025-05-16T20:51:23.326+08:00  INFO 37636 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-05-16T20:51:23.335+08:00  INFO 37636 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-05-16T20:51:23.348+08:00 ERROR 37636 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to bind properties under 'mybatis-plus.configuration' to com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties$CoreConfiguration:
+
+    Reason: org.springframework.core.convert.ConverterNotFoundException: No converter found capable of converting from type [java.lang.String] to type [com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties$CoreConfiguration]
+
+Action:
+
+Update your application's configuration
+
+2025-05-16T20:54:28.504+08:00  INFO 40828 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 40828 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-16T20:54:28.505+08:00  INFO 40828 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-16T20:54:28.910+08:00  WARN 40828 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.spingblogdemo]' package. Please check your configuration.
+2025-05-16T20:54:29.091+08:00  INFO 40828 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-16T20:54:29.100+08:00  INFO 40828 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-16T20:54:29.100+08:00  INFO 40828 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-16T20:54:29.130+08:00  INFO 40828 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-16T20:54:29.130+08:00  INFO 40828 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 588 ms
+2025-05-16T20:54:29.314+08:00  WARN 40828 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'com.baomidou.mybatisplus.autoconfigure.MybatisPlusAutoConfiguration': Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'mybatis-plus-com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties': Could not bind properties to 'MybatisPlusProperties' : prefix=mybatis-plus, ignoreInvalidFields=false, ignoreUnknownFields=true
+2025-05-16T20:54:29.316+08:00  INFO 40828 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-05-16T20:54:29.323+08:00  INFO 40828 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-05-16T20:54:29.334+08:00 ERROR 40828 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to bind properties under 'mybatis-plus.configuration' to com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties$CoreConfiguration:
+
+    Reason: org.springframework.core.convert.ConverterNotFoundException: No converter found capable of converting from type [java.lang.String] to type [com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties$CoreConfiguration]
+
+Action:
+
+Update your application's configuration
+
+2025-05-16T20:55:15.082+08:00  INFO 40988 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 40988 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-16T20:55:15.084+08:00  INFO 40988 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-16T20:55:15.472+08:00  WARN 40988 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.spingblogdemo]' package. Please check your configuration.
+2025-05-16T20:55:15.656+08:00  INFO 40988 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-16T20:55:15.666+08:00  INFO 40988 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-16T20:55:15.666+08:00  INFO 40988 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-16T20:55:15.697+08:00  INFO 40988 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-16T20:55:15.697+08:00  INFO 40988 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 578 ms
+2025-05-16T20:55:15.887+08:00  WARN 40988 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'com.baomidou.mybatisplus.autoconfigure.MybatisPlusAutoConfiguration': Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'mybatis-plus-com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties': Could not bind properties to 'MybatisPlusProperties' : prefix=mybatis-plus, ignoreInvalidFields=false, ignoreUnknownFields=true
+2025-05-16T20:55:15.889+08:00  INFO 40988 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-05-16T20:55:15.896+08:00  INFO 40988 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-05-16T20:55:15.906+08:00 ERROR 40988 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to bind properties under 'mybatis-plus.configuration' to com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties$CoreConfiguration:
+
+    Reason: org.springframework.core.convert.ConverterNotFoundException: No converter found capable of converting from type [java.lang.String] to type [com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties$CoreConfiguration]
+
+Action:
+
+Update your application's configuration
+
+2025-05-16T20:56:38.009+08:00  INFO 29332 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 29332 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-16T20:56:38.011+08:00  INFO 29332 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-16T20:56:38.419+08:00  WARN 29332 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.spingblogdemo]' package. Please check your configuration.
+2025-05-16T20:56:38.627+08:00  INFO 29332 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-16T20:56:38.638+08:00  INFO 29332 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-16T20:56:38.638+08:00  INFO 29332 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-16T20:56:38.675+08:00  INFO 29332 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-16T20:56:38.675+08:00  INFO 29332 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 626 ms
+2025-05-16T20:56:38.891+08:00  WARN 29332 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'com.baomidou.mybatisplus.autoconfigure.MybatisPlusAutoConfiguration': Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'mybatis-plus-com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties': Could not bind properties to 'MybatisPlusProperties' : prefix=mybatis-plus, ignoreInvalidFields=false, ignoreUnknownFields=true
+2025-05-16T20:56:38.893+08:00  INFO 29332 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-05-16T20:56:38.901+08:00  INFO 29332 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-05-16T20:56:38.912+08:00 ERROR 29332 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to bind properties under 'mybatis-plus.configuration' to com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties$CoreConfiguration:
+
+    Reason: org.springframework.core.convert.ConverterNotFoundException: No converter found capable of converting from type [java.lang.String] to type [com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties$CoreConfiguration]
+
+Action:
+
+Update your application's configuration
+
+2025-05-16T21:08:25.638+08:00  INFO 43220 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 43220 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-16T21:08:25.639+08:00  INFO 43220 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-16T21:08:26.069+08:00  WARN 43220 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.spingblogdemo]' package. Please check your configuration.
+2025-05-16T21:08:26.277+08:00  INFO 43220 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-16T21:08:26.294+08:00  INFO 43220 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-16T21:08:26.294+08:00  INFO 43220 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-16T21:08:26.332+08:00  INFO 43220 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-16T21:08:26.332+08:00  INFO 43220 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 654 ms
+2025-05-16T21:08:26.578+08:00  WARN 43220 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'com.baomidou.mybatisplus.autoconfigure.MybatisPlusAutoConfiguration': Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'mybatis-plus-com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties': Could not bind properties to 'MybatisPlusProperties' : prefix=mybatis-plus, ignoreInvalidFields=false, ignoreUnknownFields=true
+2025-05-16T21:08:26.580+08:00  INFO 43220 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-05-16T21:08:26.589+08:00  INFO 43220 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-05-16T21:08:26.603+08:00 ERROR 43220 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to bind properties under 'mybatis-plus.configuration' to com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties$CoreConfiguration:
+
+    Reason: org.springframework.core.convert.ConverterNotFoundException: No converter found capable of converting from type [java.lang.String] to type [com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties$CoreConfiguration]
+
+Action:
+
+Update your application's configuration
+
+2025-05-16T21:11:03.707+08:00  INFO 30668 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 30668 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-16T21:11:03.709+08:00  INFO 30668 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-16T21:11:04.084+08:00  WARN 30668 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.spingblogdemo]' package. Please check your configuration.
+2025-05-16T21:11:04.266+08:00  INFO 30668 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-16T21:11:04.274+08:00  INFO 30668 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-16T21:11:04.275+08:00  INFO 30668 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-16T21:11:04.304+08:00  INFO 30668 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-16T21:11:04.305+08:00  INFO 30668 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 560 ms
+2025-05-16T21:11:04.603+08:00  INFO 30668 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-16T21:11:04.607+08:00  INFO 30668 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.223 seconds (process running for 1.623)
+2025-05-16T21:11:43.846+08:00  INFO 30668 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-16T21:11:43.852+08:00  INFO 30668 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-16T21:12:51.253+08:00  INFO 42392 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 42392 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-16T21:12:51.255+08:00  INFO 42392 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-16T21:12:51.631+08:00  WARN 42392 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.spingblogdemo]' package. Please check your configuration.
+2025-05-16T21:12:51.827+08:00  INFO 42392 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-16T21:12:51.836+08:00  INFO 42392 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-16T21:12:51.836+08:00  INFO 42392 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-16T21:12:51.868+08:00  INFO 42392 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-16T21:12:51.868+08:00  INFO 42392 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 577 ms
+2025-05-16T21:12:52.160+08:00  INFO 42392 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-16T21:12:52.165+08:00  INFO 42392 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.244 seconds (process running for 1.633)
+2025-05-16T21:13:29.153+08:00  INFO 42392 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-16T21:13:29.154+08:00  INFO 42392 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-16T21:13:29.154+08:00  INFO 42392 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-16T21:19:52.158+08:00  INFO 42392 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-16T21:19:52.163+08:00  INFO 42392 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-16T21:22:28.970+08:00  INFO 46796 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 46796 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-16T21:22:28.972+08:00  INFO 46796 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-16T21:22:29.378+08:00  WARN 46796 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.spingblogdemo]' package. Please check your configuration.
+2025-05-16T21:22:29.588+08:00  INFO 46796 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-16T21:22:29.600+08:00  INFO 46796 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-16T21:22:29.600+08:00  INFO 46796 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-16T21:22:29.635+08:00  INFO 46796 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-16T21:22:29.635+08:00  INFO 46796 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 623 ms
+2025-05-16T21:22:29.948+08:00  INFO 46796 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-16T21:22:29.953+08:00  INFO 46796 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.343 seconds (process running for 1.904)
+2025-05-16T21:22:32.327+08:00  INFO 46796 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-16T21:22:32.328+08:00  INFO 46796 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-16T21:22:32.329+08:00  INFO 46796 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-05-16T21:25:40.249+08:00  INFO 46796 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-16T21:25:40.253+08:00  INFO 46796 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
