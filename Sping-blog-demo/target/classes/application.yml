@@ -10,4 +10,4 @@ mybatis-plus:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
 logging:
   file:
-    name: spring-blog.log
+    name: spring -blog.log
