@@ -1,6 +1,7 @@
 package com.example.spingblogdemo.service.impl;
 
 import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
+import com.example.spingblogdemo.common.util.BeanParseUtils;
 import com.example.spingblogdemo.mapper.BlogInfoMapper;
 import com.example.spingblogdemo.pojo.dataobject.BlogInfo;
 import com.example.spingblogdemo.pojo.response.BlogInfoResponse;
@@ -23,11 +24,18 @@ public class BlogServiceImpl implements BlogService {
         queryWrapper.lambda().eq(BlogInfo::getDeleteFlag,0);
         List<BlogInfo> blogInfos = blogInfoMapper.selectList(queryWrapper);
 
-         List<BlogInfoResponse> blogInfoResponses = blogInfos.stream().map(x->{
-            BlogInfoResponse blogInfoResponse = new BlogInfoResponse();
-            BeanUtils.copyProperties(x,blogInfoResponse);
-            return blogInfoResponse;
-        }).collect(Collectors.toList());
+         List<BlogInfoResponse> blogInfoResponses = blogInfos.stream()
+                 .map(blogInfo-> BeanParseUtils.trans(blogInfo))
+                 .collect(Collectors.toList());
         return blogInfoResponses;
+    }
+
+    @Override
+    public BlogInfoResponse getBlogDetail(Integer blogId) {
+        QueryWrapper<BlogInfo> queryWrapper = new QueryWrapper<>();
+        queryWrapper.lambda().eq(BlogInfo::getDeleteFlag,0)
+                .eq(BlogInfo::getId,blogId);
+        BlogInfo blogInfo = blogInfoMapper.selectOne(queryWrapper);
+        return BeanParseUtils.trans(blogInfo);
     }
 }

@@ -1,8 +1,10 @@
 package com.example.spingblogdemo.pojo.response;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
 import lombok.Data;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 @Data
 public class BlogInfoResponse {
@@ -10,5 +12,10 @@ public class BlogInfoResponse {
     private String title;
     private String content;
     private String userId;
-    private LocalDate createTime;
+     @JsonFormat(pattern="yyyy-MM-dd")
+    private LocalDateTime createTime;
+
+//    public String getContent() {
+//        return content==null?"":content.substring(0,100);
+//    }
 }
