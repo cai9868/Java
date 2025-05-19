@@ -23,7 +23,7 @@ public class UserServiceImpl implements UserService {
     @Override
     public UserLoginResponse checkpassword(UserLoginRequest userLoginRequest) {
         QueryWrapper<UserInfo> queryWrapper = new QueryWrapper<>();
-        queryWrapper.lambda().eq(UserInfo::getUsername,userLoginRequest.getUsername())
+        queryWrapper.lambda().eq(UserInfo::getUserName,userLoginRequest.getUsername())
                 .eq(UserInfo::getDeleteFlag,0);
         UserInfo userInfo = userInfoMapper.selectOne(queryWrapper);
         if(userInfo==null){
@@ -34,7 +34,7 @@ public class UserServiceImpl implements UserService {
         }
         Map<String,Object> map = new HashMap<>();
         map.put("id",userInfo.getId());
-        map.put("username",userInfo.getUsername());
+        map.put("username",userInfo.getUserName());
         String token = JwtUtils.genToken(map);
 
         return new UserLoginResponse(userInfo.getId(),token);

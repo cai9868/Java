@@ -10,17 +10,25 @@ import java.security.Key;
 import java.util.Map;
 
 public class JwtUtils {
+    //生成密钥的 Base64 编码字符串
     private static String SECRET_STRING ="eYebkZKuAQHKnq0y38eIS3z1PP1CGP6KTJxH3GPfp0Y=";
+    //将其转化为 Key 对象，采用 HMAC-SHA 算法进行对称签名
     private static Key key = Keys.hmacShaKeyFor(SECRET_STRING.getBytes(StandardCharsets.UTF_8));
+
     public static String genToken(Map<String, Object> claims) {
         String compact= Jwts.builder()
+                //payload载荷信息，优化建议：添加过期时间
                 .setClaims(claims)
+                //Signature签名
                 .signWith(key)
+                //拼接
                 .compact();
         return compact;
     }
     public static Claims parse(String token) {
+        //通过 parserBuilder 配置签名密钥。
         JwtParser build = Jwts.parserBuilder().setSigningKey(key).build();
+        //提取 Payload 部分
         Claims claims = build.parseClaimsJws(token).getBody();
         return claims;
     }
