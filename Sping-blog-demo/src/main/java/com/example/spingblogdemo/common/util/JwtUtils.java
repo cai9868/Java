@@ -4,11 +4,14 @@ import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.JwtParser;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.util.StringUtils;
 
 import java.nio.charset.StandardCharsets;
 import java.security.Key;
 import java.util.Map;
 
+@Slf4j
 public class JwtUtils {
     //生成密钥的 Base64 编码字符串
     private static String SECRET_STRING ="eYebkZKuAQHKnq0y38eIS3z1PP1CGP6KTJxH3GPfp0Y=";
@@ -26,10 +29,18 @@ public class JwtUtils {
         return compact;
     }
     public static Claims parse(String token) {
+        if(!StringUtils.hasLength(token)) {
+            return null;
+        }
         //通过 parserBuilder 配置签名密钥。
         JwtParser build = Jwts.parserBuilder().setSigningKey(key).build();
-        //提取 Payload 部分
-        Claims claims = build.parseClaimsJws(token).getBody();
+        Claims claims = null;
+        try {
+            //提取 Payload 部分
+            claims = build.parseClaimsJws(token).getBody();
+        }catch (Exception e) {
+            log.error("token解析失败，token:{}",token);
+        }
         return claims;
     }
 }

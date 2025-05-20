@@ -1,277 +1,38 @@
-2025-05-19T12:27:08.899+08:00  INFO 39012 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 39012 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
-2025-05-19T12:27:08.904+08:00  INFO 39012 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
-2025-05-19T12:27:09.760+08:00  INFO 39012 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
-2025-05-19T12:27:09.772+08:00  INFO 39012 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-05-19T12:27:09.772+08:00  INFO 39012 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
-2025-05-19T12:27:09.811+08:00  INFO 39012 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-05-19T12:27:09.811+08:00  INFO 39012 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 865 ms
-2025-05-19T12:27:10.348+08:00  INFO 39012 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
-2025-05-19T12:27:10.352+08:00  INFO 39012 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.858 seconds (process running for 2.462)
-2025-05-19T12:29:23.946+08:00  INFO 39012 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-05-19T12:29:23.947+08:00  INFO 39012 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-05-19T12:29:23.948+08:00  INFO 39012 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2025-05-19T12:29:23.974+08:00 ERROR 39012 --- [http-nio-8080-exec-1] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
+2025-05-20T09:40:29.903+08:00  INFO 11520 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 11520 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T09:40:29.907+08:00  INFO 11520 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T09:40:30.786+08:00  INFO 11520 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T09:40:30.800+08:00  INFO 11520 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T09:40:30.800+08:00  INFO 11520 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T09:40:30.839+08:00  INFO 11520 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T09:40:30.839+08:00  INFO 11520 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 894 ms
+2025-05-20T09:40:31.360+08:00  INFO 11520 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T09:40:31.365+08:00  INFO 11520 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.81 seconds (process running for 3.966)
+2025-05-20T09:42:09.252+08:00  INFO 11520 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T09:42:09.253+08:00  INFO 11520 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T09:42:09.254+08:00  INFO 11520 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-20T09:42:09.350+08:00  INFO 11520 --- [http-nio-8080-exec-2] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T09:42:09.423+08:00  INFO 11520 --- [http-nio-8080-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-05-20T09:42:09.559+08:00  INFO 11520 --- [http-nio-8080-exec-2] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@466f248e
+2025-05-20T09:42:09.560+08:00  INFO 11520 --- [http-nio-8080-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-05-20T09:50:44.763+08:00  INFO 11520 --- [http-nio-8080-exec-7] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T09:50:44.813+08:00  INFO 11520 --- [http-nio-8080-exec-9] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:52:36.552+08:00  INFO 11520 --- [http-nio-8080-exec-6] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:52:53.042+08:00  INFO 11520 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:52:54.364+08:00  INFO 11520 --- [http-nio-8080-exec-5] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:53:11.109+08:00  INFO 11520 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:53:11.829+08:00  INFO 11520 --- [http-nio-8080-exec-7] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:53:12.535+08:00  INFO 11520 --- [http-nio-8080-exec-8] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:53:29.411+08:00  INFO 11520 --- [http-nio-8080-exec-9] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T09:53:36.256+08:00  WARN 11520 --- [http-nio-8080-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public com.example.spingblogdemo.pojo.response.UserLoginResponse com.example.spingblogdemo.controller.UserController.login(com.example.spingblogdemo.pojo.request.UserLoginRequest)]
+2025-05-20T09:53:49.110+08:00  INFO 11520 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:53:56.526+08:00  INFO 11520 --- [http-nio-8080-exec-6] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:54:00.008+08:00  INFO 11520 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:56:17.417+08:00  INFO 11520 --- [http-nio-8080-exec-8] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T09:56:28.472+08:00  INFO 11520 --- [http-nio-8080-exec-9] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T09:56:28.476+08:00 ERROR 11520 --- [http-nio-8080-exec-9] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
 
-org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public com.example.spingblogdemo.pojo.response.UserLoginResponse com.example.spingblogdemo.controller.UserController.login(com.example.spingblogdemo.pojo.request.UserLoginRequest)
-	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.readWithMessageConverters(RequestResponseBodyMethodProcessor.java:179) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:150) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:227) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:181) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.40.jar:6.0]
-	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.40.jar:6.0]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at java.base/java.lang.Thread.run(Thread.java:1575) ~[na:na]
-
-2025-05-19T12:32:12.918+08:00 ERROR 39012 --- [http-nio-8080-exec-3] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
-
-org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character ('u' (code 117)): was expecting double-quote to start field name
-	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.readJavaType(AbstractJackson2HttpMessageConverter.java:409) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.read(AbstractJackson2HttpMessageConverter.java:357) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodArgumentResolver.readWithMessageConverters(AbstractMessageConverterMethodArgumentResolver.java:204) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.readWithMessageConverters(RequestResponseBodyMethodProcessor.java:176) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:150) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:227) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:181) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.40.jar:6.0]
-	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.40.jar:6.0]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at java.base/java.lang.Thread.run(Thread.java:1575) ~[na:na]
-Caused by: com.fasterxml.jackson.core.JsonParseException: Unexpected character ('u' (code 117)): was expecting double-quote to start field name
- at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 2, column: 5]
-	at com.fasterxml.jackson.core.JsonParser._constructReadException(JsonParser.java:2660) ~[jackson-core-2.18.3.jar:2.18.3]
-	at com.fasterxml.jackson.core.base.ParserMinimalBase._reportUnexpectedChar(ParserMinimalBase.java:741) ~[jackson-core-2.18.3.jar:2.18.3]
-	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser._handleOddName(UTF8StreamJsonParser.java:2103) ~[jackson-core-2.18.3.jar:2.18.3]
-	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser._parseName(UTF8StreamJsonParser.java:1753) ~[jackson-core-2.18.3.jar:2.18.3]
-	at com.fasterxml.jackson.core.json.UTF8StreamJsonParser.nextToken(UTF8StreamJsonParser.java:757) ~[jackson-core-2.18.3.jar:2.18.3]
-	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:181) ~[jackson-databind-2.18.3.jar:2.18.3]
-	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342) ~[jackson-databind-2.18.3.jar:2.18.3]
-	at com.fasterxml.jackson.databind.ObjectReader._bindAndClose(ObjectReader.java:2131) ~[jackson-databind-2.18.3.jar:2.18.3]
-	at com.fasterxml.jackson.databind.ObjectReader.readValue(ObjectReader.java:1501) ~[jackson-databind-2.18.3.jar:2.18.3]
-	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.readJavaType(AbstractJackson2HttpMessageConverter.java:398) ~[spring-web-6.2.6.jar:6.2.6]
-	... 51 common frames omitted
-
-2025-05-19T12:32:52.025+08:00 ERROR 39012 --- [http-nio-8080-exec-4] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
-
-org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.example.spingblogdemo.pojo.response.UserLoginResponse com.example.spingblogdemo.controller.UserController.login(com.example.spingblogdemo.pojo.request.UserLoginRequest): [Field error in object 'userLoginRequest' on field 'password': rejected value [null]; codes [NotNull.userLoginRequest.password,NotNull.password,NotNull.java.lang.String,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [userLoginRequest.password,password]; arguments []; default message [password]]; default message [密码不能为空]] 
-	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:159) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:227) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:181) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.40.jar:6.0]
-	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.40.jar:6.0]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at java.base/java.lang.Thread.run(Thread.java:1575) ~[na:na]
-
-2025-05-19T12:33:01.082+08:00 ERROR 39012 --- [http-nio-8080-exec-5] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
-
-org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.example.spingblogdemo.pojo.response.UserLoginResponse com.example.spingblogdemo.controller.UserController.login(com.example.spingblogdemo.pojo.request.UserLoginRequest): [Field error in object 'userLoginRequest' on field 'password': rejected value [null]; codes [NotNull.userLoginRequest.password,NotNull.password,NotNull.java.lang.String,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [userLoginRequest.password,password]; arguments []; default message [password]]; default message [密码不能为空]] 
-	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:159) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:227) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:181) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.40.jar:6.0]
-	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.40.jar:6.0]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at java.base/java.lang.Thread.run(Thread.java:1575) ~[na:na]
-
-2025-05-19T12:33:11.060+08:00  INFO 39012 --- [http-nio-8080-exec-6] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
-2025-05-19T12:33:11.137+08:00  INFO 39012 --- [http-nio-8080-exec-6] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-05-19T12:33:11.282+08:00  INFO 39012 --- [http-nio-8080-exec-6] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@48cfc5a
-2025-05-19T12:33:11.284+08:00  INFO 39012 --- [http-nio-8080-exec-6] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-05-19T12:33:11.772+08:00 ERROR 39012 --- [http-nio-8080-exec-6] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
-
-org.springframework.jdbc.BadSqlGrammarException: 
-### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'username' in 'field list'
-### The error may exist in com/example/spingblogdemo/mapper/UserInfoMapper.java (best guess)
-### The error may involve defaultParameterMap
-### The error occurred while setting parameters
-### SQL: SELECT  id,username,password,githuburl,delete_flag,create_time,update_time  FROM user_info      WHERE  (username = ? AND delete_flag = ?)
-### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'username' in 'field list'
-; bad SQL grammar []
-	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:246) ~[spring-jdbc-6.2.6.jar:6.2.6]
-	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107) ~[spring-jdbc-6.2.6.jar:6.2.6]
-	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:92) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:439) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	at jdk.proxy2/jdk.proxy2.$Proxy68.selectList(Unknown Source) ~[na:na]
-	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:224) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:164) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:152) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at jdk.proxy2/jdk.proxy2.$Proxy71.selectList(Unknown Source) ~[na:na]
-	at com.baomidou.mybatisplus.core.mapper.BaseMapper.selectOne(BaseMapper.java:222) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at java.base/java.lang.invoke.MethodHandle.invokeWithArguments(MethodHandle.java:733) ~[na:na]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$DefaultMethodInvoker.invoke(MybatisMapperProxy.java:166) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at jdk.proxy2/jdk.proxy2.$Proxy71.selectOne(Unknown Source) ~[na:na]
-	at com.baomidou.mybatisplus.core.mapper.BaseMapper.selectOne(BaseMapper.java:211) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at java.base/java.lang.invoke.MethodHandle.invokeWithArguments(MethodHandle.java:733) ~[na:na]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$DefaultMethodInvoker.invoke(MybatisMapperProxy.java:166) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at jdk.proxy2/jdk.proxy2.$Proxy71.selectOne(Unknown Source) ~[na:na]
-	at com.example.spingblogdemo.service.impl.UserServiceImpl.checkpassword(UserServiceImpl.java:28) ~[classes/:na]
+com.example.spingblogdemo.common.exception.BlogException: null
+	at com.example.spingblogdemo.service.impl.UserServiceImpl.checkpassword(UserServiceImpl.java:30) ~[classes/:na]
 	at com.example.spingblogdemo.controller.UserController.login(UserController.java:21) ~[classes/:na]
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
@@ -321,117 +82,58 @@ org.springframework.jdbc.BadSqlGrammarException:
 	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
 	at java.base/java.lang.Thread.run(Thread.java:1575) ~[na:na]
-Caused by: java.sql.SQLSyntaxErrorException: Unknown column 'username' in 'field list'
-	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:382) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44) ~[HikariCP-5.1.0.jar:na]
-	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java) ~[HikariCP-5.1.0.jar:na]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
-	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58) ~[mybatis-3.5.15.jar:3.5.15]
-	at jdk.proxy3/jdk.proxy3.$Proxy81.execute(Unknown Source) ~[na:na]
-	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:65) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:80) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:65) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:90) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142) ~[mybatis-3.5.15.jar:3.5.15]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
-	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:425) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	... 67 common frames omitted
 
-2025-05-19T12:34:35.348+08:00 ERROR 39012 --- [http-nio-8080-exec-8] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
+2025-05-20T09:56:35.953+08:00  INFO 11520 --- [http-nio-8080-exec-10] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T09:58:13.231+08:00  INFO 11520 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T09:58:39.533+08:00  INFO 11520 --- [http-nio-8080-exec-10] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T09:58:39.610+08:00  INFO 11520 --- [http-nio-8080-exec-10] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:03:36.100+08:00  INFO 11520 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:03:36.106+08:00  INFO 11520 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T10:03:36.109+08:00  INFO 11520 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-05-20T10:03:36.115+08:00  INFO 11520 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-05-20T10:03:40.887+08:00  INFO 10980 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 10980 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T10:03:40.888+08:00  INFO 10980 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T10:03:41.618+08:00  INFO 10980 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T10:03:41.629+08:00  INFO 10980 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T10:03:41.629+08:00  INFO 10980 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T10:03:41.663+08:00  INFO 10980 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T10:03:41.663+08:00  INFO 10980 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 739 ms
+2025-05-20T10:03:42.130+08:00  INFO 10980 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T10:03:42.134+08:00  INFO 10980 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.551 seconds (process running for 2.1)
+2025-05-20T10:03:43.890+08:00  INFO 10980 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T10:03:43.890+08:00  INFO 10980 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T10:03:43.891+08:00  INFO 10980 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-05-20T10:03:43.948+08:00  INFO 10980 --- [http-nio-8080-exec-10] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:03:44.990+08:00  INFO 10980 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:03:45.308+08:00  INFO 10980 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:03:45.487+08:00  INFO 10980 --- [http-nio-8080-exec-8] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:03:45.670+08:00  INFO 10980 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:03:45.849+08:00  INFO 10980 --- [http-nio-8080-exec-6] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:03:46.033+08:00  INFO 10980 --- [http-nio-8080-exec-5] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:12:19.916+08:00  INFO 10980 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:12:19.922+08:00  INFO 10980 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T10:12:22.771+08:00  INFO 16284 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 16284 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T10:12:22.772+08:00  INFO 16284 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T10:12:23.458+08:00  INFO 16284 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T10:12:23.467+08:00  INFO 16284 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T10:12:23.467+08:00  INFO 16284 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T10:12:23.497+08:00  INFO 16284 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T10:12:23.497+08:00  INFO 16284 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 690 ms
+2025-05-20T10:12:23.913+08:00  INFO 16284 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T10:12:23.918+08:00  INFO 16284 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.459 seconds (process running for 1.844)
+2025-05-20T10:12:28.003+08:00  INFO 16284 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T10:12:28.004+08:00  INFO 16284 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T10:12:28.004+08:00  INFO 16284 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-20T10:12:28.069+08:00  INFO 16284 --- [http-nio-8080-exec-7] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:12:29.108+08:00  INFO 16284 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:13:33.885+08:00  INFO 16284 --- [http-nio-8080-exec-2] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T10:13:33.947+08:00  INFO 16284 --- [http-nio-8080-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-05-20T10:13:34.068+08:00  INFO 16284 --- [http-nio-8080-exec-2] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@36eb2cc9
+2025-05-20T10:13:34.070+08:00  INFO 16284 --- [http-nio-8080-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-05-20T10:13:34.123+08:00 ERROR 16284 --- [http-nio-8080-exec-2] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
 
-org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.example.spingblogdemo.pojo.response.UserLoginResponse com.example.spingblogdemo.controller.UserController.login(com.example.spingblogdemo.pojo.request.UserLoginRequest): [Field error in object 'userLoginRequest' on field 'username': rejected value [null]; codes [NotNull.userLoginRequest.username,NotNull.username,NotNull.java.lang.String,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [userLoginRequest.username,username]; arguments []; default message [username]]; default message [用户名不能为空]] 
-	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:159) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:227) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:181) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.40.jar:6.0]
-	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.40.jar:6.0]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.6.jar:6.2.6]
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
-	at java.base/java.lang.Thread.run(Thread.java:1575) ~[na:na]
-
-2025-05-19T12:34:58.376+08:00  INFO 39012 --- [http-nio-8080-exec-9] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
-2025-05-19T12:34:58.379+08:00 ERROR 39012 --- [http-nio-8080-exec-9] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
-
-org.springframework.jdbc.BadSqlGrammarException: 
-### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'username' in 'field list'
-### The error may exist in com/example/spingblogdemo/mapper/UserInfoMapper.java (best guess)
-### The error may involve defaultParameterMap
-### The error occurred while setting parameters
-### SQL: SELECT  id,username,password,githuburl,delete_flag,create_time,update_time  FROM user_info      WHERE  (username = ? AND delete_flag = ?)
-### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'username' in 'field list'
-; bad SQL grammar []
-	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:246) ~[spring-jdbc-6.2.6.jar:6.2.6]
-	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107) ~[spring-jdbc-6.2.6.jar:6.2.6]
-	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:92) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:439) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	at jdk.proxy2/jdk.proxy2.$Proxy68.selectList(Unknown Source) ~[na:na]
-	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:224) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:164) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:152) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at jdk.proxy2/jdk.proxy2.$Proxy71.selectList(Unknown Source) ~[na:na]
-	at com.baomidou.mybatisplus.core.mapper.BaseMapper.selectOne(BaseMapper.java:222) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at java.base/java.lang.invoke.MethodHandle.invokeWithArguments(MethodHandle.java:733) ~[na:na]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$DefaultMethodInvoker.invoke(MybatisMapperProxy.java:166) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at jdk.proxy2/jdk.proxy2.$Proxy71.selectOne(Unknown Source) ~[na:na]
-	at com.baomidou.mybatisplus.core.mapper.BaseMapper.selectOne(BaseMapper.java:211) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at java.base/java.lang.invoke.MethodHandle.invokeWithArguments(MethodHandle.java:733) ~[na:na]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$DefaultMethodInvoker.invoke(MybatisMapperProxy.java:166) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at jdk.proxy2/jdk.proxy2.$Proxy71.selectOne(Unknown Source) ~[na:na]
-	at com.example.spingblogdemo.service.impl.UserServiceImpl.checkpassword(UserServiceImpl.java:28) ~[classes/:na]
+com.example.spingblogdemo.common.exception.BlogException: null
+	at com.example.spingblogdemo.service.impl.UserServiceImpl.checkpassword(UserServiceImpl.java:30) ~[classes/:na]
 	at com.example.spingblogdemo.controller.UserController.login(UserController.java:21) ~[classes/:na]
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
@@ -444,8 +146,8 @@ org.springframework.jdbc.BadSqlGrammarException:
 	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.6.jar:6.2.6]
 	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.6.jar:6.2.6]
 	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.40.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.6.jar:6.2.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.40.jar:6.0]
 	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.6.jar:6.2.6]
 	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.40.jar:6.0]
 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
@@ -481,84 +183,234 @@ org.springframework.jdbc.BadSqlGrammarException:
 	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
 	at java.base/java.lang.Thread.run(Thread.java:1575) ~[na:na]
-Caused by: java.sql.SQLSyntaxErrorException: Unknown column 'username' in 'field list'
-	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:382) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44) ~[HikariCP-5.1.0.jar:na]
-	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java) ~[HikariCP-5.1.0.jar:na]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
-	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58) ~[mybatis-3.5.15.jar:3.5.15]
-	at jdk.proxy3/jdk.proxy3.$Proxy81.execute(Unknown Source) ~[na:na]
-	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:65) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:80) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:65) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:90) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142) ~[mybatis-3.5.15.jar:3.5.15]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
-	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:425) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	... 67 common frames omitted
 
-2025-05-19T12:37:06.699+08:00  INFO 39012 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-05-19T12:37:06.705+08:00  INFO 39012 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-05-19T12:37:06.708+08:00  INFO 39012 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2025-05-19T12:37:06.714+08:00  INFO 39012 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2025-05-19T12:37:31.050+08:00  INFO 37736 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 37736 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
-2025-05-19T12:37:31.052+08:00  INFO 37736 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
-2025-05-19T12:37:31.695+08:00  INFO 37736 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
-2025-05-19T12:37:31.704+08:00  INFO 37736 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-05-19T12:37:31.706+08:00  INFO 37736 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
-2025-05-19T12:37:31.739+08:00  INFO 37736 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-05-19T12:37:31.739+08:00  INFO 37736 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 646 ms
-2025-05-19T12:37:32.231+08:00  INFO 37736 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
-2025-05-19T12:37:32.236+08:00  INFO 37736 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.516 seconds (process running for 1.95)
-2025-05-19T12:37:36.754+08:00  INFO 37736 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-05-19T12:37:36.756+08:00  INFO 37736 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-05-19T12:37:36.756+08:00  INFO 37736 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
-2025-05-19T12:37:36.841+08:00  INFO 37736 --- [http-nio-8080-exec-1] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
-2025-05-19T12:37:36.896+08:00  INFO 37736 --- [http-nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-05-19T12:37:37.003+08:00  INFO 37736 --- [http-nio-8080-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@78040e07
-2025-05-19T12:37:37.005+08:00  INFO 37736 --- [http-nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-05-19T12:37:37.441+08:00 ERROR 37736 --- [http-nio-8080-exec-1] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
+2025-05-20T10:13:48.899+08:00  INFO 16284 --- [http-nio-8080-exec-4] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T10:13:48.992+08:00  INFO 16284 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:14:29.027+08:00  INFO 16284 --- [http-nio-8080-exec-9] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:14:31.707+08:00  INFO 16284 --- [http-nio-8080-exec-6] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:15:05.673+08:00  INFO 16284 --- [http-nio-8080-exec-5] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T10:15:05.721+08:00  INFO 16284 --- [http-nio-8080-exec-6] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:23:57.914+08:00  INFO 16284 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:23:57.919+08:00  INFO 16284 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T10:23:57.921+08:00  INFO 16284 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-05-20T10:23:57.925+08:00  INFO 16284 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-05-20T10:23:59.649+08:00  INFO 32800 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 32800 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T10:23:59.650+08:00  INFO 32800 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T10:24:00.298+08:00  INFO 32800 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T10:24:00.307+08:00  INFO 32800 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T10:24:00.307+08:00  INFO 32800 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T10:24:00.338+08:00  INFO 32800 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T10:24:00.339+08:00  INFO 32800 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 651 ms
+2025-05-20T10:24:00.746+08:00  INFO 32800 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T10:24:00.751+08:00  INFO 32800 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.418 seconds (process running for 1.809)
+2025-05-20T10:24:14.193+08:00  INFO 32800 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T10:24:14.193+08:00  INFO 32800 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T10:24:14.194+08:00  INFO 32800 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-05-20T10:24:23.122+08:00  INFO 32800 --- [http-nio-8080-exec-2] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T10:24:23.180+08:00  INFO 32800 --- [http-nio-8080-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-05-20T10:24:23.290+08:00  INFO 32800 --- [http-nio-8080-exec-2] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@a7ccd2
+2025-05-20T10:24:23.291+08:00  INFO 32800 --- [http-nio-8080-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-05-20T10:24:23.409+08:00  INFO 32800 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:24:57.410+08:00  INFO 32800 --- [http-nio-8080-exec-7] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:24:58.209+08:00  INFO 32800 --- [http-nio-8080-exec-8] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:24:58.402+08:00  INFO 32800 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:24:58.600+08:00  INFO 32800 --- [http-nio-8080-exec-10] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:24:58.772+08:00  INFO 32800 --- [http-nio-8080-exec-6] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:24:58.957+08:00  INFO 32800 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:24:59.163+08:00  INFO 32800 --- [http-nio-8080-exec-5] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:24:59.570+08:00  INFO 32800 --- [http-nio-8080-exec-9] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:24:59.789+08:00  INFO 32800 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:24:59.943+08:00  INFO 32800 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:25:00.110+08:00  INFO 32800 --- [http-nio-8080-exec-7] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:25:00.289+08:00  INFO 32800 --- [http-nio-8080-exec-8] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:29:06.204+08:00  INFO 32800 --- [http-nio-8080-exec-4] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T10:29:08.499+08:00  INFO 32800 --- [http-nio-8080-exec-5] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T10:29:27.306+08:00  WARN 32800 --- [http-nio-8080-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.example.spingblogdemo.pojo.response.UserLoginResponse com.example.spingblogdemo.controller.UserController.login(com.example.spingblogdemo.pojo.request.UserLoginRequest): [Field error in object 'userLoginRequest' on field 'username': rejected value [null]; codes [NotNull.userLoginRequest.username,NotNull.username,NotNull.java.lang.String,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [userLoginRequest.username,username]; arguments []; default message [username]]; default message [用户名不能为空]] ]
+2025-05-20T10:29:32.977+08:00  INFO 32800 --- [http-nio-8080-exec-7] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T10:29:42.437+08:00  INFO 32800 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:29:42.442+08:00  INFO 32800 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T10:29:42.445+08:00  INFO 32800 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-05-20T10:29:42.450+08:00  INFO 32800 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-05-20T10:29:44.089+08:00  INFO 4852 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 4852 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T10:29:44.091+08:00  INFO 4852 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T10:29:44.730+08:00  INFO 4852 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T10:29:44.739+08:00  INFO 4852 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T10:29:44.739+08:00  INFO 4852 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T10:29:44.770+08:00  INFO 4852 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T10:29:44.770+08:00  INFO 4852 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 644 ms
+2025-05-20T10:29:45.178+08:00  INFO 4852 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T10:29:45.183+08:00  INFO 4852 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.433 seconds (process running for 1.882)
+2025-05-20T10:29:57.388+08:00  INFO 4852 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T10:29:57.388+08:00  INFO 4852 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T10:29:57.389+08:00  INFO 4852 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-05-20T10:29:57.439+08:00  INFO 4852 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:32:30.558+08:00  INFO 4852 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:32:30.563+08:00  INFO 4852 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T10:32:33.288+08:00  INFO 32968 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 32968 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T10:32:33.289+08:00  INFO 32968 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T10:32:33.948+08:00  INFO 32968 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T10:32:33.957+08:00  INFO 32968 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T10:32:33.958+08:00  INFO 32968 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T10:32:33.989+08:00  INFO 32968 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T10:32:33.989+08:00  INFO 32968 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 666 ms
+2025-05-20T10:32:34.418+08:00  INFO 32968 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T10:32:34.422+08:00  INFO 32968 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.442 seconds (process running for 1.832)
+2025-05-20T10:32:36.780+08:00  INFO 32968 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T10:32:36.780+08:00  INFO 32968 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T10:32:36.781+08:00  INFO 32968 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-05-20T10:32:36.825+08:00  INFO 32968 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:33:35.196+08:00  INFO 32968 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:33:35.202+08:00  INFO 32968 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T10:33:38.330+08:00  INFO 20604 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 20604 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T10:33:38.332+08:00  INFO 20604 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T10:33:38.964+08:00  INFO 20604 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T10:33:38.973+08:00  INFO 20604 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T10:33:38.973+08:00  INFO 20604 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T10:33:39.003+08:00  INFO 20604 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T10:33:39.004+08:00  INFO 20604 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 639 ms
+2025-05-20T10:33:39.418+08:00  INFO 20604 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T10:33:39.422+08:00  INFO 20604 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.387 seconds (process running for 1.77)
+2025-05-20T10:33:42.364+08:00  INFO 20604 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T10:33:42.365+08:00  INFO 20604 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T10:33:42.365+08:00  INFO 20604 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-20T10:33:42.417+08:00  INFO 20604 --- [http-nio-8080-exec-7] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:34:06.138+08:00  INFO 20604 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:34:06.143+08:00  INFO 20604 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T10:34:08.892+08:00  INFO 28752 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 28752 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T10:34:08.893+08:00  INFO 28752 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T10:34:09.603+08:00  INFO 28752 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T10:34:09.613+08:00  INFO 28752 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T10:34:09.615+08:00  INFO 28752 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T10:34:09.649+08:00  INFO 28752 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T10:34:09.649+08:00  INFO 28752 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 718 ms
+2025-05-20T10:34:10.069+08:00  INFO 28752 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T10:34:10.076+08:00  INFO 28752 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.513 seconds (process running for 1.915)
+2025-05-20T10:34:11.683+08:00  INFO 28752 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T10:34:11.684+08:00  INFO 28752 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T10:34:11.685+08:00  INFO 28752 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-05-20T10:34:11.738+08:00 ERROR 28752 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:38:08.553+08:00  INFO 28752 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:38:08.558+08:00  INFO 28752 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T10:38:11.239+08:00  INFO 35752 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 35752 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T10:38:11.240+08:00  INFO 35752 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T10:38:11.875+08:00  INFO 35752 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T10:38:11.883+08:00  INFO 35752 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T10:38:11.884+08:00  INFO 35752 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T10:38:11.916+08:00  INFO 35752 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T10:38:11.916+08:00  INFO 35752 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 644 ms
+2025-05-20T10:38:12.328+08:00  INFO 35752 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T10:38:12.332+08:00  INFO 35752 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.398 seconds (process running for 1.774)
+2025-05-20T10:38:17.058+08:00  INFO 35752 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T10:38:17.058+08:00  INFO 35752 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T10:38:17.059+08:00  INFO 35752 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-20T10:38:17.108+08:00  INFO 35752 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 从header中获取token:null
+2025-05-20T10:47:07.851+08:00  INFO 35752 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:47:07.856+08:00  INFO 35752 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T10:47:55.563+08:00  INFO 32864 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 32864 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T10:47:55.564+08:00  INFO 32864 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T10:47:56.223+08:00  INFO 32864 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T10:47:56.232+08:00  INFO 32864 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T10:47:56.232+08:00  INFO 32864 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T10:47:56.263+08:00  INFO 32864 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T10:47:56.263+08:00  INFO 32864 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 663 ms
+2025-05-20T10:47:56.675+08:00  INFO 32864 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T10:47:56.680+08:00  INFO 32864 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.431 seconds (process running for 1.814)
+2025-05-20T10:48:01.824+08:00  INFO 32864 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T10:48:01.825+08:00  INFO 32864 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T10:48:01.825+08:00  INFO 32864 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-20T10:48:01.870+08:00  INFO 32864 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T10:48:01.870+08:00  INFO 32864 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-20T10:48:01.871+08:00  INFO 32864 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T10:48:01.871+08:00  INFO 32864 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : Token: null
+2025-05-20T10:58:38.936+08:00  INFO 32864 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:58:38.942+08:00  INFO 32864 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T10:58:41.837+08:00  INFO 37044 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 37044 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T10:58:41.839+08:00  INFO 37044 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T10:58:42.490+08:00  INFO 37044 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T10:58:42.499+08:00  INFO 37044 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T10:58:42.499+08:00  INFO 37044 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T10:58:42.530+08:00  INFO 37044 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T10:58:42.531+08:00  INFO 37044 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 656 ms
+2025-05-20T10:58:42.958+08:00  INFO 37044 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T10:58:42.962+08:00  INFO 37044 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.439 seconds (process running for 1.836)
+2025-05-20T10:58:48.406+08:00  INFO 37044 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T10:58:48.406+08:00  INFO 37044 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T10:58:48.407+08:00  INFO 37044 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-05-20T10:58:48.457+08:00  INFO 37044 --- [http-nio-8080-exec-5] c.e.s.c.interceptor.LoginInterceptor     : 最终获取的 Token: null
+2025-05-20T10:59:42.944+08:00  INFO 37044 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T10:59:42.950+08:00  INFO 37044 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T11:10:32.975+08:00  INFO 40596 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 40596 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T11:10:32.977+08:00  INFO 40596 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T11:10:33.756+08:00  INFO 40596 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T11:10:33.767+08:00  INFO 40596 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T11:10:33.767+08:00  INFO 40596 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T11:10:33.804+08:00  INFO 40596 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T11:10:33.805+08:00  INFO 40596 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 793 ms
+2025-05-20T11:10:34.389+08:00  INFO 40596 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T11:10:34.395+08:00  INFO 40596 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.789 seconds (process running for 2.287)
+2025-05-20T11:10:39.606+08:00  INFO 40596 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T11:10:39.607+08:00  INFO 40596 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T11:10:39.607+08:00  INFO 40596 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-20T11:10:39.657+08:00  INFO 40596 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:10:39.658+08:00  INFO 40596 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-20T11:10:39.658+08:00  INFO 40596 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T11:10:39.658+08:00  INFO 40596 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : Token: null
+2025-05-20T11:11:18.816+08:00  INFO 40596 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T11:11:18.821+08:00  INFO 40596 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T11:11:20.633+08:00  INFO 39408 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 39408 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T11:11:20.634+08:00  INFO 39408 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T11:11:21.279+08:00  INFO 39408 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T11:11:21.288+08:00  INFO 39408 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T11:11:21.288+08:00  INFO 39408 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T11:11:21.320+08:00  INFO 39408 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T11:11:21.321+08:00  INFO 39408 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 650 ms
+2025-05-20T11:11:21.734+08:00  INFO 39408 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T11:11:21.740+08:00  INFO 39408 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.441 seconds (process running for 1.853)
+2025-05-20T11:11:34.102+08:00  INFO 39408 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T11:11:34.102+08:00  INFO 39408 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T11:11:34.103+08:00  INFO 39408 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-05-20T11:11:34.157+08:00  INFO 39408 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:11:34.159+08:00  INFO 39408 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-20T11:11:34.159+08:00  INFO 39408 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T11:11:34.159+08:00  INFO 39408 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : Token: null
+2025-05-20T11:34:17.887+08:00  INFO 39408 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T11:34:17.892+08:00  INFO 39408 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T11:34:19.515+08:00  INFO 33280 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 33280 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T11:34:19.516+08:00  INFO 33280 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T11:34:20.159+08:00  INFO 33280 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T11:34:20.168+08:00  INFO 33280 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T11:34:20.168+08:00  INFO 33280 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T11:34:20.199+08:00  INFO 33280 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T11:34:20.199+08:00  INFO 33280 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 647 ms
+2025-05-20T11:34:20.616+08:00  INFO 33280 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T11:34:20.621+08:00  INFO 33280 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.41 seconds (process running for 1.822)
+2025-05-20T11:34:26.071+08:00  INFO 33280 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T11:34:26.072+08:00  INFO 33280 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T11:34:26.072+08:00  INFO 33280 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-20T11:34:26.119+08:00  INFO 33280 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:34:26.119+08:00  INFO 33280 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-20T11:34:26.120+08:00  INFO 33280 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T11:34:26.120+08:00  INFO 33280 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : Token: null
+2025-05-20T11:34:34.083+08:00  INFO 33280 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:34:34.083+08:00  INFO 33280 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-20T11:34:34.085+08:00  INFO 33280 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, pragma, cache-control, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T11:34:34.085+08:00  INFO 33280 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJsaXNpIn0.4QEdW-8MNr3j2DAcqsWQ7G7B-xDnzpzdGzJcePKYSgM
+2025-05-20T11:34:34.139+08:00  INFO 33280 --- [http-nio-8080-exec-2] c.e.s.controller.BlogController          : 获取博客列表
+2025-05-20T11:34:34.225+08:00  INFO 33280 --- [http-nio-8080-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-05-20T11:34:34.371+08:00  INFO 33280 --- [http-nio-8080-exec-2] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7fdec062
+2025-05-20T11:34:34.373+08:00  INFO 33280 --- [http-nio-8080-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-05-20T11:34:42.357+08:00  INFO 33280 --- [http-nio-8080-exec-9] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:34:42.357+08:00  INFO 33280 --- [http-nio-8080-exec-9] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-20T11:34:42.359+08:00  INFO 33280 --- [http-nio-8080-exec-9] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, pragma, cache-control, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T11:34:42.359+08:00  INFO 33280 --- [http-nio-8080-exec-9] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJsaXNpIn0.4QEdW-8MNr3j2DAcqsWQ7G7B-xDnzpzdGzJcePKYSgM
+2025-05-20T11:34:42.360+08:00  INFO 33280 --- [http-nio-8080-exec-9] c.e.s.controller.BlogController          : 获取博客列表
+2025-05-20T11:35:39.789+08:00  INFO 33280 --- [http-nio-8080-exec-8] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T11:37:41.252+08:00  INFO 33280 --- [http-nio-8080-exec-1] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T11:39:10.134+08:00  INFO 33280 --- [http-nio-8080-exec-7] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T11:39:10.138+08:00 ERROR 33280 --- [http-nio-8080-exec-7] c.e.s.common.advice.ExceptionAdvice      : 发生异常,exception:
 
-org.springframework.jdbc.BadSqlGrammarException: 
-### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'githuburl' in 'field list'
-### The error may exist in com/example/spingblogdemo/mapper/UserInfoMapper.java (best guess)
-### The error may involve defaultParameterMap
-### The error occurred while setting parameters
-### SQL: SELECT  id,user_name,password,githuburl,delete_flag,create_time,update_time  FROM user_info      WHERE  (user_name = ? AND delete_flag = ?)
-### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'githuburl' in 'field list'
-; bad SQL grammar []
-	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:246) ~[spring-jdbc-6.2.6.jar:6.2.6]
-	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107) ~[spring-jdbc-6.2.6.jar:6.2.6]
-	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:92) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:439) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	at jdk.proxy2/jdk.proxy2.$Proxy68.selectList(Unknown Source) ~[na:na]
-	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:224) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:164) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:152) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at jdk.proxy2/jdk.proxy2.$Proxy71.selectList(Unknown Source) ~[na:na]
-	at com.baomidou.mybatisplus.core.mapper.BaseMapper.selectOne(BaseMapper.java:222) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at java.base/java.lang.invoke.MethodHandle.invokeWithArguments(MethodHandle.java:733) ~[na:na]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$DefaultMethodInvoker.invoke(MybatisMapperProxy.java:166) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at jdk.proxy2/jdk.proxy2.$Proxy71.selectOne(Unknown Source) ~[na:na]
-	at com.baomidou.mybatisplus.core.mapper.BaseMapper.selectOne(BaseMapper.java:211) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at java.base/java.lang.invoke.MethodHandle.invokeWithArguments(MethodHandle.java:733) ~[na:na]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$DefaultMethodInvoker.invoke(MybatisMapperProxy.java:166) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.5.jar:3.5.5]
-	at jdk.proxy2/jdk.proxy2.$Proxy71.selectOne(Unknown Source) ~[na:na]
-	at com.example.spingblogdemo.service.impl.UserServiceImpl.checkpassword(UserServiceImpl.java:28) ~[classes/:na]
+com.example.spingblogdemo.common.exception.BlogException: null
+	at com.example.spingblogdemo.service.impl.UserServiceImpl.checkpassword(UserServiceImpl.java:30) ~[classes/:na]
 	at com.example.spingblogdemo.controller.UserController.login(UserController.java:21) ~[classes/:na]
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
@@ -571,8 +423,8 @@ org.springframework.jdbc.BadSqlGrammarException:
 	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.6.jar:6.2.6]
 	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.6.jar:6.2.6]
 	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.2.6.jar:6.2.6]
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.40.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.6.jar:6.2.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.40.jar:6.0]
 	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.6.jar:6.2.6]
 	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.40.jar:6.0]
 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
@@ -608,57 +460,125 @@ org.springframework.jdbc.BadSqlGrammarException:
 	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.40.jar:10.1.40]
 	at java.base/java.lang.Thread.run(Thread.java:1575) ~[na:na]
-Caused by: java.sql.SQLSyntaxErrorException: Unknown column 'githuburl' in 'field list'
-	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:382) ~[mysql-connector-j-9.1.0.jar:9.1.0]
-	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44) ~[HikariCP-5.1.0.jar:na]
-	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java) ~[HikariCP-5.1.0.jar:na]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
-	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58) ~[mybatis-3.5.15.jar:3.5.15]
-	at jdk.proxy3/jdk.proxy3.$Proxy81.execute(Unknown Source) ~[na:na]
-	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:65) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:80) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:65) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:90) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147) ~[mybatis-3.5.15.jar:3.5.15]
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142) ~[mybatis-3.5.15.jar:3.5.15]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
-	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:425) ~[mybatis-spring-3.0.3.jar:3.0.3]
-	... 67 common frames omitted
 
-2025-05-19T12:38:24.761+08:00  INFO 37736 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-05-19T12:38:24.766+08:00  INFO 37736 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-05-19T12:38:24.769+08:00  INFO 37736 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2025-05-19T12:38:24.773+08:00  INFO 37736 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2025-05-19T12:38:28.255+08:00  INFO 39212 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 39212 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
-2025-05-19T12:38:28.256+08:00  INFO 39212 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
-2025-05-19T12:38:28.875+08:00  INFO 39212 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
-2025-05-19T12:38:28.884+08:00  INFO 39212 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-05-19T12:38:28.884+08:00  INFO 39212 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
-2025-05-19T12:38:28.914+08:00  INFO 39212 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-05-19T12:38:28.914+08:00  INFO 39212 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 623 ms
-2025-05-19T12:38:29.315+08:00  INFO 39212 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
-2025-05-19T12:38:29.319+08:00  INFO 39212 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.377 seconds (process running for 1.779)
-2025-05-19T12:38:31.195+08:00  INFO 39212 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-05-19T12:38:31.195+08:00  INFO 39212 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-05-19T12:38:31.195+08:00  INFO 39212 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
-2025-05-19T12:38:31.277+08:00  INFO 39212 --- [http-nio-8080-exec-1] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
-2025-05-19T12:38:31.333+08:00  INFO 39212 --- [http-nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-05-19T12:38:31.447+08:00  INFO 39212 --- [http-nio-8080-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@52ffcf9
-2025-05-19T12:38:31.449+08:00  INFO 39212 --- [http-nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-05-19T12:39:37.374+08:00  INFO 39212 --- [http-nio-8080-exec-6] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
-2025-05-19T12:39:38.384+08:00  INFO 39212 --- [http-nio-8080-exec-5] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
-2025-05-19T12:39:39.085+08:00  INFO 39212 --- [http-nio-8080-exec-2] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
-2025-05-19T12:39:39.762+08:00  INFO 39212 --- [http-nio-8080-exec-3] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
-2025-05-19T12:40:23.635+08:00  INFO 39212 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-05-19T12:40:23.639+08:00  INFO 39212 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-05-19T12:40:23.642+08:00  INFO 39212 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2025-05-19T12:40:23.647+08:00  INFO 39212 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-05-20T11:39:21.046+08:00  INFO 33280 --- [http-nio-8080-exec-1] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T11:39:21.107+08:00  INFO 33280 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:39:21.107+08:00  INFO 33280 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-20T11:39:21.107+08:00  INFO 33280 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, pragma, cache-control, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T11:39:21.107+08:00  INFO 33280 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ6aGFuZ3NhbiJ9.3mE8yVx370iFqdFGNKvT2qrXGNeUCB__oUy_qVNlOEQ
+2025-05-20T11:39:21.108+08:00  INFO 33280 --- [http-nio-8080-exec-1] c.e.s.controller.BlogController          : 获取博客列表
+2025-05-20T11:42:22.267+08:00  INFO 33280 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T11:42:22.272+08:00  INFO 33280 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T11:42:22.275+08:00  INFO 33280 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-05-20T11:42:22.281+08:00  INFO 33280 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-05-20T11:42:23.633+08:00  INFO 43276 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 43276 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T11:42:23.634+08:00  INFO 43276 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T11:42:24.269+08:00  INFO 43276 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T11:42:24.278+08:00  INFO 43276 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T11:42:24.278+08:00  INFO 43276 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T11:42:24.309+08:00  INFO 43276 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T11:42:24.309+08:00  INFO 43276 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 637 ms
+2025-05-20T11:42:24.722+08:00  INFO 43276 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T11:42:24.728+08:00  INFO 43276 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.407 seconds (process running for 1.805)
+2025-05-20T11:43:21.140+08:00  INFO 43276 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T11:43:21.146+08:00  INFO 43276 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T11:43:23.388+08:00  INFO 44884 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 44884 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T11:43:23.390+08:00  INFO 44884 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T11:43:24.092+08:00  INFO 44884 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T11:43:24.103+08:00  INFO 44884 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T11:43:24.103+08:00  INFO 44884 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T11:43:24.149+08:00  INFO 44884 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T11:43:24.149+08:00  INFO 44884 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 725 ms
+2025-05-20T11:43:24.603+08:00  INFO 44884 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T11:43:24.608+08:00  INFO 44884 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.548 seconds (process running for 2.392)
+2025-05-20T11:44:37.400+08:00  INFO 44884 --- [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T11:44:37.401+08:00  INFO 44884 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T11:44:37.401+08:00  INFO 44884 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-20T11:44:37.555+08:00  INFO 44884 --- [http-nio-8080-exec-8] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:44:37.555+08:00  INFO 44884 --- [http-nio-8080-exec-8] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getBlogDetail
+2025-05-20T11:44:37.556+08:00  INFO 44884 --- [http-nio-8080-exec-8] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, pragma, cache-control, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T11:44:43.763+08:00  INFO 44884 --- [http-nio-8080-exec-8] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ6aGFuZ3NhbiJ9.3mE8yVx370iFqdFGNKvT2qrXGNeUCB__oUy_qVNlOEQ
+2025-05-20T11:44:43.848+08:00  INFO 44884 --- [http-nio-8080-exec-8] c.e.s.controller.BlogController          : 获取博客详情，blogId:1
+2025-05-20T11:44:43.910+08:00  INFO 44884 --- [http-nio-8080-exec-8] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-05-20T11:44:44.032+08:00  INFO 44884 --- [http-nio-8080-exec-8] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@46e52044
+2025-05-20T11:44:44.033+08:00  INFO 44884 --- [http-nio-8080-exec-8] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-05-20T11:55:20.405+08:00  INFO 44884 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:55:20.406+08:00  INFO 44884 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getBlogDetail
+2025-05-20T11:55:20.406+08:00  INFO 44884 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : Headers: [user-agent, accept, postman-token, host, accept-encoding, connection]
+2025-05-20T11:55:31.091+08:00  INFO 44884 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : Token: null
+2025-05-20T11:55:31.125+08:00  INFO 44884 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T11:55:31.132+08:00  INFO 44884 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T11:55:31.137+08:00  INFO 44884 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-05-20T11:55:31.146+08:00  INFO 44884 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-05-20T11:55:34.222+08:00  INFO 41116 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 41116 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T11:55:34.223+08:00  INFO 41116 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T11:55:35.122+08:00  INFO 41116 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T11:55:35.137+08:00  INFO 41116 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T11:55:35.137+08:00  INFO 41116 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T11:55:35.187+08:00  INFO 41116 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T11:55:35.187+08:00  INFO 41116 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 911 ms
+2025-05-20T11:55:35.788+08:00  INFO 41116 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T11:55:35.795+08:00  INFO 41116 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 2.075 seconds (process running for 3.101)
+2025-05-20T11:55:36.575+08:00  INFO 41116 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T11:55:36.576+08:00  INFO 41116 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T11:55:36.578+08:00  INFO 41116 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-20T11:55:36.594+08:00  INFO 41116 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:55:36.594+08:00  INFO 41116 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getBlogDetail
+2025-05-20T11:55:36.595+08:00  INFO 41116 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : Headers: [user-agent, accept, postman-token, host, accept-encoding, connection]
+2025-05-20T11:55:36.595+08:00  INFO 41116 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : Token: null
+2025-05-20T11:55:48.533+08:00  INFO 41116 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:55:48.533+08:00  INFO 41116 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getBlogDetail
+2025-05-20T11:55:48.533+08:00  INFO 41116 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : Headers: [user-agent, accept, postman-token, host, accept-encoding, connection]
+2025-05-20T11:55:48.534+08:00  INFO 41116 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : Token: null
+2025-05-20T11:57:29.577+08:00  INFO 41116 --- [http-nio-8080-exec-5] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T11:57:29.673+08:00  INFO 41116 --- [http-nio-8080-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-05-20T11:57:29.868+08:00  INFO 41116 --- [http-nio-8080-exec-5] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@13af9a22
+2025-05-20T11:57:29.870+08:00  INFO 41116 --- [http-nio-8080-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-05-20T11:57:34.697+08:00  INFO 41116 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:57:34.697+08:00  INFO 41116 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getBlogDetail
+2025-05-20T11:57:34.697+08:00  INFO 41116 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : Headers: [user-agent, accept, postman-token, host, accept-encoding, connection]
+2025-05-20T11:57:34.697+08:00  INFO 41116 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : Token: null
+2025-05-20T11:57:36.580+08:00  INFO 41116 --- [http-nio-8080-exec-6] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:57:36.581+08:00  INFO 41116 --- [http-nio-8080-exec-6] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getBlogDetail
+2025-05-20T11:57:36.581+08:00  INFO 41116 --- [http-nio-8080-exec-6] c.e.s.c.interceptor.LoginInterceptor     : Headers: [user-agent, accept, postman-token, host, accept-encoding, connection]
+2025-05-20T11:57:36.581+08:00  INFO 41116 --- [http-nio-8080-exec-6] c.e.s.c.interceptor.LoginInterceptor     : Token: null
+2025-05-20T11:58:09.461+08:00  INFO 41116 --- [http-nio-8080-exec-7] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T11:58:09.461+08:00  INFO 41116 --- [http-nio-8080-exec-7] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getBlogDetail
+2025-05-20T11:58:09.461+08:00  INFO 41116 --- [http-nio-8080-exec-7] c.e.s.c.interceptor.LoginInterceptor     : Headers: [usertoken, user-agent, accept, postman-token, host, accept-encoding, connection]
+2025-05-20T11:58:09.461+08:00  INFO 41116 --- [http-nio-8080-exec-7] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ6aGFuZ3NhbiJ9.3mE8yVx370iFqdFGNKvT2qrXGNeUCB__oUy_qVNlOEQ
+2025-05-20T11:58:09.503+08:00  INFO 41116 --- [http-nio-8080-exec-7] c.e.s.controller.BlogController          : 获取博客详情，blogId:1
+2025-05-20T11:58:55.650+08:00  INFO 41116 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-20T11:58:55.655+08:00  INFO 41116 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-05-20T11:58:55.658+08:00  INFO 41116 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-05-20T11:58:55.662+08:00  INFO 41116 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-05-20T12:44:17.238+08:00  INFO 46320 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 46320 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-20T12:44:17.240+08:00  INFO 46320 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-20T12:44:17.992+08:00  INFO 46320 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-20T12:44:18.003+08:00  INFO 46320 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-20T12:44:18.003+08:00  INFO 46320 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-20T12:44:18.041+08:00  INFO 46320 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-20T12:44:18.041+08:00  INFO 46320 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 760 ms
+2025-05-20T12:44:18.563+08:00  INFO 46320 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-20T12:44:18.568+08:00  INFO 46320 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.711 seconds (process running for 2.212)
+2025-05-20T12:44:51.310+08:00  INFO 46320 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-20T12:44:51.310+08:00  INFO 46320 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-20T12:44:51.311+08:00  INFO 46320 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-20T12:44:51.360+08:00  INFO 46320 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T12:44:51.360+08:00  INFO 46320 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-20T12:44:51.361+08:00  INFO 46320 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T12:44:51.361+08:00  INFO 46320 --- [http-nio-8080-exec-3] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ6aGFuZ3NhbiJ9.3mE8yVx370iFqdFGNKvT2qrXGNeUCB__oUy_qVNlOEQ
+2025-05-20T12:44:51.427+08:00  INFO 46320 --- [http-nio-8080-exec-3] c.e.s.controller.BlogController          : 获取博客列表
+2025-05-20T12:44:51.508+08:00  INFO 46320 --- [http-nio-8080-exec-3] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-05-20T12:44:51.652+08:00  INFO 46320 --- [http-nio-8080-exec-3] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4d549e6e
+2025-05-20T12:44:51.653+08:00  INFO 46320 --- [http-nio-8080-exec-3] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-05-20T12:45:01.422+08:00  INFO 46320 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T12:45:01.422+08:00  INFO 46320 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-20T12:45:01.423+08:00  INFO 46320 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, pragma, cache-control, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T12:45:01.423+08:00  INFO 46320 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : Token: null
+2025-05-20T12:45:01.424+08:00 ERROR 46320 --- [http-nio-8080-exec-2] c.e.spingblogdemo.common.util.JwtUtils   : token解析失败，token:null
+2025-05-20T12:49:15.694+08:00  INFO 46320 --- [http-nio-8080-exec-8] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-20T12:49:15.758+08:00  INFO 46320 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-20T12:49:15.758+08:00  INFO 46320 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-20T12:49:15.758+08:00  INFO 46320 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-20T12:49:15.758+08:00  INFO 46320 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJsaXNpIn0.4QEdW-8MNr3j2DAcqsWQ7G7B-xDnzpzdGzJcePKYSgM
+2025-05-20T12:49:15.760+08:00  INFO 46320 --- [http-nio-8080-exec-1] c.e.s.controller.BlogController          : 获取博客列表
