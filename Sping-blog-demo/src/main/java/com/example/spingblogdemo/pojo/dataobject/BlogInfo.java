@@ -13,7 +13,7 @@ public class BlogInfo {
     private Integer id;
     private String title;
     private String content;
-    private String userId;
+    private Integer userId;
     private Integer deleteFlag;
     private LocalDateTime createTime;
     private LocalDateTime updateTime;
