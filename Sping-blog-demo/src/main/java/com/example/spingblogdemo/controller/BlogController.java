@@ -1,6 +1,7 @@
 package com.example.spingblogdemo.controller;
 
 import com.example.spingblogdemo.pojo.request.AddBlogRequest;
+import com.example.spingblogdemo.pojo.request.UpdateBlogRequest;
 import com.example.spingblogdemo.pojo.response.BlogInfoResponse;
 import com.example.spingblogdemo.service.BlogService;
 import jakarta.annotation.Resource;
@@ -36,5 +37,15 @@ public class BlogController {
     public Boolean addBlog(@RequestBody @Validated AddBlogRequest addBlogRequest){
         log.info("添加博客，userId:{},title:{}",addBlogRequest.getUserId(),addBlogRequest.getTitle());
         return blogService.addBlog(addBlogRequest);
+    }
+    @RequestMapping("/update")
+    public Boolean updateBlog(@RequestBody @Validated UpdateBlogRequest updateBlogRequest){
+        log.info("更新博客，request:{}",updateBlogRequest);
+        return blogService.updateBlog(updateBlogRequest);
+    }
+    @RequestMapping("/delete")
+    public Boolean deleteBlog(@NotNull(message = "id不能为null") Integer blogId){
+        log.info("删除博客，id:{}",blogId);
+        return blogService.deleteBlog(blogId);
     }
 }

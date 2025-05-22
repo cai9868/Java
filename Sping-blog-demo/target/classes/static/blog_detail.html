@@ -45,8 +45,8 @@
                 <div class="detail" id="detail" style="background:transparent">
                 </div>
                 <div class="operating">
-                    <button onclick="window.location.href='blog_update.html'">编辑</button>
-                    <button onclick="deleteBlog()">删除</button>
+<!--                    <button onclick="window.location.href='blog_update.html'">编辑</button>-->
+<!--                    <button onclick="deleteBlog()">删除</button>-->
                 </div>
             </div>
 
@@ -80,6 +80,23 @@
                         editormd.markdownToHTML("detail",{
                             markdown: result.data.content,
                         });
+                        //判断是否显示编辑/删除按钮
+                        let loginUserId = localStorage.getItem("loginUserId");
+                        if(result.data.userId==loginUserId){
+                            //当前登录用户是作者，显示按钮
+                            let blogId = result.data.id;
+                            let finalHtml ='<button onclick="window.location.href=\'blog_update.html\?blogId='+blogId+'\'">编辑</button>'
+                            finalHtml += ' <button onclick="deleteBlog('+blogId+')">删除</button>';
+                            console.log(finalHtml);
+                            $(".content .operating").html(finalHtml);
+
+                        }
+                        // 正确写法
+                        console.log(result.data.userId);
+                        console.log(result.data); // 缺少 ".log" 导致语法错误
+
+                        console.log(loginUserId);
+
 
                     }
 
@@ -105,8 +122,20 @@
         //var userUrl = "/user/getAuthorInfo" + location.search;
         //getUserInfo(userUrl);
 
-        function deleteBlog() {
-            alert("删除博客");
+        function deleteBlog(blogId) {
+            $.ajax({
+               type: "post",
+               url: "/blog/delete?blogId=" + blogId,
+               success: function (result){
+                   if(result.code=="SUCCESS" && result.data==true)
+                   {
+                       location.href = "blog_list.html";
+                   }else{
+                       alert("删除博客失败");
+                   }
+               }
+            });
+
         }
     </script>
 </body>

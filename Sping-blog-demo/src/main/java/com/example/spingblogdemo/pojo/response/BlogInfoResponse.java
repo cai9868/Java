@@ -11,7 +11,7 @@ public class BlogInfoResponse {
     private Integer id;
     private String title;
     private String content;
-    private String userId;
+    private Integer userId;
      @JsonFormat(pattern="yyyy-MM-dd")
     private LocalDateTime createTime;
 
