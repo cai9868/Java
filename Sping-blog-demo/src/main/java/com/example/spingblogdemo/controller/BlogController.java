@@ -1,10 +1,13 @@
 package com.example.spingblogdemo.controller;
 
+import com.example.spingblogdemo.pojo.request.AddBlogRequest;
 import com.example.spingblogdemo.pojo.response.BlogInfoResponse;
 import com.example.spingblogdemo.service.BlogService;
 import jakarta.annotation.Resource;
 import jakarta.validation.constraints.NotNull;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.validation.annotation.Validated;
+import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -28,5 +31,10 @@ public class BlogController {
         log.info("获取博客详情，blogId:{}",blogId);
         return blogService.getBlogDetail(blogId);
 
+    }
+    @RequestMapping("/add")
+    public Boolean addBlog(@RequestBody @Validated AddBlogRequest addBlogRequest){
+        log.info("添加博客，userId:{},title:{}",addBlogRequest.getUserId(),addBlogRequest.getTitle());
+        return blogService.addBlog(addBlogRequest);
     }
 }

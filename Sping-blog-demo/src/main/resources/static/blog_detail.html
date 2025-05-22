@@ -42,7 +42,7 @@
             <div class="content">
                 <div class="title"></div>
                 <div class="date"></div>
-                <div class="detail">
+                <div class="detail" id="detail" style="background:transparent">
                 </div>
                 <div class="operating">
                     <button onclick="window.location.href='blog_update.html'">编辑</button>
@@ -64,7 +64,7 @@
         getBlogDetail();
         var url = "/user/getAuthorInfo" + location.search
         getUserInfo(url);
-        function etBlogDetail(){
+        function getBlogDetail(){
             $.ajax({
                 type: "get",
                 url: "/blog/getBlogDetail"+ location.search,
@@ -76,7 +76,10 @@
                     if(result.code=="SUCCESS"&&result.data!=null){
                         $(".content .title").text(result.data.title);
                         $(".content .date").text(result.data.createTime);
-                        $(".content .detail").text(result.data.content);
+                        // $(".content .detail").text(result.data.content);
+                        editormd.markdownToHTML("detail",{
+                            markdown: result.data.content,
+                        });
 
                     }
 
