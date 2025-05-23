@@ -4,6 +4,7 @@ import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
 import com.example.spingblogdemo.common.exception.BlogException;
 import com.example.spingblogdemo.common.util.BeanTransUtils;
 import com.example.spingblogdemo.common.util.JwtUtils;
+import com.example.spingblogdemo.common.util.SecurityUtil;
 import com.example.spingblogdemo.mapper.UserInfoMapper;
 import com.example.spingblogdemo.pojo.dataobject.BlogInfo;
 import com.example.spingblogdemo.pojo.dataobject.UserInfo;
@@ -37,7 +38,10 @@ public class UserServiceImpl implements UserService {
         if(userInfo==null){
             throw new BlogException("用户不存在");
         }
-        if(!userLoginRequest.getPassword().equals(userInfo.getPassword())){
+//        if(!userLoginRequest.getPassword().equals(userInfo.getPassword())){
+//            throw new BlogException("用户密码错误");
+//        }
+        if(!SecurityUtil.verify(userLoginRequest.getPassword(),userInfo.getPassword())){
             throw new BlogException("用户密码错误");
         }
         Map<String,Object> map = new HashMap<>();

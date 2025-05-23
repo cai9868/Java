@@ -1770,3 +1770,50 @@ whdqvcwqvcqvwcyvqweygyewqvydweyvcfcvwevchhcshahsahbcw.kcewjcvw
 2025-05-23T11:08:46.603+08:00  INFO 40680 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
 2025-05-23T11:08:46.605+08:00  INFO 40680 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
 2025-05-23T11:08:46.610+08:00  INFO 40680 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-05-23T16:56:50.723+08:00  INFO 30232 --- [main] c.e.s.SpingBlogDemoApplication           : Starting SpingBlogDemoApplication using Java 23 with PID 30232 (C:\1.Java\java\Sping-blog-demo\target\classes started by caibowei in C:\1.Java\java\Sping-blog-demo)
+2025-05-23T16:56:50.724+08:00  INFO 30232 --- [main] c.e.s.SpingBlogDemoApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-05-23T16:56:51.589+08:00  INFO 30232 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-05-23T16:56:51.601+08:00  INFO 30232 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-23T16:56:51.601+08:00  INFO 30232 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-23T16:56:51.636+08:00  INFO 30232 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-23T16:56:51.637+08:00  INFO 30232 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 874 ms
+2025-05-23T16:56:52.182+08:00  INFO 30232 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-05-23T16:56:52.187+08:00  INFO 30232 --- [main] c.e.s.SpingBlogDemoApplication           : Started SpingBlogDemoApplication in 1.871 seconds (process running for 2.345)
+2025-05-23T16:56:52.254+08:00  INFO 30232 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-23T16:56:52.254+08:00  INFO 30232 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-23T16:56:52.254+08:00  INFO 30232 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-05-23T16:57:01.426+08:00  INFO 30232 --- [http-nio-8080-exec-2] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-23T16:57:01.498+08:00  INFO 30232 --- [http-nio-8080-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-05-23T16:57:01.640+08:00  INFO 30232 --- [http-nio-8080-exec-2] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2d14a28
+2025-05-23T16:57:01.642+08:00  INFO 30232 --- [http-nio-8080-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-05-23T16:57:01.807+08:00  INFO 30232 --- [http-nio-8080-exec-10] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-23T16:57:01.807+08:00  INFO 30232 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-23T16:57:01.808+08:00  INFO 30232 --- [http-nio-8080-exec-10] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/user/getUserInfo
+2025-05-23T16:57:01.808+08:00  INFO 30232 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-23T16:57:01.808+08:00  INFO 30232 --- [http-nio-8080-exec-10] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-23T16:57:01.808+08:00  INFO 30232 --- [http-nio-8080-exec-10] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ6aGFuZ3NhbiJ9.3mE8yVx370iFqdFGNKvT2qrXGNeUCB__oUy_qVNlOEQ
+2025-05-23T16:57:01.808+08:00  INFO 30232 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-23T16:57:01.808+08:00  INFO 30232 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ6aGFuZ3NhbiJ9.3mE8yVx370iFqdFGNKvT2qrXGNeUCB__oUy_qVNlOEQ
+2025-05-23T16:57:01.827+08:00  INFO 30232 --- [http-nio-8080-exec-4] c.e.s.controller.BlogController          : 获取博客列表
+2025-05-23T16:57:01.833+08:00  INFO 30232 --- [http-nio-8080-exec-10] c.e.s.controller.UserController          : 获取用户信息,userId=1
+2025-05-23T16:58:06.977+08:00  INFO 30232 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-23T16:58:06.977+08:00  INFO 30232 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-23T16:58:06.977+08:00  INFO 30232 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/user/getUserInfo
+2025-05-23T16:58:06.977+08:00  INFO 30232 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-23T16:58:06.977+08:00  INFO 30232 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-23T16:58:06.977+08:00  INFO 30232 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-23T16:58:06.977+08:00  INFO 30232 --- [http-nio-8080-exec-2] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ6aGFuZ3NhbiJ9.3mE8yVx370iFqdFGNKvT2qrXGNeUCB__oUy_qVNlOEQ
+2025-05-23T16:58:06.977+08:00  INFO 30232 --- [http-nio-8080-exec-1] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ6aGFuZ3NhbiJ9.3mE8yVx370iFqdFGNKvT2qrXGNeUCB__oUy_qVNlOEQ
+2025-05-23T16:58:06.979+08:00  INFO 30232 --- [http-nio-8080-exec-1] c.e.s.controller.BlogController          : 获取博客列表
+2025-05-23T16:58:06.979+08:00  INFO 30232 --- [http-nio-8080-exec-2] c.e.s.controller.UserController          : 获取用户信息,userId=1
+2025-05-23T16:58:14.649+08:00  INFO 30232 --- [http-nio-8080-exec-3] c.e.s.controller.UserController          : 用户登录，用户名：com.example.spingblogdemo.pojo.response.UserLoginResponse
+2025-05-23T16:58:14.690+08:00  INFO 30232 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-23T16:58:14.690+08:00  INFO 30232 --- [http-nio-8080-exec-5] c.e.s.c.interceptor.LoginInterceptor     : 请求方法: GET
+2025-05-23T16:58:14.690+08:00  INFO 30232 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/user/getUserInfo
+2025-05-23T16:58:14.690+08:00  INFO 30232 --- [http-nio-8080-exec-5] c.e.s.c.interceptor.LoginInterceptor     : 请求URL: http://127.0.0.1:8080/blog/getList
+2025-05-23T16:58:14.691+08:00  INFO 30232 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-23T16:58:14.691+08:00  INFO 30232 --- [http-nio-8080-exec-5] c.e.s.c.interceptor.LoginInterceptor     : Headers: [host, connection, usertoken, sec-ch-ua-platform, x-requested-with, user-agent, accept, sec-ch-ua, sec-ch-ua-mobile, sec-fetch-site, sec-fetch-mode, sec-fetch-dest, referer, accept-encoding, accept-language]
+2025-05-23T16:58:14.691+08:00  INFO 30232 --- [http-nio-8080-exec-4] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJsaXNpIn0.4QEdW-8MNr3j2DAcqsWQ7G7B-xDnzpzdGzJcePKYSgM
+2025-05-23T16:58:14.691+08:00  INFO 30232 --- [http-nio-8080-exec-5] c.e.s.c.interceptor.LoginInterceptor     : Token: eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJsaXNpIn0.4QEdW-8MNr3j2DAcqsWQ7G7B-xDnzpzdGzJcePKYSgM
+2025-05-23T16:58:14.693+08:00  INFO 30232 --- [http-nio-8080-exec-5] c.e.s.controller.BlogController          : 获取博客列表
+2025-05-23T16:58:14.693+08:00  INFO 30232 --- [http-nio-8080-exec-4] c.e.s.controller.UserController          : 获取用户信息,userId=2
