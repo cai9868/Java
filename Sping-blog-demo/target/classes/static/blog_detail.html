@@ -62,12 +62,12 @@
     <script src="js/common.js"></script>
     <script>
         getBlogDetail();
-        var url = "/user/getAuthorInfo" + location.search
+        var url = "/user/getAuthorInfo"+location.search
         getUserInfo(url);
         function getBlogDetail(){
             $.ajax({
                 type: "get",
-                url: "/blog/getBlogDetail"+ location.search,
+                url: "/blog/getBlogDetail"+location.search,
                 success:function(result){
                     if(result.code=="FAIL"){
                         alert(result.msg)

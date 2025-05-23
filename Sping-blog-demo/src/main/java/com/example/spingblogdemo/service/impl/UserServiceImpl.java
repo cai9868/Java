@@ -66,6 +66,6 @@ public class UserServiceImpl implements UserService {
             throw new BlogException("博客不存在");
         }
         //根据作者Id，获取作者信息
-        return getUserInfo(blogInfo.getId());
+        return getUserInfo(blogInfo.getUserId());
     }
 }
