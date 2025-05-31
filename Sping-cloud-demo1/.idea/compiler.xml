@@ -6,12 +6,12 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="demo1" />
         <module name="order-sevice-tmp" />
         <module name="product-service-tmp" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
+      <module name="demo1" target="17" />
       <module name="order-sercice" target="17" />
       <module name="order-service" target="17" />
       <module name="product-service" target="17" />
