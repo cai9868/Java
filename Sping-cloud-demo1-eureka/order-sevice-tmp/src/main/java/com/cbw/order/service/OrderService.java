@@ -38,7 +38,8 @@ public class OrderService {
         //获取实例
         String uri = instances.get(index).getUri().toString();
         //拼接URL
-        String url = uri + "/product/select?productId=" + orderInfo.getProductId();
+//        String url = uri + "/product/select?productId=" + orderInfo.getProductId();
+        String url = "http://product-service/product/select?productId=" + orderInfo.getProductId();
         ProductInfo productInfo = restTemplate.getForObject(url, ProductInfo.class);
         orderInfo.setProductInfo(productInfo);
         return orderInfo;
