@@ -12,7 +12,8 @@ spring:
     nacos:
       discovery:
         server-addr: 120.46.219.238:8848
-        cluster-name: HLJ
+#        cluster-name: HLJ
+        namespace: 424d1fe7-6b03-46ce-8a17-74b26567def3
     loadbalancer:
       nacos:
         enabled: true
