@@ -1,9 +1,6 @@
 package com.example.easychat.Socket;
 
-import java.io.IOException;
-import java.io.InputStream;
-import java.io.OutputStream;
-import java.io.PrintWriter;
+import java.io.*;
 import java.net.Socket;
 import java.util.Scanner;
 
@@ -21,6 +18,20 @@ public class SocketClient {
                     String input = scanner.nextLine();         // 等待用户输入一行
                     printWriter.println(input);                // 发送给服务器
                     printWriter.flush();                       // 强制刷新缓冲区
+                }
+            }).start();
+
+            InputStream inputStream = socket.getInputStream();
+            InputStreamReader inputStreamReader = new InputStreamReader(inputStream); // 转换成字符流
+            BufferedReader bufferedReader = new BufferedReader(inputStreamReader); // 缓冲读取
+            new Thread(() -> {
+                while (true) {
+                    try {
+                        String readData = bufferedReader.readLine();
+                        System.out.println("收到服务端消息: "+readData);
+                    } catch (IOException e) {
+                        throw new RuntimeException(e);
+                    }
                 }
             }).start();
 
