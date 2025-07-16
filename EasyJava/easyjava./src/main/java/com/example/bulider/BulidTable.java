@@ -1,89 +1,170 @@
 package com.example.bulider;
 
+import com.example.bean.Constant;
+import com.example.bean.TableInfo;
 import com.example.utils.PropertiesUtils;
+import com.example.utils.StringUtils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.sql.*;
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * 数据库表信息查询工具类
- * 用于获取数据库中所有表的状态信息，包括表名和表注释
+ * 用于获取数据库中所有表的状态信息，并将其转换为Java对象
+ * 
+ * 主要功能：
+ * 1. 连接数据库并获取表信息
+ * 2. 处理表名，生成对应的Java类名
+ * 3. 生成查询参数类名
  */
 public class BulidTable {
-    // 使用SLF4J日志框架记录日志
+    /**
+     * 日志记录器
+     */
     private static final Logger logger = LoggerFactory.getLogger(BulidTable.class);
-    // Connection: 与数据库之间的物理连接，用于发送SQL命令和接收结果
+
+    /**
+     * 数据库连接对象
+     * 用于与数据库建立连接并执行SQL查询
+     */
     private static Connection conn = null;
-    // SQL查询语句：获取所有表的状态信息
+
+    /**
+     * 查询表状态的SQL语句
+     * 用于获取数据库中所有表的信息，包括表名和表注释
+     */
     private static String SQL_SHOW_TABLE_STATUS = "show table status";
 
     /**
-     * 静态代码块：在类加载时执行，用于初始化数据库连接
-     * 从配置文件中读取数据库连接信息并建立连接
+     * 静态初始化块
+     * 在类加载时执行，负责初始化数据库连接
+     * 从配置文件中读取数据库连接信息：
+     * - 驱动类名
+     * - 数据库URL
+     * - 用户名
+     * - 密码
      */
     static {
-        // PropertiesUtils.getProperty: 从配置文件(如application.properties)中读取配置项
         String driverName = PropertiesUtils.getProperty("db.driver.name");
         String url = PropertiesUtils.getProperty("db.url");
         String username = PropertiesUtils.getProperty("db.username");
         String password = PropertiesUtils.getProperty("db.password");
         try {
-            // Class.forName: 通过反射机制动态加载数据库驱动类到JVM
             Class.forName(driverName);
-            // DriverManager.getConnection: 创建数据库连接的工厂方法，需要URL、用户名和密码
             conn = DriverManager.getConnection(url, username, password);
         } catch (ClassNotFoundException | SQLException e) {
-            logger.error("数据库连接失败",e);
+            logger.error("数据库连接失败", e);
         }
     }
 
     /**
      * 获取数据库中所有表的状态信息
-     * 包括表名(name)和表注释(comment)
+     * 将表信息转换为TableInfo对象，包含：
+     * - 原始表名
+     * - Java类名（可能去除前缀）
+     * - 表注释
+     * - 查询参数类名
      */
-    public static void getTAbleStatus(){
-        // PreparedStatement: 预编译SQL语句对象，性能更好，可防止SQL注入
+    public static void getTAbleStatus() {
         PreparedStatement preparedStatement = null;
-        // ResultSet: 查询结果集合，可以按行遍历，通过getXxx方法获取列值
         ResultSet resultSet = null;
+        List<TableInfo> tableInfoList = new ArrayList<>();
         try {
-            // 创建预编译SQL语句对象
             preparedStatement = conn.prepareStatement(SQL_SHOW_TABLE_STATUS);
-            // executeQuery: 执行查询操作，返回ResultSet结果集
             resultSet = preparedStatement.executeQuery();
-            // 遍历查询结果，每次调用next()移动到下一行
+            
             while (resultSet.next()) {
-                // getString: 从结果集中获取指定列的字符串值
-                String TableName = resultSet.getString("name");
+                String tableName = resultSet.getString("name");
                 String comment = resultSet.getString("comment");
-                // 打印表名和表注释信息
-                logger.info("TableName:{}, comment:{}", TableName, comment);
+
+                // 处理表名，根据配置决定是否去除前缀
+                String beanName = tableName;
+                if(Constant.IGNORE_TABLE_PERFIX){
+                    beanName = tableName.substring(beanName.indexOf("_")+1);
+                }
+
+                // 将下划线分隔的表名转换为驼峰命名的类名
+                beanName = processFiled(beanName, true);
+                
+                // 创建并填充TableInfo对象
+                TableInfo tableInfo = new TableInfo();
+                tableInfo.setTableName(tableName);
+                tableInfo.setBeanName(beanName);
+                tableInfo.setComment(comment);
+                tableInfo.setBeanParamName(beanName + Constant.SUFFIX_BEAN_PARAM);
+                
+                // 记录处理后的表信息
+                logger.info("tableName:{}, comment:{}, beanName:{}, BeanParam:{}", 
+                    tableInfo.getTableName(), 
+                    tableInfo.getComment(), 
+                    tableInfo.getBeanName(),
+                    tableInfo.getBeanParamName());
             }
         } catch (Exception e) {
-            logger.error("读表失败",e);
+            logger.error("读表失败", e);
         } finally {
-            // 关闭资源，避免内存泄漏
-            if(resultSet != null){
-                try {
-                    resultSet.close();
-                } catch (SQLException e) {
-                    throw new RuntimeException(e);
-                }
+            // 关闭数据库资源
+            closeResources(resultSet, preparedStatement, conn);
+        }
+    }
+
+    /**
+     * 处理字段名，将下划线分隔的命名转换为驼峰命名
+     * 
+     * @param field 需要处理的字段名
+     * @param upperCaseFirstLetter 是否将首字母大写
+     * @return 处理后的字段名
+     * 例如：
+     * - user_name + true -> UserName
+     * - user_name + false -> userName
+     */
+    private static String processFiled(String field, Boolean upperCaseFirstLetter) {
+        StringBuffer sb = new StringBuffer();
+        String[] fields = field.split("_");
+        
+        // 处理首个单词
+        for (int i = 0; i < fields.length; i++) {
+            if (i == 0 && !upperCaseFirstLetter) {
+                // 首单词且不需要首字母大写，直接追加
+                sb.append(fields[i]);
+            } else {
+                // 其他情况，首字母大写
+                sb.append(StringUtils.uperCaseFirstLetter(fields[i]));
             }
-            if(preparedStatement != null){
-                try {
-                    preparedStatement.close();
-                } catch (SQLException e) {
-                    throw new RuntimeException(e);
-                }
+        }
+        return sb.toString();
+    }
+
+    /**
+     * 关闭数据库资源
+     * 
+     * @param resultSet 结果集
+     * @param preparedStatement 预编译SQL语句
+     * @param connection 数据库连接
+     */
+    private static void closeResources(ResultSet resultSet, PreparedStatement preparedStatement, Connection connection) {
+        if(resultSet != null){
+            try {
+                resultSet.close();
+            } catch (SQLException e) {
+                throw new RuntimeException(e);
             }
-            if(conn != null){
-                try {
-                    conn.close();
-                } catch (SQLException e) {
-                    throw new RuntimeException(e);
-                }
+        }
+        if(preparedStatement != null){
+            try {
+                preparedStatement.close();
+            } catch (SQLException e) {
+                throw new RuntimeException(e);
+            }
+        }
+        if(connection != null){
+            try {
+                connection.close();
+            } catch (SQLException e) {
+                throw new RuntimeException(e);
             }
         }
     }
