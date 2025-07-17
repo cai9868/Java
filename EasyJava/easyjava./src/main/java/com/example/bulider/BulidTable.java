@@ -1,6 +1,7 @@
 package com.example.bulider;
 
 import com.example.bean.Constant;
+import com.example.bean.FieldInfo;
 import com.example.bean.TableInfo;
 import com.example.utils.PropertiesUtils;
 import com.example.utils.StringUtils;
@@ -38,6 +39,8 @@ public class BulidTable {
      */
     private static String SQL_SHOW_TABLE_STATUS = "show table status";
 
+
+    private static String SQL_SHOW_TABLE_FIELDS = "show full fields from %s";
     /**
      * 静态初始化块
      * 在类加载时执行，负责初始化数据库连接
@@ -97,11 +100,12 @@ public class BulidTable {
                 tableInfo.setBeanParamName(beanName + Constant.SUFFIX_BEAN_PARAM);
                 
                 // 记录处理后的表信息
-                logger.info("tableName:{}, comment:{}, beanName:{}, BeanParam:{}", 
-                    tableInfo.getTableName(), 
-                    tableInfo.getComment(), 
-                    tableInfo.getBeanName(),
-                    tableInfo.getBeanParamName());
+//                logger.info("tableName:{}, comment:{}, beanName:{}, BeanParam:{}",
+//                    tableInfo.getTableName(),
+//                    tableInfo.getComment(),
+//                    tableInfo.getBeanName(),
+//                    tableInfo.getBeanParamName());
+                readFieldInfo(tableInfo);
             }
         } catch (Exception e) {
             logger.error("读表失败", e);
@@ -136,6 +140,48 @@ public class BulidTable {
             }
         }
         return sb.toString();
+    }
+    private static List<FieldInfo> readFieldInfo(TableInfo tableInfo) {
+        PreparedStatement preparedStatement = null;
+        ResultSet fieldresult = null;
+        List<FieldInfo> fieldInfoList = new ArrayList<>();
+        try {
+            preparedStatement = conn.prepareStatement(String.format(SQL_SHOW_TABLE_FIELDS, tableInfo.getTableName()));
+            fieldresult = preparedStatement.executeQuery();
+
+            while (fieldresult.next()) {
+                String  field= fieldresult.getString("field");
+                String type = fieldresult.getString("type");
+                String extra = fieldresult.getString("extra");
+                String comment = fieldresult.getString("comment");
+
+                // type.substring(0, type.indexOf("(")) 会截取 "(" 之前的部分，也就是类型的名称（如 "varchar"）。
+                if(type.indexOf("(")>0)
+                {
+                    type = type.substring(0,type.indexOf("("));
+                }
+                field = processFiled(field,false);
+                logger.info("field:{}, type:{}, extra:{}, comment:{}",field,type,extra,comment);
+            }
+        } catch (Exception e) {
+            logger.error("读表失败", e);
+        } finally {
+            if(fieldresult != null){
+                try {
+                    fieldresult.close();
+                } catch (SQLException e) {
+                    throw new RuntimeException(e);
+                }
+            }
+            if(preparedStatement != null){
+                try {
+                    preparedStatement.close();
+                } catch (SQLException e) {
+                    throw new RuntimeException(e);
+                }
+            }
+        }
+        return fieldInfoList;
     }
 
     /**
