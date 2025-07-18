@@ -4,7 +4,7 @@ import com.example.utils.PropertiesUtils;
 
 /**
  * 常量配置类
- * 用于存储从配置文件中读取的全局配置项
+ * 用于存储从配置文件中读取的全局配置项，以及常用SQL类型的映射
  */
 public class Constant {
     /**
@@ -29,4 +29,41 @@ public class Constant {
         IGNORE_TABLE_PERFIX = Boolean.valueOf(PropertiesUtils.getProperty("ignore.table.prefix"));
         SUFFIX_BEAN_PARAM = PropertiesUtils.getProperty("suffix.bean.param");
     }
+
+    /**
+     * SQL中常见的日期时间类型
+     * 用于判断字段是否为时间类型（如datetime、timestamp）
+     */
+    public final static String[] SQL_DATE_TIME_TYPES = new String[]{"datetime", "timestamp"};
+
+    /**
+     * SQL中常见的日期类型
+     * 用于判断字段是否为日期类型（如date）
+     */
+    public final static String[] SQL_DATE_TYPES = new String[]{"date"};
+
+    /**
+     * SQL中常见的高精度数字类型
+     * 用于判断字段是否为BigDecimal类型（如decimal、double、float）
+     */
+    public final static String[] SQL_DECIMAL_TYPES = new String[]{"decimal", "double", "float"};
+
+    /**
+     * SQL中常见的字符串类型
+     * 用于判断字段是否为String类型（如char、varchar、text等）
+     */
+    public final static String[] SQL_STRING_TYPES = new String[]{"char", "varchar", "text", "mediumtext", "longtext"};
+
+    /**
+     * SQL中常见的整型类型
+     * 用于判断字段是否为Integer类型（如int、tinyint）
+     */
+    public final static String[] SQL_INTEGER_TYPES = new String[]{"int", "tinyint"};
+
+    /**
+     * SQL中常见的长整型类型
+     * 用于判断字段是否为Long类型（如bigint）
+     */
+    public final static String[] SQL_LONG_TYPES = new String[]{"bigint"};
+
 }

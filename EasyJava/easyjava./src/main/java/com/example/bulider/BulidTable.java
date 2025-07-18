@@ -5,8 +5,12 @@ import com.example.bean.FieldInfo;
 import com.example.bean.TableInfo;
 import com.example.utils.PropertiesUtils;
 import com.example.utils.StringUtils;
+import com.google.protobuf.JavaType;
+import com.mysql.cj.Constants;
+import org.apache.commons.lang3.ArrayUtils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+
 
 import java.sql.*;
 import java.util.ArrayList;
@@ -105,7 +109,7 @@ public class BulidTable {
 //                    tableInfo.getComment(),
 //                    tableInfo.getBeanName(),
 //                    tableInfo.getBeanParamName());
-                readFieldInfo(tableInfo);
+                List<FieldInfo> fieldInfoList = readFieldInfo(tableInfo);
             }
         } catch (Exception e) {
             logger.error("读表失败", e);
@@ -146,10 +150,12 @@ public class BulidTable {
         ResultSet fieldresult = null;
         List<FieldInfo> fieldInfoList = new ArrayList<>();
         try {
+            // 查询表的所有字段信息
             preparedStatement = conn.prepareStatement(String.format(SQL_SHOW_TABLE_FIELDS, tableInfo.getTableName()));
             fieldresult = preparedStatement.executeQuery();
 
             while (fieldresult.next()) {
+                // 获取字段名、类型、额外信息、注释
                 String  field= fieldresult.getString("field");
                 String type = fieldresult.getString("type");
                 String extra = fieldresult.getString("extra");
@@ -160,8 +166,33 @@ public class BulidTable {
                 {
                     type = type.substring(0,type.indexOf("("));
                 }
-                field = processFiled(field,false);
-                logger.info("field:{}, type:{}, extra:{}, comment:{}",field,type,extra,comment);
+                // 将字段名转为Java属性名（驼峰）
+                String PropertyName = processFiled(field,false);
+                FieldInfo fieldInfo = new FieldInfo();
+                fieldInfoList.add(fieldInfo);
+
+                // 设置FieldInfo的各项属性
+                fieldInfo.setFieldName(field);
+                fieldInfo.setComment(comment);
+                fieldInfo.setAutoIncrement("Auto_increment".equalsIgnoreCase(extra)?true:false);
+                fieldInfo.setSqlType(type);
+                fieldInfo.setJavaType(processJavaType(type));
+                fieldInfo.setPropertyName(PropertyName);
+
+                // 检查字段类型，标记TableInfo是否包含特定类型字段
+                // 便于后续生成代码时自动导入相关Java类型
+                if (ArrayUtils.contains(Constant.SQL_DATE_TIME_TYPES, type)) {
+                    tableInfo.setHaveDateTime(true); // 有datetime/timestamp
+                }
+                if (ArrayUtils.contains(Constant.SQL_DATE_TYPES, type)) {
+                    tableInfo.setHaveDate(true); // 有date
+                }
+                if (ArrayUtils.contains(Constant.SQL_DECIMAL_TYPES, type)) {
+                    tableInfo.setHaveBigDecimal(true); // 有decimal/double/float
+                }
+
+                logger.info("Javatype:{}",fieldInfo.getJavaType());
+//                logger.info("field:{}, type:{}, extra:{}, comment:{}",field,type,extra,comment);
             }
         } catch (Exception e) {
             logger.error("读表失败", e);
@@ -212,6 +243,32 @@ public class BulidTable {
             } catch (SQLException e) {
                 throw new RuntimeException(e);
             }
+        }
+    }
+    /**
+     * 将SQL类型映射为Java类型
+     * @param type SQL字段类型（如int、varchar、datetime等）
+     * @return 对应的Java类型（如Integer、String、Date等）
+     * @throws RuntimeException 如果类型无法识别
+     */
+    private static String processJavaType(String type) {
+        if (ArrayUtils.contains(Constant.SQL_INTEGER_TYPES, type)){
+            return "Integer";
+        }
+        else if (ArrayUtils.contains(Constant.SQL_LONG_TYPES, type)){
+            return "Long";
+        }
+        else if (ArrayUtils.contains(Constant.SQL_STRING_TYPES, type)){
+            return "String";
+        }
+        else if (ArrayUtils.contains(Constant.SQL_DATE_TIME_TYPES, type)||ArrayUtils.contains(Constant.SQL_DATE_TYPES,type)){
+            return "Date";
+        }
+        else if (ArrayUtils.contains(Constant.SQL_DECIMAL_TYPES, type)){
+            return "BigDecimal";
+        }
+        else{
+            throw new RuntimeException("无法识别的类型："+type);
         }
     }
 }
