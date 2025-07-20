@@ -23,31 +23,60 @@ public class Constant {
      */
     public static String SUFFIX_BEAN_PARAM;
 
+    /**
+     * Java源代码的基础路径（绝对路径）
+     * 例如：/Users/xxx/project/src/main/java/com/xxx
+     */
     public static String PATH_BASE;
+
+    /**
+     * PO（实体类）文件的存放路径（绝对路径）
+     * 例如：/Users/xxx/project/src/main/java/com/xxx/entity/po
+     */
     public static String PATH_PO;
+
+    /**
+     * Java包的基础包名
+     * 例如：com.easyjava
+     */
     public static String PACKAGE_BASE;
+
+    /**
+     * PO（实体类）文件的包名
+     * 例如：com.easyjava.entity.po
+     */
     public static String PACKAGE_PO;
 
+    /**
+     * Java源文件目录名（通常为"java"）
+     */
     public static String PATH_JAVA = "java";
-    public static String PATH_RESOURRCES = "resources";
 
+    /**
+     * 资源文件目录名（通常为"resources"）
+     */
+    public static String PATH_RESOURRCES = "resources";
 
     /**
      * 静态代码块
-     * 在类加载时从配置文件中读取配置项
+     * 在类加载时从配置文件中读取配置项，并拼接生成路径和包名
+     * 1. 读取基础路径、包名、po包名等
+     * 2. 拼接成绝对路径和完整包名，便于后续代码生成使用
      */
     static {
         IGNORE_TABLE_PERFIX = Boolean.valueOf(PropertiesUtils.getProperty("ignore.table.prefix"));
         SUFFIX_BEAN_PARAM = PropertiesUtils.getProperty("suffix.bean.param");
 
+        // 读取并拼接Java源代码基础路径
         PATH_BASE = PropertiesUtils.getProperty("path.base");
         PATH_BASE = PATH_BASE + PATH_JAVA + "/" + PropertiesUtils.getProperty("package.base");
-        PATH_BASE = PATH_BASE.replace(".","/");
-        PATH_PO = PATH_BASE + "/" +PropertiesUtils.getProperty("package.po").replace(".","/");
+        PATH_BASE = PATH_BASE.replace(".", "/");
+        // 生成PO实体类的绝对路径
+        PATH_PO = PATH_BASE + "/" + PropertiesUtils.getProperty("package.po").replace(".", "/");
 
+        // 读取并拼接包名
         PACKAGE_BASE = PropertiesUtils.getProperty("package.base");
-        PACKAGE_PO = PACKAGE_BASE + "." +PropertiesUtils.getProperty("package.po");
-
+        PACKAGE_PO = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.po");
     }
 
     /**
