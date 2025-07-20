@@ -12,7 +12,9 @@ import org.slf4j.LoggerFactory;
 
 import java.sql.*;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 /**
  * 数据库表信息查询工具类
@@ -131,9 +133,6 @@ public class BulidTable {
                 
                 // 添加到结果列表
                 tableInfoList.add(tableInfo);
-                
-                // 输出调试信息
-                logger.info("tableInfo: {}", JsonUtils.toJson(tableInfo));
             }
         } catch (Exception e) {
             logger.error("读表失败", e);
@@ -175,7 +174,7 @@ public class BulidTable {
                 }
                 
                 // 将字段名转为Java属性名（驼峰）
-                String propertyName = processFiled(field, false);
+                String propertyName = processFiled(field, true);
                 
                 // 创建字段信息对象
                 FieldInfo fieldInfo = new FieldInfo();
@@ -249,6 +248,11 @@ public class BulidTable {
         ResultSet fieldresult = null;
         List<FieldInfo> fieldInfoList = new ArrayList<>();
         try {
+
+            Map<String,FieldInfo> tempMap = new HashMap<>();
+            for (FieldInfo fieldInfo : tableInfo.getFieldList()) {
+                tempMap.put(fieldInfo.getFieldName(), fieldInfo);
+            }
             // 查询表的所有索引信息
             preparedStatement = conn.prepareStatement(String.format(SQL_SHOW_TABLE_INDEX, tableInfo.getTableName()));
             fieldresult = preparedStatement.executeQuery();
@@ -270,13 +274,7 @@ public class BulidTable {
                     keyFieldList = new ArrayList<>();
                     tableInfo.getKeyIndexMap().put(keyName, keyFieldList);
                 }
-                
-                // 找到对应的字段信息并添加到索引列表
-                for (FieldInfo fieldInfo : tableInfo.getFieldList()) {
-                    if (fieldInfo.getFieldName().equals(columnName)) {
-                        keyFieldList.add(fieldInfo);
-                    }
-                }
+                keyFieldList.add(tempMap.get(columnName));
             }
         } catch (Exception e) {
             logger.error("读取索引信息失败", e);

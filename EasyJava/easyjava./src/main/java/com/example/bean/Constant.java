@@ -2,6 +2,8 @@ package com.example.bean;
 
 import com.example.utils.PropertiesUtils;
 
+import java.util.PropertyPermission;
+
 /**
  * 常量配置类
  * 用于存储从配置文件中读取的全局配置项，以及常用SQL类型的映射
@@ -21,6 +23,15 @@ public class Constant {
      */
     public static String SUFFIX_BEAN_PARAM;
 
+    public static String PATH_BASE;
+    public static String PATH_PO;
+    public static String PACKAGE_BASE;
+    public static String PACKAGE_PO;
+
+    public static String PATH_JAVA = "java";
+    public static String PATH_RESOURRCES = "resources";
+
+
     /**
      * 静态代码块
      * 在类加载时从配置文件中读取配置项
@@ -28,6 +39,15 @@ public class Constant {
     static {
         IGNORE_TABLE_PERFIX = Boolean.valueOf(PropertiesUtils.getProperty("ignore.table.prefix"));
         SUFFIX_BEAN_PARAM = PropertiesUtils.getProperty("suffix.bean.param");
+
+        PATH_BASE = PropertiesUtils.getProperty("path.base");
+        PATH_BASE = PATH_BASE + PATH_JAVA + "/" + PropertiesUtils.getProperty("package.base");
+        PATH_BASE = PATH_BASE.replace(".","/");
+        PATH_PO = PATH_BASE + "/" +PropertiesUtils.getProperty("package.po").replace(".","/");
+
+        PACKAGE_BASE = PropertiesUtils.getProperty("package.base");
+        PACKAGE_PO = PACKAGE_BASE + "." +PropertiesUtils.getProperty("package.po");
+
     }
 
     /**
