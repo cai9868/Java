@@ -7,6 +7,11 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="easyjava_demo" />
+      </profile>
+      <profile name="Annotation profile for easyjava." enabled="true">
+        <sourceOutputDir name="../easyjava/target/generated-sources/annotations" />
+        <sourceTestOutputDir name="../easyjava/target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
         <module name="easyjava." />
       </profile>
     </annotationProcessing>

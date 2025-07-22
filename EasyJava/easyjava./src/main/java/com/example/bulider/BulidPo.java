@@ -2,16 +2,21 @@ package com.example.bulider;
 
 import com.example.bean.Constant;
 import com.example.bean.TableInfo;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
-import java.io.File;
-import java.io.IOException;
+import java.io.*;
+
+import static com.mysql.cj.conf.PropertyKey.logger;
 
 /**
  * PO（Persistent Object）实体类生成器
  * 负责根据数据库表信息生成对应的Java实体类文件
  */
 public class BulidPo {
-    
+
+    private static final Logger log = LoggerFactory.getLogger(BulidPo.class);
+
     /**
      * 生成PO实体类文件
      * 
@@ -19,6 +24,7 @@ public class BulidPo {
      * @throws IOException 文件操作异常
      */
     public static void execute(TableInfo tableInfo) throws IOException {
+
         // 创建目标目录
         File folder = new File(Constant.PATH_PO);
         if(!folder.exists()){
@@ -27,7 +33,54 @@ public class BulidPo {
         
         // 使用beanName（处理后的类名）作为文件名，而不是原始表名
         // 例如：ProductInfo.java 而不是 tb_product_info.java
-        File file = new File(folder, tableInfo.getBeanName() + ".java");
-        file.createNewFile();
+        File pofile = new File(folder, tableInfo.getBeanName() + ".java");
+
+        OutputStream out = null;
+        OutputStreamWriter outw = null;
+        BufferedWriter bw = null;
+        try {
+            out= new FileOutputStream(pofile);
+            outw = new OutputStreamWriter(out, "utf-8");
+            bw = new BufferedWriter(outw);
+
+            bw.write("package "+Constant.PACKAGE_PO+";");
+            bw.newLine();
+            bw.write("import java.io.Serializable;");
+            bw.newLine();
+            bw.write("public class " + tableInfo.getBeanName() + " implements Serializable {\n");
+            bw.write("}");
+            bw.flush();
+        }catch(Exception e){
+            log.error("创建po失败");
+        }finally {
+            if (bw != null) {
+                try {
+                    bw.close();
+                } catch (IOException e) {
+                    e.printStackTrace();
+                }
+            }
+            if (outw != null) {
+                try {
+                    outw.close();
+                }catch (IOException e) {
+                    e.printStackTrace();
+                }
+            }
+            if (out != null) {
+                try {
+                    out.close();
+                }catch (IOException e) {
+                    e.printStackTrace();
+                }
+            }
+        }
+
+
+
+
+
+
+        pofile.createNewFile();
     }
 }

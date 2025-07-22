@@ -1,3 +1,5 @@
+package com.example;
+
 import com.example.bean.TableInfo;
 import com.example.bulider.BulidPo;
 import com.example.bulider.BulidTable;
