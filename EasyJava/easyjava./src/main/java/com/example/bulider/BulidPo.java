@@ -1,6 +1,7 @@
 package com.example.bulider;
 
 import com.example.bean.Constant;
+import com.example.bean.FieldInfo;
 import com.example.bean.TableInfo;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -45,9 +46,32 @@ public class BulidPo {
 
             bw.write("package "+Constant.PACKAGE_PO+";");
             bw.newLine();
+            bw.newLine();
             bw.write("import java.io.Serializable;");
             bw.newLine();
+            bw.newLine();
+            if(tableInfo.getHaveBigDecimal()){
+                bw.write("import java.math.BigDecimal;");
+                bw.newLine();
+            }
+            if(tableInfo.getHaveDate()){
+                bw.write("import java.util.Date;");
+                bw.newLine();
+            }
+            if(tableInfo.getHaveDateTime()){
+                bw.write("import java.util.Date;");
+                bw.newLine();
+                bw.newLine();
+            }
+            BulidComment.creatClassComment(bw,tableInfo.getComment());
             bw.write("public class " + tableInfo.getBeanName() + " implements Serializable {\n");
+
+            for (FieldInfo fieldInfo: tableInfo.getFieldList())
+            {
+                bw.write("\t"+"private "+fieldInfo.getJavaType()+" "+fieldInfo.getPropertyName() + ";");
+                bw.newLine();
+                bw.newLine();
+            }
             bw.write("}");
             bw.flush();
         }catch(Exception e){

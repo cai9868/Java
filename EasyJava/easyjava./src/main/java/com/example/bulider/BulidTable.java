@@ -161,6 +161,10 @@ public class BulidTable {
             preparedStatement = conn.prepareStatement(String.format(SQL_SHOW_TABLE_FIELDS, tableInfo.getTableName()));
             fieldresult = preparedStatement.executeQuery();
 
+            Boolean haveDateTime = false;
+            Boolean haveDate = false;
+            Boolean haveBigDecimal = false;
+
             while (fieldresult.next()) {
                 // 获取字段名、类型、额外信息、注释
                 String field = fieldresult.getString("field");
@@ -190,7 +194,20 @@ public class BulidTable {
 
                 // 检查字段类型，标记TableInfo是否包含特定类型字段
                 // 便于后续生成代码时自动导入相关Java类型
-                updateTableTypeFlags(tableInfo, type);
+                if (ArrayUtils.contains(Constant.SQL_DATE_TIME_TYPES, type)) {
+                   haveDateTime = true;
+                }
+                // 检查是否为日期类型
+                if (ArrayUtils.contains(Constant.SQL_DATE_TYPES, type)) {
+                    haveDate = true;
+                }
+                // 检查是否为高精度数字类型
+                if (ArrayUtils.contains(Constant.SQL_DECIMAL_TYPES, type)) {
+                   haveBigDecimal = true;
+                }
+                tableInfo.setHaveBigDecimal(haveBigDecimal);
+                tableInfo.setHaveDateTime(haveDateTime);
+                tableInfo.setHaveDate(haveDate);
             }
             
             // 设置字段列表到表信息中
@@ -202,36 +219,6 @@ public class BulidTable {
             closeResources(fieldresult, preparedStatement, null);
         }
         return fieldInfoList;
-    }
-
-    /**
-     * 更新表的类型标记
-     * 根据字段类型更新表信息中的类型标记
-     * 
-     * @param tableInfo 表信息对象
-     * @param type 字段类型
-     */
-    private static void updateTableTypeFlags(TableInfo tableInfo, String type) {
-        // 检查是否为日期时间类型
-        if (ArrayUtils.contains(Constant.SQL_DATE_TIME_TYPES, type)) {
-            tableInfo.setHaveDateTime(true);
-        } else {
-            tableInfo.setHaveDateTime(false);
-        }
-        
-        // 检查是否为日期类型
-        if (ArrayUtils.contains(Constant.SQL_DATE_TYPES, type)) {
-            tableInfo.setHaveDate(true);
-        } else {
-            tableInfo.setHaveDate(false);
-        }
-        
-        // 检查是否为高精度数字类型
-        if (ArrayUtils.contains(Constant.SQL_DECIMAL_TYPES, type)) {
-            tableInfo.setHaveBigDecimal(true);
-        } else {
-            tableInfo.setHaveBigDecimal(false);
-        }
     }
 
     // ==================== 索引信息处理 ====================
