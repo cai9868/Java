@@ -4,12 +4,9 @@ import java.io.Serializable;
 
 import java.math.BigDecimal;
 import java.util.Date;
-import java.util.Date;
-
 import com.fasterxml.jackson.annotation.JsonFormat;
-
 import org.springframework.format.annotation.DateTimeFormat;
-
+import com.fasterxml.jackson.annotation.JsonIgnore;
 /**
  * @Description: 商品信息
  *
@@ -25,11 +22,13 @@ public class ProductInfo implements Serializable {
 	/**
 	 * 公司ID
 	 */
+	@JsonIgnore
 	private Integer CompanyId;
 
 	/**
 	 * 商品编号
 	 */
+	@JsonIgnore
 	private Integer Code;
 
 	/**
@@ -65,5 +64,77 @@ public class ProductInfo implements Serializable {
 	@JsonFormat(pattern ="yyyy-MM-dd",timezone = "GMT+8")
 	@DateTimeFormat(pattern = "yyyy-MM-dd")
 	private Date EndTime;
+
+	public void setId(Integer Id) {
+		this.Id = Id;
+	}
+
+	public Integer getId() {
+		return this.Id;
+	}
+
+	public void setCompanyId(Integer CompanyId) {
+		this.CompanyId = CompanyId;
+	}
+
+	public Integer getCompanyId() {
+		return this.CompanyId;
+	}
+
+	public void setCode(Integer Code) {
+		this.Code = Code;
+	}
+
+	public Integer getCode() {
+		return this.Code;
+	}
+
+	public void setProductName(String ProductName) {
+		this.ProductName = ProductName;
+	}
+
+	public String getProductName() {
+		return this.ProductName;
+	}
+
+	public void setPrice(BigDecimal Price) {
+		this.Price = Price;
+	}
+
+	public BigDecimal getPrice() {
+		return this.Price;
+	}
+
+	public void setSkuType(Integer SkuType) {
+		this.SkuType = SkuType;
+	}
+
+	public Integer getSkuType() {
+		return this.SkuType;
+	}
+
+	public void setColorType(String ColorType) {
+		this.ColorType = ColorType;
+	}
+
+	public String getColorType() {
+		return this.ColorType;
+	}
+
+	public void setCreateTime(Date CreateTime) {
+		this.CreateTime = CreateTime;
+	}
+
+	public Date getCreateTime() {
+		return this.CreateTime;
+	}
+
+	public void setEndTime(Date EndTime) {
+		this.EndTime = EndTime;
+	}
+
+	public Date getEndTime() {
+		return this.EndTime;
+	}
 
 }

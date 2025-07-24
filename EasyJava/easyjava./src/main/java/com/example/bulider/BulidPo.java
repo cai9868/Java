@@ -4,6 +4,7 @@ import com.example.bean.Constant;
 import com.example.bean.FieldInfo;
 import com.example.bean.TableInfo;
 import com.example.utils.DateUtils;
+import com.example.utils.StringUtils;
 import org.apache.commons.lang3.ArrayUtils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -56,25 +57,28 @@ public class BulidPo {
                 bw.write("import java.math.BigDecimal;");
                 bw.newLine();
             }
-            if(tableInfo.getHaveDate()){
+            if(tableInfo.getHaveDate()||tableInfo.getHaveDateTime()){
                 bw.write("import java.util.Date;");
                 bw.newLine();
-            }
-            if(tableInfo.getHaveDateTime()){
-                bw.write("import java.util.Date;");
+                bw.write(Constant.BEAN_DATE_FORMAT_CLASS+";");
                 bw.newLine();
-                bw.newLine();
-            }
-            if(tableInfo.getHaveDateTime()){
-                bw.write("import com.fasterxml.jackson.annotation.JsonFormat;");
-                bw.newLine();
+                bw.write(Constant.BEAN_DATE_UNFORMAT_CLASS+";");
                 bw.newLine();
             }
-            if(tableInfo.getHaveDate()){
-                bw.write("import org.springframework.format.annotation.DateTimeFormat;");
-                bw.newLine();
+            //忽略属性
+            Boolean haveIgnoreBean = false;
+            for (FieldInfo fieldInfo: tableInfo.getFieldList())
+            {
+                if(ArrayUtils.contains(Constant.IGNORE_BEAN_TOJSON_FILED.split(","),fieldInfo.getPropertyName())){
+                    haveIgnoreBean = true;
+                    break;
+                }
+            }
+            if(haveIgnoreBean){
+                bw.write(Constant.IGNORE_BEAN_TOJSON_CLASS+";");
                 bw.newLine();
             }
+
             BulidComment.creatClassComment(bw,tableInfo.getComment());
             bw.write("public class " + tableInfo.getBeanName() + " implements Serializable {\n");
 
@@ -95,10 +99,34 @@ public class BulidPo {
                     bw.write("\t"+String.format(Constant.BEAN_DATE_UNFORMAT_EXPRESSION,DateUtils.YYYY_MM_DD));
                     bw.newLine();
                 }
+                if(ArrayUtils.contains(Constant.IGNORE_BEAN_TOJSON_FILED.split(","),fieldInfo.getPropertyName())){
+                    bw.write("\t"+Constant.IGNORE_BEAN_TOJSON_EXPRESSION);
+                    bw.newLine();
+                }
 
                 bw.write("\t"+"private "+fieldInfo.getJavaType()+" "+fieldInfo.getPropertyName() + ";");
                 bw.newLine();
                 bw.newLine();
+
+            }
+            //set与get方法
+            for (FieldInfo fieldInfo: tableInfo.getFieldList())
+            {
+                String temField = StringUtils.uperCaseFirstLetter(fieldInfo.getPropertyName());
+                bw.write("\tpublic void set"+ temField+"("+fieldInfo.getJavaType()+" "+fieldInfo.getPropertyName()+") {");
+                bw.newLine();
+                bw.write("\t\tthis."+fieldInfo.getPropertyName()+" = " + fieldInfo.getPropertyName()+";");
+                bw.newLine();
+                bw.write("\t}\n");
+                bw.newLine();
+
+                bw.write("\tpublic "+fieldInfo.getJavaType()+" get"+temField+"() {");
+                bw.newLine();
+                bw.write("\t\treturn this."+fieldInfo.getPropertyName()+";");
+                bw.newLine();
+                bw.write("\t}\n");
+                bw.newLine();
+
             }
             bw.write("}");
             bw.flush();
