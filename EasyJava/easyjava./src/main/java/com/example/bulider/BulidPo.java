@@ -128,6 +128,29 @@ public class BulidPo {
                 bw.newLine();
 
             }
+            //重写toString方法
+            StringBuffer toString =new StringBuffer();
+            Integer index = 0;
+            for (FieldInfo fieldInfo: tableInfo.getFieldList()){
+                index++;
+                toString.append(fieldInfo.getComment()+":\" + " + fieldInfo.getPropertyName());
+                if(index<tableInfo.getFieldList().size()){
+                    toString.append(" + ").append("\",");
+                }
+            }
+            String toStringStr = toString.toString();
+            toStringStr = "\"" + toStringStr;
+            bw.write("\t@Override");
+            bw.newLine();
+            bw.write("\tpublic String toString() {");
+            bw.newLine();
+            bw.write("\t\treturn "+ toStringStr +";");
+            bw.newLine();
+            bw.write("\t");
+            bw.write("}");
+            bw.newLine();
+
+
             bw.write("}");
             bw.flush();
         }catch(Exception e){
