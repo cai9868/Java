@@ -9,6 +9,18 @@ import java.util.PropertyPermission;
  * 用于存储从配置文件中读取的全局配置项，以及常用SQL类型的映射
  */
 public class Constant {
+    //需要忽略的属性
+    public static String IGNORE_BEAN_TOJSON_FILED;
+    public static String IGNORE_BEAN_TOJSON_EXPRESSION;
+    public static String IGNORE_BEAN_TOJSON_CLASS;
+    //日期序列化，日期反序列化
+    public static String BEAN_DATE_FORMAT_EXPRESSION;
+    public static String BEAN_DATE_FORMAT_CLASS;
+
+    public static String BEAN_DATE_UNFORMAT_EXPRESSION;
+    public static String BEAN_DATE_UNFORMAT_CLASS;
+
+    public static String AUTHER_COMMENT;
     /**
      * 是否忽略表名前缀
      * 当此值为true时，表名前缀（第一个下划线之前的部分）将被忽略
@@ -64,21 +76,29 @@ public class Constant {
      * 2. 拼接成绝对路径和完整包名，便于后续代码生成使用
      */
     static {
+        //需要忽略的属性
+        IGNORE_BEAN_TOJSON_FILED=PropertiesUtils.getProperty("ignore.bean.tojson.filed");
+        IGNORE_BEAN_TOJSON_EXPRESSION=PropertiesUtils.getProperty("ignore.bean.tojson.expression");
+        IGNORE_BEAN_TOJSON_CLASS=PropertiesUtils.getProperty("ignore.bean.tojson.class");
+        //日期序列化，日期反序列化
+        BEAN_DATE_FORMAT_EXPRESSION=PropertiesUtils.getProperty("bean.date.format.expression");
+        BEAN_DATE_FORMAT_CLASS=PropertiesUtils.getProperty("bean.date.format.class");
+
+        BEAN_DATE_UNFORMAT_EXPRESSION=PropertiesUtils.getProperty("bean.date.unformat.expression");
+        BEAN_DATE_UNFORMAT_CLASS=PropertiesUtils.getProperty("bean.date.unformat.class");
+
+        AUTHER_COMMENT = PropertiesUtils.getProperty("author.comment");
         IGNORE_TABLE_PERFIX = Boolean.valueOf(PropertiesUtils.getProperty("ignore.table.prefix"));
         SUFFIX_BEAN_PARAM = PropertiesUtils.getProperty("suffix.bean.param");
 
-        // 读取并拼接Java源代码基础路径
-        PATH_BASE = PropertiesUtils.getProperty("path.base");
-        PATH_BASE = PATH_BASE + PATH_JAVA + "/" + PropertiesUtils.getProperty("package.base");
-        PATH_BASE = PATH_BASE.replace(".", "/");
-        // 生成PO实体类的绝对路径
-        PATH_PO = PATH_BASE + "/" + PropertiesUtils.getProperty("package.po").replace(".", "/");
-
-        // 读取并拼接包名
         PACKAGE_BASE = PropertiesUtils.getProperty("package.base");
         PACKAGE_PO = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.po");
+        // 读取并拼接Java源代码基础路径
+        PATH_BASE = PropertiesUtils.getProperty("path.base");
+        PATH_BASE = PATH_BASE + PATH_JAVA;
+        // 生成PO实体类的绝对路径
+        PATH_PO = PATH_BASE + "/" + PACKAGE_PO.replace(".", "/");
     }
-
     /**
      * SQL中常见的日期时间类型
      * 用于判断字段是否为时间类型（如datetime、timestamp）

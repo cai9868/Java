@@ -3,6 +3,8 @@ package com.example.bulider;
 import com.example.bean.Constant;
 import com.example.bean.FieldInfo;
 import com.example.bean.TableInfo;
+import com.example.utils.DateUtils;
+import org.apache.commons.lang3.ArrayUtils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -63,11 +65,37 @@ public class BulidPo {
                 bw.newLine();
                 bw.newLine();
             }
+            if(tableInfo.getHaveDateTime()){
+                bw.write("import com.fasterxml.jackson.annotation.JsonFormat;");
+                bw.newLine();
+                bw.newLine();
+            }
+            if(tableInfo.getHaveDate()){
+                bw.write("import org.springframework.format.annotation.DateTimeFormat;");
+                bw.newLine();
+                bw.newLine();
+            }
             BulidComment.creatClassComment(bw,tableInfo.getComment());
             bw.write("public class " + tableInfo.getBeanName() + " implements Serializable {\n");
 
             for (FieldInfo fieldInfo: tableInfo.getFieldList())
             {
+                BulidComment.creatFieldComment(bw,fieldInfo.getComment());
+                if (ArrayUtils.contains(Constant.SQL_DATE_TIME_TYPES,fieldInfo.getSqlType()))
+                {
+                    bw.write("\t"+String.format(Constant.BEAN_DATE_FORMAT_EXPRESSION,DateUtils.YYYY_MM_DD_HH_MM_SS));
+                    bw.newLine();
+                    bw.write("\t"+String.format(Constant.BEAN_DATE_UNFORMAT_EXPRESSION,DateUtils.YYYY_MM_DD_HH_MM_SS));
+                    bw.newLine();
+                }
+                if (ArrayUtils.contains(Constant.SQL_DATE_TYPES,fieldInfo.getSqlType()))
+                {
+                    bw.write("\t"+String.format(Constant.BEAN_DATE_FORMAT_EXPRESSION,DateUtils.YYYY_MM_DD));
+                    bw.newLine();
+                    bw.write("\t"+String.format(Constant.BEAN_DATE_UNFORMAT_EXPRESSION,DateUtils.YYYY_MM_DD));
+                    bw.newLine();
+                }
+
                 bw.write("\t"+"private "+fieldInfo.getJavaType()+" "+fieldInfo.getPropertyName() + ";");
                 bw.newLine();
                 bw.newLine();

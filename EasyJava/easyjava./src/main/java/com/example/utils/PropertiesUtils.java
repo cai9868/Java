@@ -2,6 +2,7 @@ package com.example.utils;
 
 import java.io.IOException;
 import java.io.InputStream;
+import java.io.InputStreamReader;
 import java.util.*;
 
 /**
@@ -30,7 +31,7 @@ public class PropertiesUtils {
             // 从类路径下加载application.properties文件
             inputStream = PropertiesUtils.class.getClassLoader().getResourceAsStream("application.properties");
             // 加载配置文件到properties对象
-            properties.load(inputStream);
+            properties.load(new InputStreamReader(inputStream, "UTF-8"));
             // 遍历配置项并存储到Map中
             Iterator<Object> iterator = properties.keySet().iterator();
             while (iterator.hasNext()) {
