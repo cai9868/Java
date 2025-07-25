@@ -133,7 +133,7 @@ public class BulidPo {
             Integer index = 0;
             for (FieldInfo fieldInfo: tableInfo.getFieldList()){
                 index++;
-                toString.append(fieldInfo.getComment()+":\" + " + fieldInfo.getPropertyName());
+                toString.append(fieldInfo.getComment()+":\" + (" + fieldInfo.getPropertyName() + " == null ? \"空\" : " + fieldInfo.getPropertyName() + ")");
                 if(index<tableInfo.getFieldList().size()){
                     toString.append(" + ").append("\",");
                 }
