@@ -59,10 +59,12 @@ public class Constant {
      */
     public static String PACKAGE_PO;
 
+    public static String PACKAGE_UTILS;
     /**
      * Java源文件目录名（通常为"java"）
      */
     public static String PATH_JAVA = "java";
+    public static String PATH_UTILS;
 
     /**
      * 资源文件目录名（通常为"resources"）
@@ -93,11 +95,15 @@ public class Constant {
 
         PACKAGE_BASE = PropertiesUtils.getProperty("package.base");
         PACKAGE_PO = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.po");
+        PACKAGE_UTILS = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.utils");
+        
         // 读取并拼接Java源代码基础路径
         PATH_BASE = PropertiesUtils.getProperty("path.base");
         PATH_BASE = PATH_BASE + PATH_JAVA;
         // 生成PO实体类的绝对路径
         PATH_PO = PATH_BASE + "/" + PACKAGE_PO.replace(".", "/");
+        // 生成UTILS的绝对路径
+        PATH_UTILS = PATH_BASE + "/" + PACKAGE_UTILS.replace(".", "/");
     }
     /**
      * SQL中常见的日期时间类型
