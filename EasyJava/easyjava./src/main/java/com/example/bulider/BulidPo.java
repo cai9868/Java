@@ -57,12 +57,18 @@ public class BulidPo {
                 bw.write("import java.math.BigDecimal;");
                 bw.newLine();
             }
+
             if(tableInfo.getHaveDate()||tableInfo.getHaveDateTime()){
                 bw.write("import java.util.Date;");
                 bw.newLine();
                 bw.write(Constant.BEAN_DATE_FORMAT_CLASS+";");
                 bw.newLine();
                 bw.write(Constant.BEAN_DATE_UNFORMAT_CLASS+";");
+                bw.newLine();
+
+                bw.write("import "+Constant.PACKAGE_ENUM+".DateTimePatternEnum;");
+                bw.newLine();
+                bw.write("import "+Constant.PACKAGE_UTILS+".DateUtils;");
                 bw.newLine();
             }
             //忽略属性
@@ -133,7 +139,13 @@ public class BulidPo {
             Integer index = 0;
             for (FieldInfo fieldInfo: tableInfo.getFieldList()){
                 index++;
-                toString.append(fieldInfo.getComment()+":\" + (" + fieldInfo.getPropertyName() + " == null ? \"空\" : " + fieldInfo.getPropertyName() + ")");
+                String propertyName = fieldInfo.getPropertyName();
+                if (ArrayUtils.contains(Constant.SQL_DATE_TIME_TYPES,fieldInfo.getSqlType())){
+                    propertyName = "DateUtils.format("+ fieldInfo.getPropertyName()+",DateTimePatternEnum.YYYY_MM_DD_HH_MM_SS.getPattern())";
+                }else if (ArrayUtils.contains(Constant.SQL_DATE_TYPES,fieldInfo.getSqlType())){
+                    propertyName = "DateUtils.format("+ fieldInfo.getPropertyName()+",DateTimePatternEnum.YYYY_MM_DD.getPattern())";
+                }
+                toString.append(fieldInfo.getComment()+":\" + (" + propertyName + " == null ? \"空\" : " + fieldInfo.getPropertyName() + ")");
                 if(index<tableInfo.getFieldList().size()){
                     toString.append(" + ").append("\",");
                 }
@@ -178,6 +190,7 @@ public class BulidPo {
                 }
             }
         }
+
 
 
 

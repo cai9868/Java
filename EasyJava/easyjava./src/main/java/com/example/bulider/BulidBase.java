@@ -14,6 +14,11 @@ public class BulidBase {
 
     public static void execute() throws IOException {
         List<String> headInfo = new ArrayList<>();
+        //生成date枚举
+        headInfo.add("package "+Constant.PACKAGE_ENUM+";");
+        bulid(headInfo,"DateTimePatternEnum",Constant.PATH_ENUM);
+
+        headInfo.clear();
         headInfo.add("package "+Constant.PACKAGE_UTILS+";");
         bulid(headInfo,"DateUtils", Constant.PATH_UTILS);
 
