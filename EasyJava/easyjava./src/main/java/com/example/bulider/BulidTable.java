@@ -123,7 +123,7 @@ public class BulidTable {
                 tableInfo.setTableName(tableName);
                 tableInfo.setBeanName(beanName);
                 tableInfo.setComment(comment);
-                tableInfo.setBeanParamName(beanName + Constant.SUFFIX_BEAN_PARAM);
+                tableInfo.setBeanParamName(beanName + Constant.SUFFIX_BEAN_QUERY);
 
                 // 读取字段信息
                 List<FieldInfo> fieldInfoList = readFieldInfo(tableInfo);

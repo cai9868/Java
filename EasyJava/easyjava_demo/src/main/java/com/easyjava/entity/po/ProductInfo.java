@@ -13,7 +13,7 @@ import com.fasterxml.jackson.annotation.JsonIgnore;
  * @Description: 商品信息
  *
  * @auther: 蔡博威
- * @date: 2025-07-27
+ * @date: 2025-07-28
  */
 public class ProductInfo implements Serializable {
 	/**
@@ -141,12 +141,6 @@ public class ProductInfo implements Serializable {
 
 	@Override
 	public String toString() {
-		return "自增ID:" + (Id == null ? "空" : Id) + ",公司ID:" + (CompanyId == null ? "空" : CompanyId) + ",商品编号:" + (Code == null ? "空" : Code) + ",商品名称:" + (ProductName == null ? "空" : ProductName) + ",价格:" + (Price == null ? "空" : Price) + ",sku类型:" + (SkuType == null ? "空" : SkuType) + ",颜色:" + (ColorType == null ? "空" : ColorType) + ",创建时间:" + (CreateTime == null ? "空" : DateUtils.format(CreateTime,DateTimePatternEnum.YYYY_MM_DD_HH_MM_SS.getPattern())) + ",结束时间:" + (EndTime == null ? "空" : DateUtils.format(EndTime,DateTimePatternEnum.YYYY_MM_DD.getPattern()));
-	}
-
-	public static void main(String[] args) {
-		ProductInfo productInfo = new ProductInfo();
-		productInfo.setCreateTime(new Date());
-		System.out.println(productInfo.toString());
+		return "自增ID:" + (Id == null ? "空" : Id) + ",公司ID:" + (CompanyId == null ? "空" : CompanyId) + ",商品编号:" + (Code == null ? "空" : Code) + ",商品名称:" + (ProductName == null ? "空" : ProductName) + ",价格:" + (Price == null ? "空" : Price) + ",sku类型:" + (SkuType == null ? "空" : SkuType) + ",颜色:" + (ColorType == null ? "空" : ColorType) + ",创建时间:" + (DateUtils.format(CreateTime,DateTimePatternEnum.YYYY_MM_DD_HH_MM_SS.getPattern()) == null ? "空" : CreateTime) + ",结束时间:" + (DateUtils.format(EndTime,DateTimePatternEnum.YYYY_MM_DD.getPattern()) == null ? "空" : EndTime);
 	}
 }

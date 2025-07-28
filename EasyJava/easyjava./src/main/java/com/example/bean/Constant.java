@@ -33,7 +33,7 @@ public class Constant {
      * 用于生成查询参数类的名称
      * 例如：User类对应的参数类将命名为UserQuery
      */
-    public static String SUFFIX_BEAN_PARAM;
+    public static String SUFFIX_BEAN_QUERY;
 
     /**
      * Java源代码的基础路径（绝对路径）
@@ -61,12 +61,14 @@ public class Constant {
 
     public static String PACKAGE_UTILS;
     public static String PACKAGE_ENUM;
+    public static String PACKAGE_QUERY;
     /**
      * Java源文件目录名（通常为"java"）
      */
     public static String PATH_JAVA = "java";
     public static String PATH_UTILS;
     public static String PATH_ENUM;
+    public static String PATH_QUERY;
 
     /**
      * 资源文件目录名（通常为"resources"）
@@ -93,12 +95,13 @@ public class Constant {
 
         AUTHER_COMMENT = PropertiesUtils.getProperty("author.comment");
         IGNORE_TABLE_PERFIX = Boolean.valueOf(PropertiesUtils.getProperty("ignore.table.prefix"));
-        SUFFIX_BEAN_PARAM = PropertiesUtils.getProperty("suffix.bean.param");
+        SUFFIX_BEAN_QUERY = PropertiesUtils.getProperty("suffix.bean.query");
 
         PACKAGE_BASE = PropertiesUtils.getProperty("package.base");
         PACKAGE_PO = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.po");
         PACKAGE_UTILS = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.utils");
         PACKAGE_ENUM = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.enums");
+        PACKAGE_QUERY= PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.query");
         
         // 读取并拼接Java源代码基础路径
         PATH_BASE = PropertiesUtils.getProperty("path.base");
@@ -108,6 +111,7 @@ public class Constant {
         // 生成UTILS的绝对路径
         PATH_UTILS = PATH_BASE + "/" + PACKAGE_UTILS.replace(".", "/");
         PATH_ENUM = PATH_BASE + "/" + PACKAGE_ENUM.replace(".", "/");
+        PATH_QUERY = PATH_BASE + "/" + PACKAGE_QUERY.replace(".", "/");
     }
     /**
      * SQL中常见的日期时间类型
