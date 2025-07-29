@@ -4,6 +4,7 @@ import com.example.bean.Constant;
 import com.example.bean.FieldInfo;
 import com.example.bean.TableInfo;
 import com.example.utils.StringUtils;
+import org.apache.commons.lang3.ArrayUtils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -60,10 +61,24 @@ public class BulidQuery {
             for (FieldInfo fieldInfo: tableInfo.getFieldList())
             {
                 BulidComment.creatFieldComment(bw,fieldInfo.getComment());
-
                 bw.write("\t"+"private "+fieldInfo.getJavaType()+" "+fieldInfo.getPropertyName() + ";");
                 bw.newLine();
                 bw.newLine();
+
+                if(ArrayUtils.contains(Constant.SQL_STRING_TYPES,fieldInfo.getSqlType())){
+                    bw.write("\t"+"private "+fieldInfo.getJavaType()+" "+fieldInfo.getPropertyName()+Constant.SUFFIX_BEAN_QUERY_FUZZY+ ";");
+                    bw.newLine();
+                    bw.newLine();
+                }
+                if(ArrayUtils.contains(Constant.SQL_DATE_TIME_TYPES,fieldInfo.getSqlType())||ArrayUtils.contains(Constant.SQL_DATE_TYPES,fieldInfo.getSqlType())){
+                    bw.write("\t"+"private String"+" "+fieldInfo.getPropertyName()+Constant.SUFFIX_BEAN_QUERY_TIME_START+ ";");
+                    bw.newLine();
+                    bw.newLine();
+
+                    bw.write("\t"+"private String"+" "+fieldInfo.getPropertyName()+Constant.SUFFIX_BEAN_QUERY_TIME_END+ ";");
+                    bw.newLine();
+                    bw.newLine();
+                }
 
             }
             //set与get方法

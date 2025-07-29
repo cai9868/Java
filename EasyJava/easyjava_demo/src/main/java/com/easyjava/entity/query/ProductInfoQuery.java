@@ -6,7 +6,7 @@ import java.util.Date;
  * @Description: 商品信息
  *
  * @auther: 蔡博威
- * @date: 2025-07-28
+ * @date: 2025-07-29
  */
 public class ProductInfoQuery{
 	/**
@@ -29,6 +29,8 @@ public class ProductInfoQuery{
 	 */
 	private String ProductName;
 
+	private String ProductNameFuzzy;
+
 	/**
 	 * 价格
 	 */
@@ -44,15 +46,25 @@ public class ProductInfoQuery{
 	 */
 	private String ColorType;
 
+	private String ColorTypeFuzzy;
+
 	/**
 	 * 创建时间
 	 */
 	private Date CreateTime;
 
+	private String CreateTimeStart;
+
+	private String CreateTimeEnd;
+
 	/**
 	 * 结束时间
 	 */
 	private Date EndTime;
+
+	private String EndTimeStart;
+
+	private String EndTimeEnd;
 
 	public void setId(Integer Id) {
 		this.Id = Id;

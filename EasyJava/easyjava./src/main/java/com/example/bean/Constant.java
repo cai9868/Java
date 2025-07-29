@@ -19,6 +19,13 @@ public class Constant {
 
     public static String BEAN_DATE_UNFORMAT_EXPRESSION;
     public static String BEAN_DATE_UNFORMAT_CLASS;
+    //suffix.bean.query.fuzzy=Fuzzy
+    //#参数日期起止
+    //suffix.bean.query.time.start=Start
+    //suffix.bean.query.time.end=End
+    public static String SUFFIX_BEAN_QUERY_FUZZY;
+    public static String SUFFIX_BEAN_QUERY_TIME_START;
+    public static String SUFFIX_BEAN_QUERY_TIME_END;
 
     public static String AUTHER_COMMENT;
     /**
@@ -97,6 +104,10 @@ public class Constant {
         IGNORE_TABLE_PERFIX = Boolean.valueOf(PropertiesUtils.getProperty("ignore.table.prefix"));
         SUFFIX_BEAN_QUERY = PropertiesUtils.getProperty("suffix.bean.query");
 
+        SUFFIX_BEAN_QUERY_FUZZY = PropertiesUtils.getProperty("suffix.bean.query.fuzzy");
+        SUFFIX_BEAN_QUERY_TIME_START =PropertiesUtils.getProperty("suffix.bean.query.time.start");
+        SUFFIX_BEAN_QUERY_TIME_END =PropertiesUtils.getProperty("suffix.bean.query.time.end");
+
         PACKAGE_BASE = PropertiesUtils.getProperty("package.base");
         PACKAGE_PO = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.po");
         PACKAGE_UTILS = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.utils");
@@ -112,6 +123,7 @@ public class Constant {
         PATH_UTILS = PATH_BASE + "/" + PACKAGE_UTILS.replace(".", "/");
         PATH_ENUM = PATH_BASE + "/" + PACKAGE_ENUM.replace(".", "/");
         PATH_QUERY = PATH_BASE + "/" + PACKAGE_QUERY.replace(".", "/");
+
     }
     /**
      * SQL中常见的日期时间类型

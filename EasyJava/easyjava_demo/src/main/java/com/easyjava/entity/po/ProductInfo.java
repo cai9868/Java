@@ -13,7 +13,7 @@ import com.fasterxml.jackson.annotation.JsonIgnore;
  * @Description: 商品信息
  *
  * @auther: 蔡博威
- * @date: 2025-07-28
+ * @date: 2025-07-29
  */
 public class ProductInfo implements Serializable {
 	/**
