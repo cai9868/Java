@@ -27,13 +27,13 @@ public class Constant {
     public static String SUFFIX_BEAN_QUERY_TIME_START;
     public static String SUFFIX_BEAN_QUERY_TIME_END;
 
-    public static String AUTHER_COMMENT;
+    public static String AUTHOR_COMMENT;
     /**
      * 是否忽略表名前缀
      * 当此值为true时，表名前缀（第一个下划线之前的部分）将被忽略
      * 例如：tb_user表将被处理为user
      */
-    public static Boolean IGNORE_TABLE_PERFIX;
+    public static Boolean IGNORE_TABLE_PREFIX;
 
     /**
      * Bean参数类的后缀
@@ -80,7 +80,7 @@ public class Constant {
     /**
      * 资源文件目录名（通常为"resources"）
      */
-    public static String PATH_RESOURRCES = "resources";
+    public static String PATH_RESOURCES = "resources";
 
     /**
      * 静态代码块
@@ -100,8 +100,8 @@ public class Constant {
         BEAN_DATE_UNFORMAT_EXPRESSION=PropertiesUtils.getProperty("bean.date.unformat.expression");
         BEAN_DATE_UNFORMAT_CLASS=PropertiesUtils.getProperty("bean.date.unformat.class");
 
-        AUTHER_COMMENT = PropertiesUtils.getProperty("author.comment");
-        IGNORE_TABLE_PERFIX = Boolean.valueOf(PropertiesUtils.getProperty("ignore.table.prefix"));
+        AUTHOR_COMMENT = PropertiesUtils.getProperty("author.comment");
+        IGNORE_TABLE_PREFIX = Boolean.valueOf(PropertiesUtils.getProperty("ignore.table.prefix"));
         SUFFIX_BEAN_QUERY = PropertiesUtils.getProperty("suffix.bean.query");
 
         SUFFIX_BEAN_QUERY_FUZZY = PropertiesUtils.getProperty("suffix.bean.query.fuzzy");

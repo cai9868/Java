@@ -1,9 +1,8 @@
 com/example/bean/TableInfo.class
-com/example/utils/StringUtils.class
-com/example/bulider/BulidPo.class
 com/example/bean/Constant.class
-com/example/utils/PropertiesUtils.class
-RunAplication.class
 com/example/bulider/BulidTable.class
 com/example/bean/FieldInfo.class
+com/example/utils/StringUtils.class
+com/example/bulider/BulidPo.class
+com/example/utils/PropertiesUtils.class
 com/example/utils/JsonUtils.class

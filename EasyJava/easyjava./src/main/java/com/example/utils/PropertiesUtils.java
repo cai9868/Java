@@ -19,7 +19,7 @@ public class PropertiesUtils {
      * 配置项Map，用于存储配置文件中的键值对
      * 将配置项缓存在内存中，避免重复读取配置文件
      */
-    private static Map<String, String> propertiesMap = new HashMap();
+    private static Map<String, String> propertiesMap = new HashMap<>();
 
     /**
      * 静态代码块
@@ -40,6 +40,7 @@ public class PropertiesUtils {
             }
         }catch (Exception e){
             // TODO: 建议添加日志记录配置文件加载失败的异常
+            System.err.println("配置文件加载失败: " + e.getMessage());
         }finally {
             // 确保输入流被正确关闭
             if(inputStream != null){

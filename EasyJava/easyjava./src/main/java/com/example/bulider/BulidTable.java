@@ -97,7 +97,7 @@ public class BulidTable {
      *
      * @return 所有表的信息列表
      */
-    public static List<TableInfo> getTAbleStatus() {
+    public static List<TableInfo> getTableStatus() {
         PreparedStatement preparedStatement = null;
         ResultSet resultSet = null;
         List<TableInfo> tableInfoList = new ArrayList<>();
@@ -111,12 +111,12 @@ public class BulidTable {
 
                 // 处理表名，根据配置决定是否去除前缀
                 String beanName = tableName;
-                if(Constant.IGNORE_TABLE_PERFIX){
+                if(Constant.IGNORE_TABLE_PREFIX){
                     beanName = tableName.substring(beanName.indexOf("_")+1);
                 }
 
                 // 将下划线分隔的表名转换为驼峰命名的类名
-                beanName = processFiled(beanName, true);
+                beanName = processField(beanName, true);
                 
                 // 创建并填充TableInfo对象
                 TableInfo tableInfo = new TableInfo();
@@ -178,7 +178,7 @@ public class BulidTable {
                 }
                 
                 // 将字段名转为Java属性名（驼峰）
-                String propertyName = processFiled(field, true);
+                String propertyName = processField(field, true);
                 
                 // 创建字段信息对象
                 FieldInfo fieldInfo = new FieldInfo();
@@ -283,7 +283,7 @@ public class BulidTable {
      * - user_name + true -> UserName
      * - user_name + false -> userName
      */
-    private static String processFiled(String field, Boolean upperCaseFirstLetter) {
+    private static String processField(String field, Boolean upperCaseFirstLetter) {
         StringBuffer sb = new StringBuffer();
         String[] fields = field.split("_");
         
@@ -294,7 +294,7 @@ public class BulidTable {
                 sb.append(fields[i]);
             } else {
                 // 其他情况，首字母大写
-                sb.append(StringUtils.uperCaseFirstLetter(fields[i]));
+                sb.append(StringUtils.upperCaseFirstLetter(fields[i]));
             }
         }
         return sb.toString();

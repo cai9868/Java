@@ -8,27 +8,55 @@ import java.io.*;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * 基础工具类生成器
+ * 负责生成项目中需要的基础工具类和枚举类
+ * 
+ * 主要功能：
+ * 1. 生成日期格式枚举类（DateTimePatternEnum）
+ * 2. 生成日期工具类（DateUtils）
+ * 
+ * @author 蔡博威
+ * @date 2025-07-30
+ */
 public class BulidBase {
 
-    private static Logger logger = LoggerFactory.getLogger(BulidBase.class);
+    /**
+     * 日志记录器
+     */
+    private static final Logger logger = LoggerFactory.getLogger(BulidBase.class);
 
+    /**
+     * 执行基础类生成
+     * 生成DateTimePatternEnum和DateUtils两个基础类
+     * 
+     * @throws IOException 文件操作异常
+     */
     public static void execute() throws IOException {
         List<String> headInfo = new ArrayList<>();
         //生成date枚举
         headInfo.add("package "+Constant.PACKAGE_ENUM+";");
-        bulid(headInfo,"DateTimePatternEnum",Constant.PATH_ENUM);
+        build(headInfo,"DateTimePatternEnum",Constant.PATH_ENUM);
 
         headInfo.clear();
         headInfo.add("package "+Constant.PACKAGE_UTILS+";");
-        bulid(headInfo,"DateUtils", Constant.PATH_UTILS);
+        build(headInfo,"DateUtils", Constant.PATH_UTILS);
 
     }
-    private static void bulid(List<String> headInfo ,String fileName, String outPutPath) throws IOException {
-        File folder = new File(outPutPath);
+    /**
+     * 构建基础类文件
+     * 
+     * @param headInfo 头部信息（包声明等）
+     * @param fileName 文件名
+     * @param outputPath 输出路径
+     * @throws IOException 文件操作异常
+     */
+    private static void build(List<String> headInfo, String fileName, String outputPath) throws IOException {
+        File folder = new File(outputPath);
         if(!folder.exists()){
             folder.mkdirs();
         }
-        File file = new File(outPutPath,fileName+".java");
+        File file = new File(outputPath,fileName+".java");
 
         OutputStream outputStream = null;
         OutputStreamWriter outputStreamWriter = null;
@@ -66,7 +94,7 @@ public class BulidBase {
 
 
         }catch (Exception e){
-            logger.error("生成基础类失败，{}",fileName,e);
+            logger.error("生成基础类失败，文件名：{}", fileName, e);
         }finally {
             if(bufferedReader != null){
                 bufferedReader.close();

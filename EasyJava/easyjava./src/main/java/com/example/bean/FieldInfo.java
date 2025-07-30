@@ -1,17 +1,41 @@
 package com.example.bean;
 
+/**
+ * 数据库字段信息实体类
+ * 用于存储从数据库中读取的字段信息，包括字段名、类型、注释等
+ * 
+ * @author 蔡博威
+ * @date 2025-01-30
+ */
 public class FieldInfo {
-    // 字段名（数据库中的列名）
+    /**
+     * 数据库字段名（列名）
+     */
     private String fieldName;
-    // 属性名（Java类中的属性名）
+    
+    /**
+     * Java属性名（驼峰命名）
+     */
     private String propertyName;
-    // 字段类型（数据库类型，如varchar、int等）
+    
+    /**
+     * 数据库字段类型（如varchar、int、datetime等）
+     */
     private String sqlType;
-    // Java类型（如String、Integer等）
+    
+    /**
+     * Java类型（如String、Integer、Date等）
+     */
     private String javaType;
-    // 字段注释
+    
+    /**
+     * 字段注释
+     */
     private String comment;
-    // 是否自增
+    
+    /**
+     * 是否自增字段
+     */
     private Boolean isAutoIncrement;
 
     public String getFieldName() {

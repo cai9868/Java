@@ -4,24 +4,57 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * 数据库表信息实体类
+ * 用于存储从数据库中读取的表信息，包括表名、字段、索引等
+ * 
+ * @author 蔡博威
+ * @date 2025-01-30
+ */
 public class TableInfo {
-    // 表名
+    /**
+     * 数据库表名
+     */
     private String tableName;
-    // bean名称
+    
+    /**
+     * Java实体类名称（处理后的类名）
+     */
     private String beanName;
-    // 参数名称
+    
+    /**
+     * 查询参数类名称
+     */
     private String beanParamName;
-    // 表注释
+    
+    /**
+     * 表注释
+     */
     private String comment;
-    // 字段信息
+    
+    /**
+     * 字段信息列表
+     */
     private List<FieldInfo> fieldList;
-    // 唯一索引集合
-    private Map<String, List<FieldInfo>> keyIndexMap = new LinkedHashMap();
-    // 是否有date类型
+    
+    /**
+     * 唯一索引集合，key为索引名称，value为索引字段列表
+     */
+    private Map<String, List<FieldInfo>> keyIndexMap = new LinkedHashMap<>();
+    
+    /**
+     * 是否包含date类型字段
+     */
     private Boolean haveDate;
-    // 是否有时间类型
+    
+    /**
+     * 是否包含datetime/timestamp类型字段
+     */
     private Boolean haveDateTime;
-    // 是否有BigDecimal类型
+    
+    /**
+     * 是否包含BigDecimal类型字段
+     */
     private Boolean haveBigDecimal;
 
     public String getTableName() {

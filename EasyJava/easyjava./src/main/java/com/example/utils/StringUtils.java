@@ -15,7 +15,7 @@ public class StringUtils {
      * - "firstName" -> "FirstName"
      * - null -> null
      */
-    public static String uperCaseFirstLetter(String field) {
+    public static String upperCaseFirstLetter(String field) {
         if (field == null) {
             return field;
         }

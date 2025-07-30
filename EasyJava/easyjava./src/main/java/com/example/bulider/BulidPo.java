@@ -16,6 +16,16 @@ import static com.mysql.cj.conf.PropertyKey.logger;
 /**
  * PO（Persistent Object）实体类生成器
  * 负责根据数据库表信息生成对应的Java实体类文件
+ * 
+ * 主要功能：
+ * 1. 生成Java实体类文件
+ * 2. 添加必要的import语句
+ * 3. 生成字段、getter/setter方法
+ * 4. 为日期类型字段添加格式化注解
+ * 5. 生成toString方法
+ * 
+ * @author 蔡博威
+ * @date 2025-01-30
  */
 public class BulidPo {
 
@@ -37,13 +47,13 @@ public class BulidPo {
         
         // 使用beanName（处理后的类名）作为文件名，而不是原始表名
         // 例如：ProductInfo.java 而不是 tb_product_info.java
-        File pofile = new File(folder, tableInfo.getBeanName() + ".java");
+        File poFile = new File(folder, tableInfo.getBeanName() + ".java");
 
         OutputStream out = null;
         OutputStreamWriter outw = null;
         BufferedWriter bw = null;
         try {
-            out= new FileOutputStream(pofile);
+            out= new FileOutputStream(poFile);
             outw = new OutputStreamWriter(out, "utf-8");
             bw = new BufferedWriter(outw);
 
@@ -71,7 +81,7 @@ public class BulidPo {
                 bw.write("import "+Constant.PACKAGE_UTILS+".DateUtils;");
                 bw.newLine();
             }
-            //忽略属性
+            // 检查是否需要忽略某些属性（用于JSON序列化）
             Boolean haveIgnoreBean = false;
             for (FieldInfo fieldInfo: tableInfo.getFieldList())
             {
@@ -85,12 +95,12 @@ public class BulidPo {
                 bw.newLine();
             }
 
-            BulidComment.creatClassComment(bw,tableInfo.getComment());
+            BulidComment.createClassComment(bw,tableInfo.getComment());
             bw.write("public class " + tableInfo.getBeanName() + " implements Serializable {\n");
 
             for (FieldInfo fieldInfo: tableInfo.getFieldList())
             {
-                BulidComment.creatFieldComment(bw,fieldInfo.getComment());
+                BulidComment.createFieldComment(bw,fieldInfo.getComment());
                 if (ArrayUtils.contains(Constant.SQL_DATE_TIME_TYPES,fieldInfo.getSqlType()))
                 {
                     bw.write("\t"+String.format(Constant.BEAN_DATE_FORMAT_EXPRESSION,DateUtils.YYYY_MM_DD_HH_MM_SS));
@@ -115,10 +125,10 @@ public class BulidPo {
                 bw.newLine();
 
             }
-            //set与get方法
+            // 生成setter与getter方法
             for (FieldInfo fieldInfo: tableInfo.getFieldList())
             {
-                String temField = StringUtils.uperCaseFirstLetter(fieldInfo.getPropertyName());
+                String temField = StringUtils.upperCaseFirstLetter(fieldInfo.getPropertyName());
                 bw.write("\tpublic void set"+ temField+"("+fieldInfo.getJavaType()+" "+fieldInfo.getPropertyName()+") {");
                 bw.newLine();
                 bw.write("\t\tthis."+fieldInfo.getPropertyName()+" = " + fieldInfo.getPropertyName()+";");
@@ -134,8 +144,8 @@ public class BulidPo {
                 bw.newLine();
 
             }
-            //重写toString方法
-            StringBuffer toString =new StringBuffer();
+            // 重写toString方法
+            StringBuffer toString = new StringBuffer();
             Integer index = 0;
             for (FieldInfo fieldInfo: tableInfo.getFieldList()){
                 index++;
@@ -166,7 +176,7 @@ public class BulidPo {
             bw.write("}");
             bw.flush();
         }catch(Exception e){
-            log.error("创建po失败");
+            log.error("创建PO实体类失败", e);
         }finally {
             if (bw != null) {
                 try {
@@ -190,13 +200,6 @@ public class BulidPo {
                 }
             }
         }
-
-
-
-
-
-
-
-        pofile.createNewFile();
+        poFile.createNewFile();
     }
 }

@@ -3,10 +3,10 @@ package com.easyjava.entity.query;
 import java.math.BigDecimal;
 import java.util.Date;
 /**
- * @Description: 商品信息
+ * @Description: 商品信息查询对象
  *
- * @auther: 蔡博威
- * @date: 2025-07-29
+ * @author: 蔡博威
+ * @date: 2025-07-30
  */
 public class ProductInfoQuery{
 	/**
@@ -136,6 +136,54 @@ public class ProductInfoQuery{
 
 	public Date getEndTime() {
 		return this.EndTime;
+	}
+
+	public void setProductNameFuzzy(String ProductNameFuzzy) {
+		this.ProductNameFuzzy = ProductNameFuzzy;
+	}
+
+	public String getProductNameFuzzy() {
+		return this.ProductNameFuzzy;
+	}
+
+	public void setColorTypeFuzzy(String ColorTypeFuzzy) {
+		this.ColorTypeFuzzy = ColorTypeFuzzy;
+	}
+
+	public String getColorTypeFuzzy() {
+		return this.ColorTypeFuzzy;
+	}
+
+	public void setCreateTimeStart(String CreateTimeStart) {
+		this.CreateTimeStart = CreateTimeStart;
+	}
+
+	public String getCreateTimeStart() {
+		return this.CreateTimeStart;
+	}
+
+	public void setCreateTimeEnd(String CreateTimeEnd) {
+		this.CreateTimeEnd = CreateTimeEnd;
+	}
+
+	public String getCreateTimeEnd() {
+		return this.CreateTimeEnd;
+	}
+
+	public void setEndTimeStart(String EndTimeStart) {
+		this.EndTimeStart = EndTimeStart;
+	}
+
+	public String getEndTimeStart() {
+		return this.EndTimeStart;
+	}
+
+	public void setEndTimeEnd(String EndTimeEnd) {
+		this.EndTimeEnd = EndTimeEnd;
+	}
+
+	public String getEndTimeEnd() {
+		return this.EndTimeEnd;
 	}
 
 }
