@@ -6,7 +6,7 @@ import java.util.Date;
  * @Description: 商品信息查询对象
  *
  * @author: 蔡博威
- * @date: 2025-07-30
+ * @date: 2025-08-05
  */
 public class ProductInfoQuery{
 	/**

@@ -9,6 +9,7 @@ import java.util.PropertyPermission;
  * 用于存储从配置文件中读取的全局配置项，以及常用SQL类型的映射
  */
 public class Constant {
+
     //需要忽略的属性
     public static String IGNORE_BEAN_TOJSON_FILED;
     public static String IGNORE_BEAN_TOJSON_EXPRESSION;
@@ -26,7 +27,7 @@ public class Constant {
     public static String SUFFIX_BEAN_QUERY_FUZZY;
     public static String SUFFIX_BEAN_QUERY_TIME_START;
     public static String SUFFIX_BEAN_QUERY_TIME_END;
-
+    public static String SUFFIX_MAPPER;
     public static String AUTHOR_COMMENT;
     /**
      * 是否忽略表名前缀
@@ -54,6 +55,8 @@ public class Constant {
      */
     public static String PATH_PO;
 
+
+
     /**
      * Java包的基础包名
      * 例如：com.easyjava
@@ -69,6 +72,7 @@ public class Constant {
     public static String PACKAGE_UTILS;
     public static String PACKAGE_ENUM;
     public static String PACKAGE_QUERY;
+    public static String PACKAGE_MAPPER;
     /**
      * Java源文件目录名（通常为"java"）
      */
@@ -76,6 +80,7 @@ public class Constant {
     public static String PATH_UTILS;
     public static String PATH_ENUM;
     public static String PATH_QUERY;
+    public static String PATH_MAPPER;
 
     /**
      * 资源文件目录名（通常为"resources"）
@@ -107,13 +112,14 @@ public class Constant {
         SUFFIX_BEAN_QUERY_FUZZY = PropertiesUtils.getProperty("suffix.bean.query.fuzzy");
         SUFFIX_BEAN_QUERY_TIME_START =PropertiesUtils.getProperty("suffix.bean.query.time.start");
         SUFFIX_BEAN_QUERY_TIME_END =PropertiesUtils.getProperty("suffix.bean.query.time.end");
+        SUFFIX_MAPPER =PropertiesUtils.getProperty("suffix.mapper");
 
         PACKAGE_BASE = PropertiesUtils.getProperty("package.base");
         PACKAGE_PO = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.po");
         PACKAGE_UTILS = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.utils");
         PACKAGE_ENUM = PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.enums");
         PACKAGE_QUERY= PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.query");
-        
+        PACKAGE_MAPPER= PACKAGE_BASE + "." + PropertiesUtils.getProperty("package.mapper");
         // 读取并拼接Java源代码基础路径
         PATH_BASE = PropertiesUtils.getProperty("path.base");
         PATH_BASE = PATH_BASE + PATH_JAVA;
@@ -123,6 +129,8 @@ public class Constant {
         PATH_UTILS = PATH_BASE + "/" + PACKAGE_UTILS.replace(".", "/");
         PATH_ENUM = PATH_BASE + "/" + PACKAGE_ENUM.replace(".", "/");
         PATH_QUERY = PATH_BASE + "/" + PACKAGE_QUERY.replace(".", "/");
+        PATH_MAPPER = PATH_BASE + "/" + PACKAGE_MAPPER.replace(".", "/");
+
 
     }
     /**

@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/EasyJava.iml" filepath="$PROJECT_DIR$/.idea/EasyJava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/easyjava./easyjava.iml" filepath="$PROJECT_DIR$/easyjava./easyjava.iml" />
     </modules>
   </component>
 </project>

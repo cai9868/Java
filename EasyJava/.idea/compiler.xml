@@ -7,17 +7,9 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="easyjava_demo" />
-      </profile>
-      <profile name="Annotation profile for easyjava." enabled="true">
-        <sourceOutputDir name="../easyjava/target/generated-sources/annotations" />
-        <sourceTestOutputDir name="../easyjava/target/generated-test-sources/test-annotations" />
-        <outputRelativeToContentRoot value="true" />
-        <module name="easyjava." />
+        <module name="easyjava" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel>
-      <module name="easyjava" target="17" />
-    </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">

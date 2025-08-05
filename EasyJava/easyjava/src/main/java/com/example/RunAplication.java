@@ -1,10 +1,7 @@
 package com.example;
 
 import com.example.bean.TableInfo;
-import com.example.bulider.BulidBase;
-import com.example.bulider.BulidPo;
-import com.example.bulider.BulidQuery;
-import com.example.bulider.BulidTable;
+import com.example.bulider.*;
 
 import java.io.IOException;
 import java.util.List;
@@ -41,6 +38,7 @@ public class RunAplication {
         for (TableInfo tableInfo : tableInfoList) {
             BulidPo.execute(tableInfo);
             BulidQuery.execute(tableInfo);
+            BuildMapper.execute(tableInfo);
         }
     }
 }

@@ -42,6 +42,10 @@ public class BulidBase {
         headInfo.add("package "+Constant.PACKAGE_UTILS+";");
         build(headInfo,"DateUtils", Constant.PATH_UTILS);
 
+        headInfo.clear();
+        headInfo.add("package "+Constant.PACKAGE_MAPPER+";");
+        build(headInfo,"BaseMapper", Constant.PATH_MAPPER);
+
     }
     /**
      * 构建基础类文件
